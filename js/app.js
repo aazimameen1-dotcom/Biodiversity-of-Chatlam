@@ -36,7 +36,8 @@ var BIRDS = [
         33.6
       ],
       "summary": "Breeds in Chatlam's reed edges in summer; winter numbers grow with regional arrivals and shift locally to ice-free lakes and rivers during peak frost."
-    }
+    },
+    "audio": "Recordings/Recordings/Pind.m4a"
   },
   {
     "no": 2,
@@ -69,7 +70,8 @@ var BIRDS = [
         53
       ],
       "summary": "Arrives from Central Asian and Eurasian lakes via the Central Asian Flyway to winter across Kashmir wetlands and northern Indian rivers."
-    }
+    },
+    "audio": "Recordings/Recordings/Mong.m4a"
   },
   {
     "no": 3,
@@ -102,7 +104,8 @@ var BIRDS = [
         32.9
       ],
       "summary": "Resident across Chatlam and Kashmir's wetlands year-round, dispersing short distances along ice-free streams and lower valleys in harsh winters."
-    }
+    },
+    "audio": "Recordings/Recordings/Broku.m4a"
   },
   {
     "no": 4,
@@ -135,7 +138,8 @@ var BIRDS = [
         26
       ],
       "summary": "Roosts in willow thickets around Chatlam by day; many individuals disperse southwards toward the plains when valley marshes freeze."
-    }
+    },
+    "audio": "Recordings/Recordings/Bor.m4a"
   },
   {
     "no": 5,
@@ -168,7 +172,8 @@ var BIRDS = [
         27.5
       ],
       "summary": "Both breeds in Kashmir wetlands and receives winter migrants from Central Asia; some birds continue south to North Indian wetlands."
-    }
+    },
+    "audio": "Recordings/Recordings/Brag.m4a"
   },
   {
     "no": 6,
@@ -201,7 +206,8 @@ var BIRDS = [
         20
       ],
       "summary": "Arrives in spring to nest discreetly inside Chatlam's dense reeds; departs southwards after breeding toward southern India and Africa."
-    }
+    },
+    "audio": "Recordings/Recordings/Goi.m4a"
   },
   {
     "no": 7,
@@ -234,7 +240,8 @@ var BIRDS = [
         54
       ],
       "summary": "Migrates south from Central Asian and Siberian lakes across the Himalayas to winter at Chatlam before flying north in March."
-    }
+    },
+    "audio": "Recordings/Recordings/Anz 2.m4a"
   },
   {
     "no": 8,
@@ -267,7 +274,8 @@ var BIRDS = [
         57
       ],
       "summary": "Chatlam's most iconic winter duck arriving in thousands from Siberia and Central Asia; a small local population also nests in the reeds."
-    }
+    },
+    "audio": "Recordings/Recordings/Niluj.m4a"
   },
   {
     "no": 9,
@@ -300,7 +308,8 @@ var BIRDS = [
         21
       ],
       "summary": "Long-distance migrant from northern Siberia that winters at Chatlam and across Indian wetlands before returning north in spring."
-    }
+    },
+    "audio": "Recordings/Recordings/Sukh pachan.m4a"
   },
   {
     "no": 10,
@@ -333,7 +342,8 @@ var BIRDS = [
         22
       ],
       "summary": "Fast-flying dabbling duck arriving from Siberian wetlands in October; winters abundantly at Chatlam and across India."
-    }
+    },
+    "audio": "Recordings/Recordings/Kovus.m4a"
   },
   {
     "no": 11,
@@ -366,7 +376,8 @@ var BIRDS = [
         20.5
       ],
       "summary": "Migrates via the Central Asian Flyway from Eurasian steppes; notable breeding records have also been documented at Chatlam."
-    }
+    },
+    "audio": "Recordings/Recordings/Honk.m4a"
   },
   {
     "no": 12,
@@ -399,7 +410,8 @@ var BIRDS = [
         26.5
       ],
       "summary": "Travels thousands of kilometers from northern Siberian breeding wetlands to winter on Chatlam's open waters."
-    }
+    },
+    "audio": "Recordings/Recordings/Sheerne budun.m4a"
   },
   {
     "no": 13,
@@ -432,7 +444,8 @@ var BIRDS = [
         26
       ],
       "summary": "Migrates from Central Asian steppes to winter across Chatlam; also noted as one of the breeding waterfowl species of Pampore wetlands."
-    }
+    },
+    "audio": "Recordings/Recordings/Budun.m4a"
   },
   {
     "no": 14,
@@ -465,7 +478,8 @@ var BIRDS = [
         14
       ],
       "summary": "Stops over at Chatlam mainly on autumn and spring passage between northern Asian breeding grounds and southern Indian wintering wetlands."
-    }
+    },
+    "audio": "Recordings/Recordings/Noer.m4a"
   },
   {
     "no": 15,
@@ -498,7 +512,8 @@ var BIRDS = [
         25.5
       ],
       "summary": "Arrives from northern boreal lakes in late autumn to spend winter diving in Chatlam's deeper clear-water zones."
-    }
+    },
+    "audio": "Recordings/Recordings/Thauther.m4a"
   },
   {
     "no": 16,
@@ -531,7 +546,8 @@ var BIRDS = [
         24.5
       ],
       "summary": "Expert diving duck migrating across the Pamirs and Himalayas from Central Asian steppes to winter in Kashmir."
-    }
+    },
+    "audio": "Recordings/Recordings/Khrokh.m4a"
   },
   {
     "no": 17,
@@ -564,7 +580,8 @@ var BIRDS = [
         26
       ],
       "summary": "Migrates from Central Asian brackish and freshwater lakes to winter at Chatlam, with occasional pairs staying to breed."
-    }
+    },
+    "audio": "Recordings/Recordings/Tsarow.m4a"
   },
   {
     "no": 18,
@@ -597,7 +614,8 @@ var BIRDS = [
         23
       ],
       "summary": "Classified Near Threatened; breeds in Kashmir's dense reedbeds and receives winter migrants before birds shift south into India."
-    }
+    },
+    "audio": "Recordings/Recordings/Harwat.m4a"
   },
   {
     "no": 19,
@@ -630,7 +648,8 @@ var BIRDS = [
         26.5
       ],
       "summary": "Breeds on high-altitude lakes of Ladakh and Tibet in summer, crossing high passes into Chatlam and Indian rivers for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Tsakaw.m4a"
   },
   {
     "no": 20,
@@ -663,7 +682,8 @@ var BIRDS = [
         33.1
       ],
       "summary": "Moves down from freezing high-altitude Himalayan rivers and northern lakes into Kashmir's open water bodies each winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Gagur.m4a"
   },
   {
     "no": 21,
@@ -696,7 +716,8 @@ var BIRDS = [
         26
       ],
       "summary": "Endangered fish-eating eagle recorded historically around large Himalayan wetlands and river basins across northern India."
-    }
+    },
+    "audio": "Recordings/Recordings/Goda grad.m4a"
   },
   {
     "no": 22,
@@ -729,7 +750,8 @@ var BIRDS = [
         32.8
       ],
       "summary": "Ubiquitous resident soaring over Chatlam throughout the year, with some valley birds shifting toward Jammu foothills in peak snow."
-    }
+    },
+    "audio": "Recordings/Recordings/Gount.m4a"
   },
   {
     "no": 23,
@@ -762,7 +784,8 @@ var BIRDS = [
         33.1
       ],
       "summary": "Nests on high Himalayan cliffs and glides effortlessly on thermal updrafts over Pampore ridges and valley pastures."
-    }
+    },
+    "audio": "Recordings/Recordings/Gred.m4a"
   },
   {
     "no": 24,
@@ -795,7 +818,8 @@ var BIRDS = [
         23.5
       ],
       "summary": "Migrates in V-formations from Siberian wetlands across the Himalayas toward Gujarat and Rajasthan, pausing at Kashmir marshes."
-    }
+    },
+    "audio": "Recordings/Recordings/Hillow.m4a"
   },
   {
     "no": 25,
@@ -828,7 +852,8 @@ var BIRDS = [
         19
       ],
       "summary": "Secretive crake breeding in thick Kashmir marshes in summer before migrating south across the Indian subcontinent for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Grallu.m4a"
   },
   {
     "no": 26,
@@ -861,7 +886,8 @@ var BIRDS = [
         25.5
       ],
       "summary": "Frequents dense reedbeds of Chatlam during warmer months, retreating partly to lower wetland basins during winter freezes."
-    }
+    },
+    "audio": "Recordings/Recordings/Gillu.m4a"
   },
   {
     "no": 27,
@@ -894,7 +920,8 @@ var BIRDS = [
         33.9
       ],
       "summary": "Common resident breeder at Chatlam that stays along unfrozen reed channels and spring-fed marshes all year."
-    }
+    },
+    "audio": "Recordings/Recordings/Tech.m4a"
   },
   {
     "no": 28,
@@ -927,7 +954,8 @@ var BIRDS = [
         27
       ],
       "summary": "A resident breeder at Chatlam whose numbers swell dramatically in winter with thousands of Central Asian migrants."
-    }
+    },
+    "audio": "Recordings/Recordings/Kollur.m4a"
   },
   {
     "no": 29,
@@ -960,7 +988,8 @@ var BIRDS = [
         21
       ],
       "summary": "Arrives in Kashmir in spring from warmer Indian wetlands to breed on Chatlam's floating lily pads, returning south in autumn."
-    }
+    },
+    "audio": "Recordings/Recordings/Gund kaw.m4a"
   },
   {
     "no": 30,
@@ -993,7 +1022,8 @@ var BIRDS = [
         28.5
       ],
       "summary": "Crepuscular wader inhabiting muddy marsh covers; local birds shift slightly south or to lower altitudes during winter frost."
-    }
+    },
+    "audio": "Recordings/Recordings/Gug.m4a"
   },
   {
     "no": 31,
@@ -1026,7 +1056,8 @@ var BIRDS = [
         22
       ],
       "summary": "Breeds on gravelly riverbeds and muddy wetland margins around Kashmir in spring and summer, wintering across the Indian plains."
-    }
+    },
+    "audio": "Recordings/Recordings/Kola katij.m4a"
   },
   {
     "no": 32,
@@ -1059,7 +1090,8 @@ var BIRDS = [
         33.7
       ],
       "summary": "Noisy year-round sentinel of Chatlam's embankments and surrounding agricultural fields, moving only locally during snow."
-    }
+    },
+    "audio": "Recordings/Recordings/Hatatut.m4a"
   },
   {
     "no": 33,
@@ -1092,7 +1124,8 @@ var BIRDS = [
         52
       ],
       "summary": "Regal crested lapwing arriving in late autumn from Central Asian grasslands to forage in wet Pampore fields before flying north."
-    }
+    },
+    "audio": "Recordings/Recordings/Grees mahraz.m4a"
   },
   {
     "no": 34,
@@ -1125,7 +1158,8 @@ var BIRDS = [
         22.5
       ],
       "summary": "Migrates from northern Eurasian bogs to winter throughout muddy Kashmir marshes and wetlands across the Indian subcontinent."
-    }
+    },
+    "audio": "Recordings/Recordings/Chah.m4a"
   },
   {
     "no": 35,
@@ -1158,7 +1192,8 @@ var BIRDS = [
         14.5
       ],
       "summary": "Breeds along Kashmiri streams and wetland shores in summer (as well as northern ranges), migrating south across India for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Kola kavin.m4a"
   },
   {
     "no": 36,
@@ -1191,7 +1226,8 @@ var BIRDS = [
         32.9
       ],
       "summary": "Nests in damp upper Himalayan forests in summer and descends to valley willow thickets and lower foothills in autumn and winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Zara batchi.m4a"
   },
   {
     "no": 37,
@@ -1224,7 +1260,8 @@ var BIRDS = [
         21
       ],
       "summary": "Moves northward into Kashmir wetlands during warmer months from the Indian plains and returns south before winter freezes."
-    }
+    },
+    "audio": "Recordings/Recordings/Longzeyat.m4a"
   },
   {
     "no": 38,
@@ -1257,7 +1294,8 @@ var BIRDS = [
         13
       ],
       "summary": "Arrives at Kashmir lakes and Chatlam in summer to breed near floating vegetation, migrating south to Indian coasts for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Krash.m4a"
   },
   {
     "no": 39,
@@ -1290,7 +1328,8 @@ var BIRDS = [
         33.95
       ],
       "summary": "Non-migratory resident throughout Pampore, rocky foothills, and nearby villages year-round."
-    }
+    },
+    "audio": "Recordings/Recordings/Jungli kotur.m4a"
   },
   {
     "no": 40,
@@ -1323,7 +1362,8 @@ var BIRDS = [
         33.8
       ],
       "summary": "Resident breeder across Pampore orchards and trees around Chatlam throughout all seasons."
-    }
+    },
+    "audio": "Recordings/Recordings/Kukil.m4a"
   },
   {
     "no": 41,
@@ -1356,7 +1396,8 @@ var BIRDS = [
         27
       ],
       "summary": "Breeds across Kashmiri woodlands and valley margins in spring and summer before shifting down to Indian plains for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/wan kukil.m4a"
   },
   {
     "no": 42,
@@ -1389,7 +1430,8 @@ var BIRDS = [
         33.95
       ],
       "summary": "Nests in mid-elevation Himalayan forests in summer and descends in noisy flocks into valley groves during autumn and winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Shoga.m4a"
   },
   {
     "no": 43,
@@ -1422,7 +1464,8 @@ var BIRDS = [
         33.85
       ],
       "summary": "Adaptable resident cavity-nester inhabiting tall trees and orchards near Chatlam year-round."
-    }
+    },
+    "audio": "Recordings/Recordings/Tota.m4a"
   },
   {
     "no": 44,
@@ -1455,7 +1498,8 @@ var BIRDS = [
         -7
       ],
       "summary": "Remarkable long-distance migrant flying across Arabia and the Indian Ocean from Africa to breed in Kashmir each spring."
-    }
+    },
+    "audio": "Recordings/Recordings/Kor kuk.m4a"
   },
   {
     "no": 45,
@@ -1488,7 +1532,8 @@ var BIRDS = [
         33.85
       ],
       "summary": "Resident along Chatlam's spring-fed outflow channels year-round, shifting locally to running streams if shallow water freezes."
-    }
+    },
+    "audio": "Recordings/Recordings/Kola toonch.m4a"
   },
   {
     "no": 46,
@@ -1521,7 +1566,8 @@ var BIRDS = [
         33.85
       ],
       "summary": "Bold year-round resident often perched conspicuously on willows and poles overlooking Chatlam and adjacent fields."
-    }
+    },
+    "audio": "Recordings/Recordings/Bus kola toonch.m4a"
   },
   {
     "no": 47,
@@ -1554,7 +1600,8 @@ var BIRDS = [
         34.2
       ],
       "summary": "Frequent across Kashmir's lower wetlands and rivers, shifting locally among ice-free water bodies during mid-winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Lokut mong.m4a"
   },
   {
     "no": 48,
@@ -1587,7 +1634,8 @@ var BIRDS = [
         27
       ],
       "summary": "Widespread heron foraging solitarily in Chatlam's shallows; regional and Central Asian individuals augment valley numbers in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Dodh brag.m4a"
   },
   {
     "no": 49,
@@ -1620,7 +1668,8 @@ var BIRDS = [
         29.5
       ],
       "summary": "Forages actively in Chatlam shallows; parts of the valley population disperse southward when winter temperatures drop."
-    }
+    },
+    "audio": "Recordings/Recordings/Neel braght.m4a"
   },
   {
     "no": 50,
@@ -1653,7 +1702,8 @@ var BIRDS = [
         28.5
       ],
       "summary": "Commonly follows grazing livestock around Chatlam's borders during warm months, shifting to lower plains in severe winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Brate.m4a"
   },
   {
     "no": 51,
@@ -1686,7 +1736,8 @@ var BIRDS = [
         23
       ],
       "summary": "Skulks among tall emergent reeds around Kashmir wetlands in spring and summer before migrating south to Indian marshes."
-    }
+    },
+    "audio": "Recordings/Recordings/Braeg.m4a"
   },
   {
     "no": 52,
@@ -1719,7 +1770,8 @@ var BIRDS = [
         25.5
       ],
       "summary": "World's highest-flying goose; crosses the Himalayas from Ladakh and Tibet to visit Kashmir and winter across North India."
-    }
+    },
+    "audio": "Recordings/Recordings/Anz.m4a"
   },
   {
     "no": 53,
@@ -1752,7 +1804,8 @@ var BIRDS = [
         48
       ],
       "summary": "Rare but celebrated winter migrant recorded at Chatlam, traveling from Central Asian steppe lakes via the Central Asian Flyway."
-    }
+    },
+    "audio": "Recordings/Recordings/Chaakav.m4a"
   },
   {
     "no": 54,
@@ -1785,7 +1838,8 @@ var BIRDS = [
         22
       ],
       "summary": "Iconic wetland raptor arriving in autumn from Central Asian reedbeds to patrol Chatlam's Typha marshes all winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Alurh.m4a"
   },
   {
     "no": 55,
@@ -1818,7 +1872,8 @@ var BIRDS = [
         32.8
       ],
       "summary": "Breeds in forested slopes and receives northern migrants in winter, hunting silently along Chatlam's willow borders."
-    }
+    },
+    "audio": "Recordings/Recordings/Vaaryul.m4a"
   },
   {
     "no": 56,
@@ -1851,7 +1906,8 @@ var BIRDS = [
         28
       ],
       "summary": "Resident along hillsides and saffron fields around Pampore, with additional migrants arriving from Central Asia in autumn."
-    }
+    },
+    "audio": "Recordings/Recordings/Boher.m4a"
   },
   {
     "no": 57,
@@ -1884,7 +1940,8 @@ var BIRDS = [
         24.5
       ],
       "summary": "Arctic and Siberian subspecies migrate across the Himalayas to hunt waterfowl over Kashmir wetlands during winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Baz.m4a"
   },
   {
     "no": 58,
@@ -1917,7 +1974,8 @@ var BIRDS = [
         33.98
       ],
       "summary": "Resident covey bird of the dry rocky foothills bordering Pampore; moves slightly downslope only during deep winter snow."
-    }
+    },
+    "audio": "Recordings/Recordings/Chakor.m4a"
   },
   {
     "no": 59,
@@ -1950,7 +2008,8 @@ var BIRDS = [
         34.02
       ],
       "summary": "Colorful resident breeder thriving among Chatlam's thick cattails and reedbeds throughout the year."
-    }
+    },
+    "audio": "Recordings/Recordings/Van tech.m4a"
   },
   {
     "no": 60,
@@ -1983,7 +2042,8 @@ var BIRDS = [
         33.9
       ],
       "summary": "Frequents dense reed-lined ditches bordering Chatlam; seasonal shifts occur toward warmer foothills during severe frost."
-    }
+    },
+    "audio": "Recordings/Recordings/Van tech.m4a"
   },
   {
     "no": 61,
@@ -2016,7 +2076,8 @@ var BIRDS = [
         21
       ],
       "summary": "Solitary shorebird breeding in northern Eurasian forests that migrates south in late summer to winter along Kashmir ditches."
-    }
+    },
+    "audio": "Recordings/Recordings/Tont kon.m4a"
   },
   {
     "no": 62,
@@ -2049,7 +2110,8 @@ var BIRDS = [
         19
       ],
       "summary": "Breeds on high Tibetan and Ladakh lakes in summer and migrates across the valley toward Indian coasts and large rivers."
-    }
+    },
+    "audio": "Recordings/Recordings/Kreend.m4a"
   },
   {
     "no": 63,
@@ -2082,7 +2144,8 @@ var BIRDS = [
         22
       ],
       "summary": "Migrates south from Eurasian wetlands across the Himalayas to winter on Kashmir lakes and larger Indian reservoirs."
-    }
+    },
+    "audio": "Recordings/Recordings/Krind.m4a"
   },
   {
     "no": 64,
@@ -2115,7 +2178,8 @@ var BIRDS = [
         17
       ],
       "summary": "Summer visitor to Kashmir and Ladakh river basins before undertaking long southward migrations to coastal waters for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Kreu.m4a"
   },
   {
     "no": 65,
@@ -2148,7 +2212,8 @@ var BIRDS = [
         33.85
       ],
       "summary": "Distinctive black-and-white resident hovering tirelessly over Chatlam's open water pools and nearby Jhelum waterways."
-    }
+    },
+    "audio": "Recordings/Recordings/Safed toonch.m4a"
   },
   {
     "no": 66,
@@ -2181,7 +2246,8 @@ var BIRDS = [
         22.5
       ],
       "summary": "Arrives in Kashmir Valley orchards and willow groves each spring with its rising song, returning to the plains before winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Koyal.m4a"
   },
   {
     "no": 67,
@@ -2214,7 +2280,8 @@ var BIRDS = [
         34
       ],
       "summary": "Silent nocturnal resident patrolling Pampore agricultural fields and wetland embankments year-round for rodents."
-    }
+    },
+    "audio": "Recordings/Recordings/Raat mogul.m4a"
   },
   {
     "no": 68,
@@ -2247,7 +2314,8 @@ var BIRDS = [
         50
       ],
       "summary": "Forms quiet daytime winter roosts in willow thickets around Kashmir wetlands, bolstered by arrivals from Central Asia."
-    }
+    },
+    "audio": "Recordings/Recordings/Raat mogul.m4a"
   },
   {
     "no": 69,
@@ -2280,7 +2348,8 @@ var BIRDS = [
         -8.5
       ],
       "summary": "Colorful summer visitor flying across Iran and Arabia from Africa to nest in sandy karewa clay banks around Pampore."
-    }
+    },
+    "audio": "Recordings/Recordings/Tuleri kaw.m4a"
   },
   {
     "no": 70,
@@ -2313,7 +2382,8 @@ var BIRDS = [
         -3.5
       ],
       "summary": "Migrates thousands of kilometers from East African savannas to breed in tree cavities across Kashmir Valley each summer."
-    }
+    },
+    "audio": "Recordings/Recordings/Nila krash.m4a"
   },
   {
     "no": 71,
@@ -2346,7 +2416,8 @@ var BIRDS = [
         21
       ],
       "summary": "Widespread summer breeder probing Pampore saffron fields and wetland bunds; most retreat south to the Indian plains in autumn."
-    }
+    },
+    "audio": "Recordings/Recordings/Satut.m4a"
   },
   {
     "no": 72,
@@ -2379,7 +2450,8 @@ var BIRDS = [
         33.9
       ],
       "summary": "Resident Himalayan woodpecker that frequently moves down into valley poplar and willow groves during winter months."
-    }
+    },
+    "audio": "Recordings/Recordings/Koel makots.m4a"
   },
   {
     "no": 73,
@@ -2412,7 +2484,8 @@ var BIRDS = [
         33.2
       ],
       "summary": "Common lark singing vertically above Pampore meadows and marshes; winter flocks move slightly south in heavy snow."
-    }
+    },
+    "audio": "Recordings/Recordings/Dider.m4a"
   },
   {
     "no": 74,
@@ -2445,7 +2518,8 @@ var BIRDS = [
         13
       ],
       "summary": "Arrives in Kashmir every March to nest under village eaves and forage over Chatlam's insect-rich waters before flying south."
-    }
+    },
+    "audio": "Recordings/Recordings/Katij.m4a"
   },
   {
     "no": 75,
@@ -2478,7 +2552,8 @@ var BIRDS = [
         26.5
       ],
       "summary": "Commonly seen tripping along Chatlam's muddy banks; northern populations migrate through Kashmir toward Indian plains for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Dobbai.m4a"
   },
   {
     "no": 76,
@@ -2511,7 +2586,8 @@ var BIRDS = [
         19
       ],
       "summary": "Breeds along clear Kashmir hillside streams in summer and passes through Chatlam marshes on its way to Indian plains."
-    }
+    },
+    "audio": "Recordings/Recordings/Khak dubbai.m4a"
   },
   {
     "no": 77,
@@ -2544,7 +2620,8 @@ var BIRDS = [
         20
       ],
       "summary": "Arrives from Indian wetlands in spring to nest among damp marsh grasses across Kashmir and Ladakh, departing south in autumn."
-    }
+    },
+    "audio": "Recordings/Recordings/Ledor dubbai.m4a"
   },
   {
     "no": 78,
@@ -2577,7 +2654,8 @@ var BIRDS = [
         34
       ],
       "summary": "Iconic cheerful year-round Kashmiri resident thriving in hedges, orchards, and shrub borders around Chatlam."
-    }
+    },
+    "audio": "Recordings/Recordings/Bilibichur.m4a"
   },
   {
     "no": 79,
@@ -2610,7 +2688,8 @@ var BIRDS = [
         34.02
       ],
       "summary": "Resident bulbul common across lower foothills and extending into valley hedgerows and farmland borders."
-    }
+    },
+    "audio": "Recordings/Recordings/Bulbul.m4a"
   },
   {
     "no": 80,
@@ -2643,7 +2722,8 @@ var BIRDS = [
         31
       ],
       "summary": "Alert predator perching visibly on shrubs and reeds around Chatlam; some individuals shift to warmer plains in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Haar watij.m4a"
   },
   {
     "no": 81,
@@ -2676,7 +2756,8 @@ var BIRDS = [
         16.5
       ],
       "summary": "Bright golden summer visitor flying north from Peninsular India to breed in leafy Kashmir tree canopies."
-    }
+    },
+    "audio": "Recordings/Recordings/Posh nool.m4a"
   },
   {
     "no": 82,
@@ -2709,7 +2790,8 @@ var BIRDS = [
         21
       ],
       "summary": "Arrives in Kashmir every April from Indian plains woodlands, perching gracefully on tall valley trees before autumn departure."
-    }
+    },
+    "audio": "Recordings/Recordings/Gankots.m4a"
   },
   {
     "no": 83,
@@ -2742,7 +2824,8 @@ var BIRDS = [
         29
       ],
       "summary": "Fearless sentinel of open field borders around Chatlam; moves to warmer plains when valley insect life drops in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Telekots.m4a"
   },
   {
     "no": 84,
@@ -2775,7 +2858,8 @@ var BIRDS = [
         28.5
       ],
       "summary": "Gathers in large swirling winter flocks across Pampore fields and roosts in Chatlam reeds before flying back north."
-    }
+    },
+    "audio": "Recordings/Recordings/Tsini hangur.m4a"
   },
   {
     "no": 85,
@@ -2808,7 +2892,8 @@ var BIRDS = [
         33.98
       ],
       "summary": "Adaptable, noisy resident thriving across all villages, orchards, and meadow borders surrounding Chatlam."
-    }
+    },
+    "audio": "Recordings/Recordings/Haer.m4a"
   },
   {
     "no": 86,
@@ -2841,7 +2926,8 @@ var BIRDS = [
         33.98
       ],
       "summary": "Abundant year-round resident closely associated with human settlements, willow roosts, and agricultural edges."
-    }
+    },
+    "audio": "Recordings/Recordings/Kav.m4a"
   },
   {
     "no": 87,
@@ -2874,7 +2960,8 @@ var BIRDS = [
         33.85
       ],
       "summary": "Social Kashmiri corvid nesting in old tree hollows and cliffs, foraging in noisy flocks across Pampore fields."
-    }
+    },
+    "audio": "Recordings/Recordings/Kavin.m4a"
   },
   {
     "no": 88,
@@ -2907,7 +2994,8 @@ var BIRDS = [
         33.96
       ],
       "summary": "Active little canopy feeder staying year-round in willows, fruit orchards, and gardens bordering Chatlam."
-    }
+    },
+    "audio": "Recordings/Recordings/Ranga tsar.m4a"
   },
   {
     "no": 89,
@@ -2940,7 +3028,8 @@ var BIRDS = [
         34
       ],
       "summary": "Commonly descends from snow-covered hill scrub into sheltered willow thickets and village hedges during winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Sheena pipin.m4a"
   },
   {
     "no": 90,
@@ -2973,7 +3062,8 @@ var BIRDS = [
         18.5
       ],
       "summary": "Classic reedbed specialist arriving in spring to nest among Chatlam's tallest reeds and migrating south for winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Kurkoch.m4a"
   },
   {
     "no": 91,
@@ -3006,7 +3096,8 @@ var BIRDS = [
         26
       ],
       "summary": "Tiny hardy leaf warbler migrating from Eurasian taiga forests to forage along sunlit winter willow edges."
-    }
+    },
+    "audio": "Recordings/Recordings/Viri tiriv.m4a"
   },
   {
     "no": 92,
@@ -3039,7 +3130,8 @@ var BIRDS = [
         14
       ],
       "summary": "Graceful ribbon-tailed summer guest arriving from southern India to breed in shady Kashmir groves."
-    }
+    },
+    "audio": "Recordings/Recordings/Phambasir.m4a"
   },
   {
     "no": 93,
@@ -3072,7 +3164,8 @@ var BIRDS = [
         33.1
       ],
       "summary": "Sweet-voiced garden and marsh-edge bird resident in the lower valley and foothills around Pampore."
-    }
+    },
+    "audio": "Recordings/Recordings/Dhyal.m4a"
   },
   {
     "no": 94,
@@ -3105,7 +3198,8 @@ var BIRDS = [
         22
       ],
       "summary": "Passes through Chatlam fields in large numbers during spring and autumn between upland breeding grounds and Indian plains."
-    }
+    },
+    "audio": "Recordings/Recordings/Dofa tiriv.m4a"
   },
   {
     "no": 95,
@@ -3138,7 +3232,8 @@ var BIRDS = [
         33.2
       ],
       "summary": "Summer breeder along cold alpine torrents that moves down to valley streams and foothill channels in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Chets tal.m4a"
   },
   {
     "no": 96,
@@ -3171,7 +3266,8 @@ var BIRDS = [
         33.25
       ],
       "summary": "Descends from mountain tributaries during winter freeze to forage beside valley springs and flowing channels."
-    }
+    },
+    "audio": "Recordings/Recordings/Kola tiriv.m4a"
   },
   {
     "no": 97,
@@ -3204,7 +3300,8 @@ var BIRDS = [
         23
       ],
       "summary": "Skulks quietly at the base of Chatlam's reeds during migration between Ladakh/Siberian breeding habitats and the Indian plains."
-    }
+    },
+    "audio": "Recordings/Recordings/Nyul hot.m4a"
   },
   {
     "no": 98,
@@ -3237,7 +3334,8 @@ var BIRDS = [
         33.9
       ],
       "summary": "Beloved Kashmiri songbird that nests in shaded mountain gorges and descends into valley gardens and springs in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Hazar dastaan.m4a"
   },
   {
     "no": 99,
@@ -3270,7 +3368,8 @@ var BIRDS = [
         24.5
       ],
       "summary": "Arrives in April from the plains and eastern foothills to fill Kashmir groves with liquid fluting songs all summer."
-    }
+    },
+    "audio": "Recordings/Recordings/Kostur.m4a"
   },
   {
     "no": 100,
@@ -3303,7 +3402,8 @@ var BIRDS = [
         55
       ],
       "summary": "Hardy northern migrant arriving from Siberian forests when winter snows blanket the northern plains."
-    }
+    },
+    "audio": "Recordings/Recordings/Wanda kostur.m4a"
   },
   {
     "no": 101,
@@ -3336,7 +3436,8 @@ var BIRDS = [
         34
       ],
       "summary": "Familiar year-round resident nesting in village eaves and foraging along harvested fields surrounding Chatlam."
-    }
+    },
+    "audio": "Recordings/Recordings/Kantur.m4a"
   },
   {
     "no": 102,
@@ -3369,7 +3470,8 @@ var BIRDS = [
         34.02
       ],
       "summary": "Forms lively twittering flocks across weedy margins and fallow fields around Pampore during winter months."
-    }
+    },
+    "audio": "Recordings/Recordings/Sehara.m4a"
   },
   {
     "no": 103,
@@ -3402,7 +3504,8 @@ var BIRDS = [
         33.3
       ],
       "summary": "Breeds in Himalayan hill forests in summer and descends to valley farmland and marsh edges in winter."
-    }
+    },
+    "audio": "Recordings/Recordings/Sabzi tser.m4a"
   }
 ];
 
@@ -3435,6 +3538,8 @@ var CHATLAM_COORDS = [74.93, 34.02];
 /* ---------- Application State ---------- */
 var currentList = BIRDS.slice();
 var currentIndex = 0;
+var currentAudio = null;
+var activeAudioBtn = null;
 
 /* ---------- DOM Element Cache ---------- */
 var gridView             = document.getElementById("grid-view");
@@ -3456,6 +3561,7 @@ var detailCategory       = document.getElementById("detail-category");
 var detailStatusBadge    = document.getElementById("detail-status-badge");
 var detailKashmiri       = document.getElementById("detail-kashmiri");
 var detailKashmiriScript = document.getElementById("detail-kashmiri-script");
+var detailAudioBtn       = document.getElementById("detail-audio-btn");
 var detailEnglish        = document.getElementById("detail-english");
 var detailScientific     = document.getElementById("detail-scientific");
 var detailDescription    = document.getElementById("detail-description");
@@ -3477,6 +3583,83 @@ var stepFromValue        = document.getElementById("step-from-value");
 var stepChatlamValue     = document.getElementById("step-chatlam-value");
 var stepToValue          = document.getElementById("step-to-value");
 var migrationSummaryEl   = document.getElementById("migration-summary");
+
+/* ---------- Speaker Icon & Kashmiri Audio Player ---------- */
+function createSpeakerSvg(size) {
+  var ns = "http://www.w3.org/2000/svg";
+  var svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("width", String(size));
+  svg.setAttribute("height", String(size));
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("fill", "none");
+  svg.setAttribute("stroke", "currentColor");
+  svg.setAttribute("stroke-width", "2.1");
+  svg.setAttribute("stroke-linecap", "round");
+  svg.setAttribute("stroke-linejoin", "round");
+  svg.setAttribute("aria-hidden", "true");
+
+  var poly = document.createElementNS(ns, "polygon");
+  poly.setAttribute("points", "11 5 6 9 2 9 2 15 6 15 11 19 11 5");
+  svg.appendChild(poly);
+
+  var w1 = document.createElementNS(ns, "path");
+  w1.setAttribute("d", "M15.54 8.46a5 5 0 0 1 0 7.07");
+  svg.appendChild(w1);
+
+  var w2 = document.createElementNS(ns, "path");
+  w2.setAttribute("d", "M19.07 4.93a10 10 0 0 1 0 14.14");
+  svg.appendChild(w2);
+
+  return svg;
+}
+
+function stopPronunciation() {
+  if (currentAudio) {
+    currentAudio.pause();
+    currentAudio.currentTime = 0;
+  }
+  if (activeAudioBtn) {
+    activeAudioBtn.classList.remove("is-playing");
+    activeAudioBtn = null;
+  }
+}
+
+function togglePronunciation(bird, btn) {
+  if (!bird || !bird.audio) return;
+
+  if (activeAudioBtn === btn && currentAudio && !currentAudio.paused) {
+    stopPronunciation();
+    return;
+  }
+
+  stopPronunciation();
+
+  if (!currentAudio) {
+    currentAudio = new Audio();
+    currentAudio.addEventListener("ended", stopPronunciation);
+    currentAudio.addEventListener("error", stopPronunciation);
+  }
+
+  activeAudioBtn = btn;
+  btn.classList.add("is-playing");
+  currentAudio.src = encodeURI(bird.audio);
+  var p = currentAudio.play();
+  if (p && typeof p.catch === "function") {
+    p.catch(function() {
+      stopPronunciation();
+    });
+  }
+}
+
+if (detailAudioBtn) {
+  detailAudioBtn.appendChild(createSpeakerSvg(17));
+  var lbl = document.createElement("span");
+  lbl.textContent = "Listen";
+  detailAudioBtn.appendChild(lbl);
+  detailAudioBtn.addEventListener("click", function() {
+    togglePronunciation(currentList[currentIndex], detailAudioBtn);
+  });
+}
 
 /* ---------- Photo Aspect-Ratio Fit Helper ---------- */
 function applyPhotoFit(img) {
@@ -3574,14 +3757,40 @@ function renderGrid(list) {
     kas.textContent = bird.kashmiri;
     kasRow.appendChild(kas);
 
+    var kasRight = document.createElement("div");
+    kasRight.className = "card-kashmiri-right";
+
     if (bird.kashmiriScript) {
       var kasScript = document.createElement("span");
       kasScript.className = "card-kashmiri-script";
       kasScript.setAttribute("lang", "ks");
       kasScript.setAttribute("dir", "rtl");
       kasScript.textContent = bird.kashmiriScript;
-      kasRow.appendChild(kasScript);
+      kasRight.appendChild(kasScript);
     }
+
+    if (bird.audio) {
+      var audioBtn = document.createElement("button");
+      audioBtn.type = "button";
+      audioBtn.className = "audio-btn";
+      audioBtn.setAttribute("aria-label", "Play Kashmiri pronunciation for " + bird.english + " (" + bird.kashmiri + ")");
+      audioBtn.setAttribute("title", "Play Kashmiri pronunciation: " + bird.kashmiri);
+      audioBtn.appendChild(createSpeakerSvg(16));
+      audioBtn.addEventListener("click", function(e) {
+        e.stopPropagation();
+        togglePronunciation(bird, audioBtn);
+      });
+      audioBtn.addEventListener("keydown", function(e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          e.stopPropagation();
+          togglePronunciation(bird, audioBtn);
+        }
+      });
+      kasRight.appendChild(audioBtn);
+    }
+
+    kasRow.appendChild(kasRight);
 
     body.appendChild(kasRow);
 
@@ -3904,6 +4113,7 @@ function renderBirdMap(bird) {
 
 /* ---------- Modal Functions ---------- */
 function openModal(list, idx) {
+  stopPronunciation();
   currentList = list;
   currentIndex = idx;
   showBirdInfo(currentList[currentIndex]);
@@ -3941,6 +4151,10 @@ function showBirdInfo(bird) {
   detailStatusBadge.textContent = bird.status || "Recorded at Chatlam";
   detailKashmiri.textContent = bird.kashmiri;
   detailKashmiriScript.textContent = bird.kashmiriScript || "";
+  if (detailAudioBtn) {
+    detailAudioBtn.hidden = !bird.audio;
+    detailAudioBtn.setAttribute("aria-label", "Play Kashmiri pronunciation for " + bird.english + " (" + bird.kashmiri + ")");
+  }
   detailEnglish.textContent = bird.english;
   detailScientific.textContent = bird.scientific;
 
@@ -3982,12 +4196,14 @@ function showBirdInfo(bird) {
 }
 
 function closeModal() {
+  stopPronunciation();
   modalBackdrop.hidden = true;
   document.body.style.overflow = "";
 }
 
 function goToPrev() {
   if (currentIndex > 0) {
+    stopPronunciation();
     currentIndex--;
     showBirdInfo(currentList[currentIndex]);
     if (modalContent) modalContent.scrollTop = 0;
@@ -3996,6 +4212,7 @@ function goToPrev() {
 
 function goToNext() {
   if (currentIndex < currentList.length - 1) {
+    stopPronunciation();
     currentIndex++;
     showBirdInfo(currentList[currentIndex]);
     if (modalContent) modalContent.scrollTop = 0;

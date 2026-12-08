@@ -260,6 +260,13 @@ main {
   line-height: 1.25;
 }
 
+.card-kashmiri-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+}
+
 .card-kashmiri-script {
   font-family: var(--font-kashmiri);
   font-size: 1.65rem;
@@ -268,6 +275,47 @@ main {
   direction: rtl;
   line-height: 1.8;
   padding: 0.05rem 0;
+}
+
+/* Speaker Pronunciation Button */
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.32rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #c7dccb;
+  background: var(--green-light);
+  color: var(--green);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.audio-btn:hover, .audio-btn:focus-visible {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+  outline: none;
+}
+
+.audio-btn.is-playing {
+  background: var(--green);
+  color: #ffffff;
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(32, 84, 44, 0.25);
+}
+
+.audio-btn-lg {
+  width: auto;
+  height: 38px;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  font-family: var(--font);
 }
 
 .card-english {
@@ -614,6 +662,14 @@ main {
   font-weight: 800;
   color: var(--green);
   line-height: 1.15;
+}
+
+.detail-kashmiri-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-left: auto;
+  flex-wrap: wrap;
 }
 
 .detail-kashmiri-script {
