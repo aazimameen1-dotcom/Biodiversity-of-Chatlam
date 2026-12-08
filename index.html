@@ -6,6 +6,7 @@
   <meta name="referrer" content="no-referrer" />
   <title>Biodiversity of Chatlam — Kashmiri Names of the Birds of Chatlam Wetland</title>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" />
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <style>
 /* ============================================================
    Biodiversity of Chatlam — Mobile-First Responsive Stylesheet
@@ -764,17 +765,209 @@ main {
 }
 
 .bird-map-wrap {
+  position: relative;
   width: 100%;
+  height: 340px;
   border: 1px solid var(--border);
   border-radius: 6px;
   overflow: hidden;
-  background: #e6eff4;
+  background: #0f1f2c;
+}
+
+.bird-map-canvas {
+  width: 100%;
+  height: 100%;
+  z-index: 1;
 }
 
 .bird-map-svg {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.map-floating-controls {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 600;
+  max-width: calc(100% - 56px);
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+  background: rgba(15, 23, 42, 0.76);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.map-ctrl-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #e2e8f0;
+  font-family: var(--font);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.3rem 0.58rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+  white-space: nowrap;
+}
+
+.map-ctrl-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.map-ctrl-btn.is-active {
+  background: #16a34a;
+  color: #ffffff;
+}
+
+.map-replay-btn {
+  color: #fde68a;
+}
+
+.map-flight-status {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 600;
+  max-width: calc(100% - 145px);
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+@keyframes birdDashFlow {
+  from { stroke-dashoffset: 36; }
+  to { stroke-dashoffset: 0; }
+}
+
+.flight-arc-from,
+.flight-arc-to {
+  animation: birdDashFlow 1.25s linear infinite;
+}
+
+@keyframes mapBeaconPulse {
+  0% { transform: translate(-50%, -50%) scale(0.75); opacity: 0.9; }
+  75% { transform: translate(-50%, -50%) scale(2.4); opacity: 0; }
+  100% { transform: translate(-50%, -50%) scale(2.4); opacity: 0; }
+}
+
+.map-pin-wrap {
+  background: transparent;
+  border: none;
+}
+
+.map-pin-node {
+  position: relative;
+  width: 18px;
+  height: 18px;
+}
+
+.map-pin-pulse {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: mapBeaconPulse 2.2s ease-out infinite;
+}
+
+.map-pin-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+.map-pin-from .map-pin-core { background: #f59e0b; }
+.map-pin-from .map-pin-pulse { background: rgba(245, 158, 11, 0.6); }
+.map-pin-chatlam .map-pin-core { width: 15px; height: 15px; background: #22c55e; }
+.map-pin-chatlam .map-pin-pulse { width: 22px; height: 22px; background: rgba(34, 197, 94, 0.65); }
+.map-pin-to .map-pin-core { background: #14b8a6; }
+.map-pin-to .map-pin-pulse { background: rgba(20, 184, 166, 0.6); animation-delay: 0.7s; }
+
+.bird-map-tooltip {
+  background: rgba(15, 23, 42, 0.88);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+  padding: 2px 7px;
+  font-family: var(--font);
+  font-size: 0.72rem;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
+}
+
+.bird-map-tooltip::before {
+  border-top-color: rgba(15, 23, 42, 0.88);
+}
+
+.bird-map-tooltip-chatlam {
+  background: rgba(21, 58, 30, 0.94);
+  border-color: #4ade80;
+  color: #f0fdf4;
+}
+
+@keyframes birdWingBeat {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(0.66); }
+}
+
+.flying-bird-marker {
+  background: transparent;
+  border: none;
+  pointer-events: none;
+}
+
+.flying-bird-rotator {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.7));
+  transition: opacity 0.25s ease;
+}
+
+.flying-bird-wings {
+  transform-origin: 50% 50%;
+  animation: birdWingBeat 0.34s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flight-arc-from,
+  .flight-arc-to,
+  .map-pin-pulse,
+  .flying-bird-wings {
+    animation: none;
+  }
 }
 
 .map-legend {
@@ -948,6 +1141,24 @@ main {
   .info-card, .map-card, .facts-card {
     padding: 0.95rem;
   }
+  .bird-map-wrap {
+    height: 290px;
+  }
+  .map-floating-controls {
+    top: 8px;
+    right: 8px;
+    padding: 3px;
+  }
+  .map-ctrl-btn {
+    font-size: 0.69rem;
+    padding: 0.25rem 0.45rem;
+  }
+  .map-flight-status {
+    max-width: calc(100% - 115px);
+    font-size: 0.69rem;
+    bottom: 8px;
+    left: 8px;
+  }
   .detail-kashmiri {
     font-size: 1.45rem;
   }
@@ -1089,7 +1300,16 @@ main {
               <span class="map-scope-pill" id="map-scope-pill">Flyway Map</span>
             </h3>
 
-            <div id="bird-map-wrap" class="bird-map-wrap"></div>
+            <div id="bird-map-wrap" class="bird-map-wrap">
+              <div id="bird-map-canvas" class="bird-map-canvas"></div>
+              <div class="map-floating-controls" role="group" aria-label="Map style and animation controls">
+                <button type="button" class="map-ctrl-btn is-active" id="map-layer-sat" title="Satellite view">Satellite</button>
+                <button type="button" class="map-ctrl-btn" id="map-layer-topo" title="Terrain &amp; topography view">Terrain</button>
+                <button type="button" class="map-ctrl-btn map-replay-btn" id="map-replay-btn" title="Replay animated flight">&#9654; Replay</button>
+                <button type="button" class="map-ctrl-btn" id="map-fit-btn" title="Re-center route">&#8865; Fit</button>
+              </div>
+              <div class="map-flight-status" id="map-flight-status" aria-live="polite">Interactive Flyway Map</div>
+            </div>
             <div class="map-legend">
               <span class="legend-item"><span class="legend-dot dot-from"></span> Comes From</span>
               <span class="legend-item"><span class="legend-dot dot-chatlam"></span> Chatlam Wetland</span>
@@ -1124,6 +1344,7 @@ main {
     </div>
   </div>
 
+  <script src="vendor/leaflet/leaflet.js"></script>
   <script>
 /* ============================================================
    Biodiversity of Chatlam — app.js
@@ -4636,31 +4857,23 @@ var BIRDS = [
   }
 ];
 
-/* ---------- Simplified Cartographic Coastline Coordinates [lon, lat] ---------- */
-var GEO_EURASIA = [
-  [-9,37],[-9,43],[-2,44],[-5,48],[2,51],[8,54],[8,57],[12,56],[11,59],[5,61],
-  [10,65],[18,69],[28,71],[32,69],[41,67],[45,66],[58,69],[68,72],[75,72],[90,74],
-  [105,76],[120,73],[138,71],[142,60],[138,54],[135,44],[129,40],[126,35],[129,35],
-  [127,38],[122,39],[120,35],[122,31],[119,25],[114,22],[108,21],[109,13],[105,9],
-  [101,13],[103,6],[104,1.5],[100,5],[98,10],[96,16],[92,21],[89,22],[85,19],
-  [80,13],[77.5,8.1],[76,10],[73,19],[72,21],[69,22.5],[68,24],[62,25],[57,26],
-  [53,27],[48.5,30],[50.5,26.5],[51.5,25],[55.5,25.5],[59.5,22.5],[54,17],[45,12.8],
-  [43.3,12.7],[38,21],[34.5,28],[35,34],[36,36.8],[27,37],[26,40],[23,38],[19,40],
-  [14,45],[16,38],[12,42],[8,44],[3,43],[-1,38],[-6,36],[-9,37]
-];
-var GEO_AFRICA = [
-  [-6,36],[10,37],[11,33],[20,31],[32,31],[34,27],[39,21],[43,12.5],[51,12],
-  [49,5],[41,-2],[40,-11],[35,-20],[33,-26],[27,-33],[18.5,-34.5],[15,-26],
-  [12,-16],[12,-6],[9,4],[2,6],[-8,5],[-14,9],[-17,15],[-16,21],[-10,30],[-6,36]
-];
-var GEO_MADAGASCAR = [[49,-12],[50,-16],[47,-25],[44,-24],[45,-17],[49,-12]];
-var GEO_SRILANKA   = [[80,9.5],[81.8,7.5],[80.5,6.0],[79.8,7.5],[80,9.5]];
-var GEO_BRITAIN    = [[-5,50],[-3,53],[-5,58],[-2,57.5],[1.5,52.5],[1,51],[-5,50]];
-var GEO_CASPIAN    = [[47,45],[52,46],[54,42],[53,37],[49,37],[49,41],[47,45]];
-var GEO_BLACKSEA   = [[28,42],[31,46],[37,45],[41,42],[36,41],[28,42]];
-var GEO_HIMALAYAS  = [[71,35],[75,34.5],[79,31],[84,28.5],[89,27.5],[95,28.5]];
-
 var CHATLAM_COORDS = [74.93, 34.02];
+
+/* ---------- Interactive Flight Map State ---------- */
+var leafletMap = null;
+var mapRouteLayer = null;
+var mapLayers = null;
+var currentMapStyle = "satellite";
+var currentRouteBounds = null;
+var currentRouteMaxZoom = 6;
+var flightRafId = 0;
+var currentFlightCtx = null;
+var birdMapCanvas = null;
+var mapSatBtn = null;
+var mapTopoBtn = null;
+var mapReplayBtn = null;
+var mapFitBtn = null;
+var mapFlightStatus = null;
 
 /* ---------- Application State ---------- */
 var currentList = BIRDS.slice();
@@ -4965,276 +5178,478 @@ function renderGrid(list) {
   });
 }
 
-/* ---------- Geographic SVG Bird Migration Map Renderer ---------- */
+/* ---------- Interactive Real Satellite & Animated Flight Map Renderer ---------- */
+function ensureMapDom() {
+  birdMapCanvas = document.getElementById("bird-map-canvas");
+  mapSatBtn = document.getElementById("map-layer-sat");
+  mapTopoBtn = document.getElementById("map-layer-topo");
+  mapReplayBtn = document.getElementById("map-replay-btn");
+  mapFitBtn = document.getElementById("map-fit-btn");
+  mapFlightStatus = document.getElementById("map-flight-status");
+
+  if (!birdMapCanvas && birdMapWrap) {
+    birdMapWrap.replaceChildren();
+    birdMapCanvas = document.createElement("div");
+    birdMapCanvas.id = "bird-map-canvas";
+    birdMapCanvas.className = "bird-map-canvas";
+    birdMapWrap.appendChild(birdMapCanvas);
+
+    var ctrls = document.createElement("div");
+    ctrls.className = "map-floating-controls";
+    ctrls.setAttribute("role", "group");
+    ctrls.setAttribute("aria-label", "Map style and animation controls");
+
+    mapSatBtn = document.createElement("button");
+    mapSatBtn.type = "button";
+    mapSatBtn.id = "map-layer-sat";
+    mapSatBtn.className = "map-ctrl-btn is-active";
+    mapSatBtn.textContent = "Satellite";
+
+    mapTopoBtn = document.createElement("button");
+    mapTopoBtn.type = "button";
+    mapTopoBtn.id = "map-layer-topo";
+    mapTopoBtn.className = "map-ctrl-btn";
+    mapTopoBtn.textContent = "Terrain";
+
+    mapReplayBtn = document.createElement("button");
+    mapReplayBtn.type = "button";
+    mapReplayBtn.id = "map-replay-btn";
+    mapReplayBtn.className = "map-ctrl-btn map-replay-btn";
+    mapReplayBtn.textContent = "\u25B6 Replay";
+
+    mapFitBtn = document.createElement("button");
+    mapFitBtn.type = "button";
+    mapFitBtn.id = "map-fit-btn";
+    mapFitBtn.className = "map-ctrl-btn";
+    mapFitBtn.textContent = "\u22A1 Fit";
+
+    ctrls.appendChild(mapSatBtn);
+    ctrls.appendChild(mapTopoBtn);
+    ctrls.appendChild(mapReplayBtn);
+    ctrls.appendChild(mapFitBtn);
+    birdMapWrap.appendChild(ctrls);
+
+    mapFlightStatus = document.createElement("div");
+    mapFlightStatus.id = "map-flight-status";
+    mapFlightStatus.className = "map-flight-status";
+    mapFlightStatus.setAttribute("aria-live", "polite");
+    mapFlightStatus.textContent = "Interactive Flyway Map";
+    birdMapWrap.appendChild(mapFlightStatus);
+  }
+
+  if (mapSatBtn && !mapSatBtn.dataset.bound) {
+    mapSatBtn.dataset.bound = "1";
+    mapSatBtn.addEventListener("click", function() {
+      setMapLayerStyle("satellite");
+    });
+  }
+  if (mapTopoBtn && !mapTopoBtn.dataset.bound) {
+    mapTopoBtn.dataset.bound = "1";
+    mapTopoBtn.addEventListener("click", function() {
+      setMapLayerStyle("terrain");
+    });
+  }
+  if (mapReplayBtn && !mapReplayBtn.dataset.bound) {
+    mapReplayBtn.dataset.bound = "1";
+    mapReplayBtn.addEventListener("click", function() {
+      if (currentFlightCtx) startBirdFlight(currentFlightCtx);
+    });
+  }
+  if (mapFitBtn && !mapFitBtn.dataset.bound) {
+    mapFitBtn.dataset.bound = "1";
+    mapFitBtn.addEventListener("click", function() {
+      fitRouteBounds(true);
+    });
+  }
+}
+
+function setMapLayerStyle(styleName) {
+  currentMapStyle = styleName === "terrain" ? "terrain" : "satellite";
+  if (mapSatBtn) mapSatBtn.classList.toggle("is-active", currentMapStyle === "satellite");
+  if (mapTopoBtn) mapTopoBtn.classList.toggle("is-active", currentMapStyle === "terrain");
+  if (!leafletMap || !mapLayers) return;
+
+  if (currentMapStyle === "satellite") {
+    if (leafletMap.hasLayer(mapLayers.topoBase)) leafletMap.removeLayer(mapLayers.topoBase);
+    if (!leafletMap.hasLayer(mapLayers.satBase)) mapLayers.satBase.addTo(leafletMap);
+    if (!leafletMap.hasLayer(mapLayers.satLabels)) mapLayers.satLabels.addTo(leafletMap);
+  } else {
+    if (leafletMap.hasLayer(mapLayers.satBase)) leafletMap.removeLayer(mapLayers.satBase);
+    if (leafletMap.hasLayer(mapLayers.satLabels)) leafletMap.removeLayer(mapLayers.satLabels);
+    if (!leafletMap.hasLayer(mapLayers.topoBase)) mapLayers.topoBase.addTo(leafletMap);
+  }
+}
+
+function initLeafletMap() {
+  ensureMapDom();
+  if (!window.L || !birdMapCanvas) return null;
+  if (leafletMap) return leafletMap;
+
+  leafletMap = L.map(birdMapCanvas, {
+    zoomControl: true,
+    attributionControl: true,
+    scrollWheelZoom: true,
+    worldCopyJump: false
+  }).setView([CHATLAM_COORDS[1], CHATLAM_COORDS[0]], 5);
+
+  mapLayers = {
+    satBase: L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+      { attribution: "Tiles \u00A9 Esri World Imagery", maxZoom: 17 }
+    ),
+    satLabels: L.tileLayer(
+      "https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+      { attribution: "Esri Labels", maxZoom: 17, pane: "overlayPane" }
+    ),
+    topoBase: L.tileLayer(
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+      { attribution: "Tiles \u00A9 Esri World Topo", maxZoom: 17 }
+    )
+  };
+
+  setMapLayerStyle(currentMapStyle);
+  mapRouteLayer = L.layerGroup().addTo(leafletMap);
+  return leafletMap;
+}
+
+function stopBirdAnimation() {
+  if (flightRafId) {
+    cancelAnimationFrame(flightRafId);
+    flightRafId = 0;
+  }
+}
+
+function fitRouteBounds(animate) {
+  if (!leafletMap || !currentRouteBounds) return;
+  leafletMap.fitBounds(currentRouteBounds, {
+    paddingTopLeft: [46, 52],
+    paddingBottomRight: [46, 46],
+    maxZoom: currentRouteMaxZoom,
+    animate: !!animate,
+    duration: 0.65
+  });
+}
+
+function refreshMapAfterShow() {
+  if (!leafletMap || modalBackdrop.hidden) return;
+  leafletMap.invalidateSize(false);
+  fitRouteBounds(false);
+}
+
+window.addEventListener("resize", function() {
+  if (leafletMap && modalBackdrop && !modalBackdrop.hidden) {
+    leafletMap.invalidateSize(false);
+  }
+});
+
+function createPinElement(roleClass) {
+  var wrap = document.createElement("div");
+  wrap.className = "map-pin-node " + roleClass;
+  var pulse = document.createElement("span");
+  pulse.className = "map-pin-pulse";
+  var core = document.createElement("span");
+  core.className = "map-pin-core";
+  wrap.appendChild(pulse);
+  wrap.appendChild(core);
+  return wrap;
+}
+
+function createBirdSvg() {
+  var ns = "http://www.w3.org/2000/svg";
+  var svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 34 34");
+  svg.setAttribute("width", "32");
+  svg.setAttribute("height", "32");
+  svg.setAttribute("aria-hidden", "true");
+
+  var g = document.createElementNS(ns, "g");
+  g.setAttribute("class", "flying-bird-wings");
+
+  // Bird silhouette facing East (0 deg) so screen heading angle maps cleanly
+  var wings = document.createElementNS(ns, "path");
+  wings.setAttribute("d", "M 18 16 L 11 4 Q 16 7 21 15 L 28 17 L 21 19 Q 16 27 11 30 Z");
+  wings.setAttribute("fill", "#ffffff");
+  wings.setAttribute("stroke", "#0f172a");
+  wings.setAttribute("stroke-width", "1.6");
+  wings.setAttribute("stroke-linejoin", "round");
+  g.appendChild(wings);
+
+  var body = document.createElementNS(ns, "path");
+  body.setAttribute("d", "M 5 17 L 11 14.5 L 25 15.5 L 31 17 L 25 18.5 L 11 19.5 Z");
+  body.setAttribute("fill", "#fde68a");
+  body.setAttribute("stroke", "#0f172a");
+  body.setAttribute("stroke-width", "1.4");
+  body.setAttribute("stroke-linejoin", "round");
+  g.appendChild(body);
+
+  svg.appendChild(g);
+  return svg;
+}
+
+function buildCurvedLatLngs(llA, llB, bendRatio, steps, avoidLL) {
+  var crs = L.CRS.EPSG3857;
+  var pA = crs.project(L.latLng(llA));
+  var pB = crs.project(L.latLng(llB));
+  var dx = pB.x - pA.x;
+  var dy = pB.y - pA.y;
+  var dist = Math.hypot(dx, dy) || 1;
+  var mx = (pA.x + pB.x) / 2;
+  var my = (pA.y + pB.y) / 2;
+  var nx = -dy / dist;
+  var ny = dx / dist;
+
+  if (avoidLL) {
+    var pAvoid = crs.project(L.latLng(avoidLL));
+    var toAvoidX = pAvoid.x - mx;
+    var toAvoidY = pAvoid.y - my;
+    if (nx * toAvoidX + ny * toAvoidY > 0) {
+      nx = -nx;
+      ny = -ny;
+    }
+  } else if (ny < 0 && Math.abs(dx) > Math.abs(dy) * 0.5) {
+    nx = -nx;
+    ny = -ny;
+  }
+
+  var cx = mx + nx * dist * bendRatio;
+  var cy = my + ny * dist * bendRatio;
+  var pts = [];
+  for (var i = 0; i <= steps; i++) {
+    var t = i / steps;
+    var omt = 1 - t;
+    var x = omt * omt * pA.x + 2 * omt * t * cx + t * t * pB.x;
+    var y = omt * omt * pA.y + 2 * omt * t * cy + t * t * pB.y;
+    pts.push(crs.unproject(L.point(x, y)));
+  }
+  return pts;
+}
+
+function easeInOutSine(t) {
+  return -(Math.cos(Math.PI * t) - 1) / 2;
+}
+
+function interpolateArc(pts, frac) {
+  var clamped = Math.max(0, Math.min(1, frac));
+  var fIdx = clamped * (pts.length - 1);
+  var i0 = Math.floor(fIdx);
+  var i1 = Math.min(pts.length - 1, i0 + 1);
+  var sub = fIdx - i0;
+  var a = pts[i0];
+  var b = pts[i1];
+  return {
+    latLng: L.latLng(a.lat + (b.lat - a.lat) * sub, a.lng + (b.lng - a.lng) * sub),
+    nextLatLng: pts[Math.min(pts.length - 1, i0 + 2)] || b,
+    prevLatLng: pts[Math.max(0, i0 - 1)] || a
+  };
+}
+
+function startBirdFlight(ctx) {
+  stopBirdAnimation();
+  if (!ctx || !leafletMap) return;
+
+  var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reducedMotion) {
+    ctx.birdMarker.setLatLng(ctx.chatlamLL);
+    if (mapFlightStatus) {
+      mapFlightStatus.textContent = ctx.fromShort + " \u2192 Chatlam \u2192 " + ctx.toShort;
+    }
+    return;
+  }
+
+  var cycleMs = 6800;
+  var startTime = performance.now();
+  var lastAngle = 0;
+
+  function step(now) {
+    if (!leafletMap || (modalBackdrop && modalBackdrop.hidden) || currentFlightCtx !== ctx) {
+      flightRafId = 0;
+      return;
+    }
+    var u = ((now - startTime) % cycleMs) / cycleMs;
+    var sample = null;
+    var rotOpacity = "1";
+
+    if (u < 0.42) {
+      sample = interpolateArc(ctx.arcFrom, easeInOutSine(u / 0.42));
+      ctx.birdMarker.setLatLng(sample.latLng);
+      if (mapFlightStatus && ctx.lastStage !== 1) {
+        ctx.lastStage = 1;
+        mapFlightStatus.textContent = "Arriving from: " + ctx.fromShort;
+      }
+    } else if (u < 0.54) {
+      ctx.birdMarker.setLatLng(ctx.chatlamLL);
+      rotOpacity = "0.92";
+      if (mapFlightStatus && ctx.lastStage !== 2) {
+        ctx.lastStage = 2;
+        mapFlightStatus.textContent = "At Chatlam Wetland (" + ctx.season + ")";
+      }
+    } else if (u < 0.96) {
+      sample = interpolateArc(ctx.arcTo, easeInOutSine((u - 0.54) / 0.42));
+      ctx.birdMarker.setLatLng(sample.latLng);
+      if (mapFlightStatus && ctx.lastStage !== 3) {
+        ctx.lastStage = 3;
+        mapFlightStatus.textContent = "Goes to: " + ctx.toShort;
+      }
+    } else {
+      ctx.birdMarker.setLatLng(ctx.toLL);
+      rotOpacity = "0.2";
+      if (mapFlightStatus && ctx.lastStage !== 4) {
+        ctx.lastStage = 4;
+        mapFlightStatus.textContent = "Goes to: " + ctx.toShort;
+      }
+    }
+
+    if (sample && ctx.rotWrap) {
+      var p1 = leafletMap.latLngToContainerPoint(sample.prevLatLng);
+      var p2 = leafletMap.latLngToContainerPoint(sample.nextLatLng);
+      var dx = p2.x - p1.x;
+      var dy = p2.y - p1.y;
+      if (Math.hypot(dx, dy) > 0.35) {
+        lastAngle = Math.atan2(dy, dx) * (180 / Math.PI);
+      }
+      ctx.rotWrap.style.transform = "rotate(" + lastAngle.toFixed(1) + "deg)";
+    }
+    if (ctx.rotWrap) {
+      ctx.rotWrap.style.opacity = rotOpacity;
+    }
+
+    flightRafId = requestAnimationFrame(step);
+  }
+
+  ctx.lastStage = 0;
+  flightRafId = requestAnimationFrame(step);
+}
+
 function renderBirdMap(bird) {
-  birdMapWrap.replaceChildren();
+  stopBirdAnimation();
   var mig = bird.migration || {};
   var isRegional = (mig.mapScope === "regional");
 
-  // Map bounding box (Equirectangular)
-  // Flyway covers Africa, Europe, Siberia, Central Asia & India
-  // Regional zooms smoothly into South Asia / Himalayas / Kashmir
-  var bounds = isRegional
-    ? { minLon: 63, maxLon: 91, minLat: 11, maxLat: 42 }
-    : { minLon: -15, maxLon: 120, minLat: -16, maxLat: 70 };
-
-  var W = 640;
-  var H = 310;
-
-  function proj(pt) {
-    var x = ((pt[0] - bounds.minLon) / (bounds.maxLon - bounds.minLon)) * W;
-    var y = ((bounds.maxLat - pt[1]) / (bounds.maxLat - bounds.minLat)) * H;
-    return [x, y];
-  }
-
-  function polyPoints(coords) {
-    return coords.map(function(c) {
-      var p = proj(c);
-      return p[0].toFixed(1) + "," + p[1].toFixed(1);
-    }).join(" ");
-  }
-
-  var ns = "http://www.w3.org/2000/svg";
-  var svg = document.createElementNS(ns, "svg");
-  svg.setAttribute("viewBox", "0 0 " + W + " " + H);
-  svg.setAttribute("class", "bird-map-svg");
-  svg.setAttribute("role", "img");
-  svg.setAttribute("aria-label", "Migration and movement map for " + bird.english);
-
-  // Defs for directional arrowheads
-  var defs = document.createElementNS(ns, "defs");
-
-  function makeArrow(id, color) {
-    var m = document.createElementNS(ns, "marker");
-    m.setAttribute("id", id);
-    m.setAttribute("viewBox", "0 0 10 10");
-    m.setAttribute("refX", "7");
-    m.setAttribute("refY", "5");
-    m.setAttribute("markerWidth", "6");
-    m.setAttribute("markerHeight", "6");
-    m.setAttribute("orient", "auto-start-reverse");
-    var path = document.createElementNS(ns, "path");
-    path.setAttribute("d", "M 1 1 L 9 5 L 1 9 z");
-    path.setAttribute("fill", color);
-    m.appendChild(path);
-    return m;
-  }
-
-  defs.appendChild(makeArrow("arrow-from", "#c25e00"));
-  defs.appendChild(makeArrow("arrow-to", "#0f766e"));
-  svg.appendChild(defs);
-
-  // Sea background
-  var bg = document.createElementNS(ns, "rect");
-  bg.setAttribute("x", "0");
-  bg.setAttribute("y", "0");
-  bg.setAttribute("width", String(W));
-  bg.setAttribute("height", String(H));
-  bg.setAttribute("fill", "#dceaf1");
-  svg.appendChild(bg);
-
-  // Subtle lat/lon grid lines
-  var lonStep = isRegional ? 5 : 20;
-  var latStep = isRegional ? 5 : 15;
-  for (var lon = Math.ceil(bounds.minLon / lonStep) * lonStep; lon <= bounds.maxLon; lon += lonStep) {
-    var p1 = proj([lon, bounds.maxLat]);
-    var p2 = proj([lon, bounds.minLat]);
-    var line = document.createElementNS(ns, "line");
-    line.setAttribute("x1", p1[0].toFixed(1));
-    line.setAttribute("y1", "0");
-    line.setAttribute("x2", p2[0].toFixed(1));
-    line.setAttribute("y2", String(H));
-    line.setAttribute("stroke", "#cde0ea");
-    line.setAttribute("stroke-width", "1");
-    svg.appendChild(line);
-  }
-  for (var lat = Math.ceil(bounds.minLat / latStep) * latStep; lat <= bounds.maxLat; lat += latStep) {
-    var q1 = proj([bounds.minLon, lat]);
-    var q2 = proj([bounds.maxLon, lat]);
-    var hline = document.createElementNS(ns, "line");
-    hline.setAttribute("x1", "0");
-    hline.setAttribute("y1", q1[1].toFixed(1));
-    hline.setAttribute("x2", String(W));
-    hline.setAttribute("y2", q2[1].toFixed(1));
-    hline.setAttribute("stroke", "#cde0ea");
-    hline.setAttribute("stroke-width", "1");
-    svg.appendChild(hline);
-  }
-
-  // Landmasses
-  function addLand(coords, fill, stroke) {
-    var poly = document.createElementNS(ns, "polygon");
-    poly.setAttribute("points", polyPoints(coords));
-    poly.setAttribute("fill", fill || "#f2ede3");
-    poly.setAttribute("stroke", stroke || "#b4ab9d");
-    poly.setAttribute("stroke-width", "1.1");
-    poly.setAttribute("stroke-linejoin", "round");
-    svg.appendChild(poly);
-  }
-
-  addLand(GEO_EURASIA);
-  addLand(GEO_AFRICA);
-  addLand(GEO_MADAGASCAR);
-  addLand(GEO_SRILANKA);
-  addLand(GEO_BRITAIN);
-
-  // Inland seas
-  addLand(GEO_CASPIAN, "#dceaf1", "#b4ab9d");
-  addLand(GEO_BLACKSEA, "#dceaf1", "#b4ab9d");
-
-  // Himalayan mountain arc
-  var himLine = document.createElementNS(ns, "polyline");
-  himLine.setAttribute("points", polyPoints(GEO_HIMALAYAS));
-  himLine.setAttribute("fill", "none");
-  himLine.setAttribute("stroke", "#c2b399");
-  himLine.setAttribute("stroke-width", "3");
-  himLine.setAttribute("stroke-dasharray", "5,3");
-  himLine.setAttribute("stroke-linecap", "round");
-  svg.appendChild(himLine);
-
-  // Regional reference labels
-  function addGeoLabel(coords, text, size, color) {
-    var p = proj(coords);
-    if (p[0] < 12 || p[0] > W - 12 || p[1] < 12 || p[1] > H - 10) return;
-    var lbl = document.createElementNS(ns, "text");
-    lbl.setAttribute("x", p[0].toFixed(1));
-    lbl.setAttribute("y", p[1].toFixed(1));
-    lbl.setAttribute("font-size", size || "10");
-    lbl.setAttribute("font-weight", "600");
-    lbl.setAttribute("fill", color || "#7d7569");
-    lbl.setAttribute("text-anchor", "middle");
-    lbl.setAttribute("font-family", "system-ui, sans-serif");
-    lbl.textContent = text;
-    svg.appendChild(lbl);
-  }
-
-  if (isRegional) {
-    addGeoLabel([75.3, 34.8], "Kashmir Valley", "10", "#556859");
-    addGeoLabel([80.5, 33.0], "Ladakh & Tibet", "10", "#827868");
-    addGeoLabel([77.5, 27.5], "North Indian Plains", "10", "#827868");
-    addGeoLabel([77.5, 19.0], "Peninsular India", "10", "#827868");
-    addGeoLabel([67.0, 20.0], "Arabian Sea", "9.5", "#608396");
-    addGeoLabel([86.5, 17.0], "Bay of Bengal", "9.5", "#608396");
-  } else {
-    addGeoLabel([14.0, 50.0], "Europe", "10.5", "#827868");
-    addGeoLabel([82.0, 62.0], "Siberia / Northern Asia", "11", "#827868");
-    addGeoLabel([65.0, 47.0], "Central Asia", "10.5", "#827868");
-    addGeoLabel([46.0, 24.0], "Arabia", "10", "#827868");
-    addGeoLabel([22.0, 14.0], "Africa", "11", "#827868");
-    addGeoLabel([78.0, 20.5], "India", "11", "#827868");
-    addGeoLabel([85.0, 32.5], "Himalayas / Tibet", "9.5", "#8a7a5f");
-  }
-
-  // Curved route path builder
-  function curvedPath(a, b, bend) {
-    var mx = (a[0] + b[0]) / 2;
-    var my = (a[1] + b[1]) / 2;
-    var dx = b[0] - a[0];
-    var dy = b[1] - a[1];
-    var len = Math.hypot(dx, dy) || 1;
-    var nx = -dy / len;
-    var ny = dx / len;
-    var cx = mx + nx * bend;
-    var cy = my + ny * bend;
-    return "M " + a[0].toFixed(1) + " " + a[1].toFixed(1)
-         + " Q " + cx.toFixed(1) + " " + cy.toFixed(1)
-         + " " + b[0].toFixed(1) + " " + b[1].toFixed(1);
-  }
-
-  var cPt = proj(CHATLAM_COORDS);
   var fCoords = mig.fromCoords || [74.5, 34.4];
   var tCoords = mig.toCoords || [75.2, 33.7];
-  var fPt = proj(fCoords);
-  var tPt = proj(tCoords);
+  var fromLL = [fCoords[1], fCoords[0]];
+  var chatlamLL = [CHATLAM_COORDS[1], CHATLAM_COORDS[0]];
+  var toLL = [tCoords[1], tCoords[0]];
 
-  var distFrom = Math.hypot(fPt[0] - cPt[0], fPt[1] - cPt[1]);
-  var distTo   = Math.hypot(tPt[0] - cPt[0], tPt[1] - cPt[1]);
+  var fromFull = mig.fromLabel || "Kashmir Valley";
+  var toFull = mig.toLabel || "Local Wetlands";
+  var fromShort = fromFull.length > 26 ? fromFull.slice(0, 24) + "\u2026" : fromFull;
+  var toShort = toFull.length > 26 ? toFull.slice(0, 24) + "\u2026" : toFull;
 
-  // Ensure crisp readable label separation for local valley & regional species
-  if (distFrom < 42) {
-    fPt = [cPt[0] - 85, cPt[1] - 32];
+  var map = initLeafletMap();
+  if (map && mapRouteLayer) {
+    mapRouteLayer.clearLayers();
+
+    var arcFrom = buildCurvedLatLngs(fromLL, chatlamLL, 0.21, 48, toLL);
+    var arcTo = buildCurvedLatLngs(chatlamLL, toLL, 0.21, 48, fromLL);
+
+    // Ambient luminous glow trails beneath crisp animated dashed flight arcs
+    L.polyline(arcFrom, {
+      color: "#fbbf24",
+      weight: 6,
+      opacity: 0.32,
+      interactive: false
+    }).addTo(mapRouteLayer);
+
+    L.polyline(arcFrom, {
+      color: "#f59e0b",
+      weight: 3,
+      opacity: 0.96,
+      dashArray: "8 10",
+      className: "flight-arc-from",
+      interactive: false
+    }).addTo(mapRouteLayer);
+
+    L.polyline(arcTo, {
+      color: "#2dd4bf",
+      weight: 6,
+      opacity: 0.28,
+      interactive: false
+    }).addTo(mapRouteLayer);
+
+    L.polyline(arcTo, {
+      color: "#14b8a6",
+      weight: 2.8,
+      opacity: 0.96,
+      dashArray: "8 10",
+      className: "flight-arc-to",
+      interactive: false
+    }).addTo(mapRouteLayer);
+
+    // Smart non-overlapping tooltip directions
+    var bothNorth = (fromLL[0] >= chatlamLL[0] && toLL[0] >= chatlamLL[0]);
+    var fromDir = bothNorth ? "left" : (fromLL[0] >= chatlamLL[0] ? "top" : "bottom");
+    var toDir = bothNorth ? "right" : (toLL[0] <= chatlamLL[0] ? "bottom" : "top");
+    var chatDir = bothNorth ? "bottom" : (fromLL[1] > chatlamLL[1] ? "left" : "right");
+
+    function addBeacon(ll, roleClass, labelText, tipDir, extraTipClass) {
+      var pinEl = createPinElement(roleClass);
+      var m = L.marker(ll, {
+        icon: L.divIcon({
+          className: "map-pin-wrap " + roleClass,
+          html: pinEl,
+          iconSize: [18, 18],
+          iconAnchor: [9, 9]
+        }),
+        keyboard: false
+      }).addTo(mapRouteLayer);
+
+      var tipEl = document.createElement("span");
+      tipEl.textContent = labelText;
+      m.bindTooltip(tipEl, {
+        permanent: true,
+        direction: tipDir,
+        offset: [0, tipDir === "top" ? -8 : tipDir === "bottom" ? 8 : 0],
+        className: "bird-map-tooltip" + (extraTipClass ? " " + extraTipClass : "")
+      });
+      return m;
+    }
+
+    addBeacon(fromLL, "map-pin-from", "From: " + fromShort, fromDir, "");
+    addBeacon(toLL, "map-pin-to", "To: " + toShort, toDir, "");
+    addBeacon(chatlamLL, "map-pin-chatlam", "Chatlam Wetland", chatDir, "bird-map-tooltip-chatlam");
+
+    // Flying animated bird marker
+    var rotWrap = document.createElement("div");
+    rotWrap.className = "flying-bird-rotator";
+    rotWrap.appendChild(createBirdSvg());
+    var birdMarker = L.marker(fromLL, {
+      icon: L.divIcon({
+        className: "flying-bird-marker",
+        html: rotWrap,
+        iconSize: [34, 34],
+        iconAnchor: [17, 17]
+      }),
+      zIndexOffset: 1000,
+      interactive: false
+    }).addTo(mapRouteLayer);
+
+    currentRouteBounds = L.latLngBounds([fromLL, chatlamLL, toLL].concat(arcFrom).concat(arcTo));
+    currentRouteMaxZoom = isRegional ? 11 : 6;
+    fitRouteBounds(modalBackdrop && !modalBackdrop.hidden);
+
+    currentFlightCtx = {
+      arcFrom: arcFrom,
+      arcTo: arcTo,
+      chatlamLL: L.latLng(chatlamLL),
+      toLL: L.latLng(toLL),
+      birdMarker: birdMarker,
+      rotWrap: rotWrap,
+      fromShort: fromShort,
+      toShort: toShort,
+      season: bird.season || "Seasonal visitor",
+      lastStage: 0
+    };
+    startBirdFlight(currentFlightCtx);
   }
-  if (distTo < 42) {
-    tPt = [cPt[0] + 85, cPt[1] + 34];
-  }
-  if (Math.hypot(fPt[0] - tPt[0], fPt[1] - tPt[1]) < 65) {
-    fPt = [fPt[0] - 44, fPt[1]];
-    tPt = [tPt[0] + 44, tPt[1]];
-  }
-
-  // Route 1: Comes From -> Chatlam (Amber solid curved arrow)
-  var pFrom = document.createElementNS(ns, "path");
-  pFrom.setAttribute("d", curvedPath(fPt, cPt, -26));
-  pFrom.setAttribute("fill", "none");
-  pFrom.setAttribute("stroke", "#c25e00");
-  pFrom.setAttribute("stroke-width", "2.8");
-  pFrom.setAttribute("marker-end", "url(#arrow-from)");
-  svg.appendChild(pFrom);
-
-  // Route 2: Chatlam -> Goes To (Teal dashed curved arrow)
-  var pTo = document.createElementNS(ns, "path");
-  pTo.setAttribute("d", curvedPath(cPt, tPt, 26));
-  pTo.setAttribute("fill", "none");
-  pTo.setAttribute("stroke", "#0f766e");
-  pTo.setAttribute("stroke-width", "2.6");
-  pTo.setAttribute("stroke-dasharray", "6,4");
-  pTo.setAttribute("marker-end", "url(#arrow-to)");
-  svg.appendChild(pTo);
-
-  // Pins & Callouts
-  function addPin(pt, color, radius, label, dyOffset) {
-    var g = document.createElementNS(ns, "g");
-    var outer = document.createElementNS(ns, "circle");
-    outer.setAttribute("cx", pt[0].toFixed(1));
-    outer.setAttribute("cy", pt[1].toFixed(1));
-    outer.setAttribute("r", String(radius + 2.5));
-    outer.setAttribute("fill", "#ffffff");
-    outer.setAttribute("stroke", color);
-    outer.setAttribute("stroke-width", "1.5");
-    g.appendChild(outer);
-
-    var dot = document.createElementNS(ns, "circle");
-    dot.setAttribute("cx", pt[0].toFixed(1));
-    dot.setAttribute("cy", pt[1].toFixed(1));
-    dot.setAttribute("r", String(radius));
-    dot.setAttribute("fill", color);
-    g.appendChild(dot);
-
-    // Label pill clamped inside SVG bounds
-    var tx = Math.max(66, Math.min(W - 66, pt[0]));
-    var ty = Math.max(16, Math.min(H - 10, pt[1] + dyOffset));
-    var shortLbl = label.length > 26 ? label.slice(0, 24) + "…" : label;
-
-    var textEl = document.createElementNS(ns, "text");
-    textEl.setAttribute("x", tx.toFixed(1));
-    textEl.setAttribute("y", ty.toFixed(1));
-    textEl.setAttribute("font-size", "10");
-    textEl.setAttribute("font-weight", "700");
-    textEl.setAttribute("fill", color);
-    textEl.setAttribute("stroke", "#ffffff");
-    textEl.setAttribute("stroke-width", "3");
-    textEl.setAttribute("paint-order", "stroke");
-    textEl.setAttribute("text-anchor", "middle");
-    textEl.setAttribute("font-family", "system-ui, sans-serif");
-    textEl.textContent = shortLbl;
-    g.appendChild(textEl);
-
-    svg.appendChild(g);
-  }
-
-  addPin(fPt, "#c25e00", 5, "From: " + (mig.fromLabel || "Kashmir Valley"), fPt[1] < 40 ? 18 : -11);
-  addPin(tPt, "#0f766e", 5, "To: " + (mig.toLabel || "Local Wetlands"), tPt[1] > H - 30 ? -12 : 17);
-  addPin(cPt, "#20542c", 6.5, "Chatlam Wetland", -13);
-
-  birdMapWrap.appendChild(svg);
 
   // Update labels & summary
   if (mapScopePill) {
     mapScopePill.textContent = isRegional ? "Kashmir & South Asia Map" : "Central Asian Flyway Map";
   }
-  if (stepFromValue) stepFromValue.textContent = mig.fromLabel || "Kashmir Valley";
+  if (stepFromValue) stepFromValue.textContent = fromFull;
   if (stepChatlamValue) stepChatlamValue.textContent = bird.season || "Year-round";
-  if (stepToValue) stepToValue.textContent = mig.toLabel || "Local Valley & Wetlands";
+  if (stepToValue) stepToValue.textContent = toFull;
   if (migrationSummaryEl) migrationSummaryEl.textContent = mig.summary || "";
 }
 
@@ -5247,6 +5662,8 @@ function openModal(list, idx) {
   modalBackdrop.hidden = false;
   document.body.style.overflow = "hidden";
   if (modalContent) modalContent.scrollTop = 0;
+  refreshMapAfterShow();
+  setTimeout(refreshMapAfterShow, 140);
   closeBtn.focus();
 }
 
@@ -5324,6 +5741,7 @@ function showBirdInfo(bird) {
 
 function closeModal() {
   stopPronunciation();
+  stopBirdAnimation();
   modalBackdrop.hidden = true;
   document.body.style.overflow = "";
 }
@@ -5364,11 +5782,16 @@ var touchStartY = 0;
 
 if (modalContent) {
   modalContent.addEventListener("touchstart", function(e) {
+    if (e.target && e.target.closest && e.target.closest("#bird-map-wrap")) {
+      touchStartX = null;
+      return;
+    }
     touchStartX = e.changedTouches[0].screenX;
     touchStartY = e.changedTouches[0].screenY;
   }, { passive: true });
 
   modalContent.addEventListener("touchend", function(e) {
+    if (touchStartX === null) return;
     var diffX = e.changedTouches[0].screenX - touchStartX;
     var diffY = e.changedTouches[0].screenY - touchStartY;
     if (Math.abs(diffX) > 70 && Math.abs(diffX) > Math.abs(diffY) * 1.6) {
