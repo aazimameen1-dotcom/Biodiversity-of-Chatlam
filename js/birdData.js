@@ -1,0 +1,3612 @@
+/**
+ * Chatlam Birds - Complete Authentic Database (103 Species)
+ * Verified English, scientific, and Kashmiri names, ecological details, & migration routes.
+ */
+
+export const BIRD_DATABASE = [
+  {
+    "no": 1,
+    "id": "little-grebe",
+    "englishName": "Little Grebe",
+    "scientificName": "Tachybaptus ruficollis",
+    "kashmiriName": "Pind",
+    "kashmiriScript": "پِنٛڈ",
+    "category": "grebes-cormorants",
+    "categoryLabel": "Grebes & Cormorants",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Little_grebe_Zwergtaucher.jpg/960px-Little_grebe_Zwergtaucher.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_grebe",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round at Chatlam",
+    "habitat": "Open wetland pools, lotus beds & reed edges",
+    "diet": "Aquatic insects, tadpoles, mollusks & small fish",
+    "iucn": "Least Concern (LC)",
+    "description": "A small, plump waterbird with chestnut-red cheeks and neck in breeding season, and a distinctive pale yellow gape spot. Famous in Kashmir for diving underwater instantaneously without making a splash.",
+    "wikiExtract": "The little grebe, also known as the dabchick, is a member of the grebe family of water birds. The genus name is from Ancient Greek takhus \"fast\" and bapto \"to sink under\". The specific ruficollis is from Latin rufus \"red\" and Modern Latin -collis, \"-necked\", itself derived from Latin collum \"neck\".",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Central Asia",
+      "fromCoords": [
+        72,
+        39.5
+      ],
+      "toLabel": "Jhelum Basin & Ice-free Lakes (Winter)",
+      "toCoords": [
+        74.5,
+        33.6
+      ],
+      "summary": "Breeds in Chatlam's reed edges in summer; winter numbers grow with regional arrivals and shift locally to ice-free lakes and rivers during peak frost."
+    }
+  },
+  {
+    "no": 2,
+    "id": "great-cormorant",
+    "englishName": "Great Cormorant",
+    "scientificName": "Phalacrocorax carbo",
+    "kashmiriName": "Mong",
+    "kashmiriScript": "موٚنٛگ",
+    "category": "grebes-cormorants",
+    "categoryLabel": "Grebes & Cormorants",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2021-05-05_Phalacrocorax_carbo_carbo%2C_Killingworth_Lake%2C_Northumberland_1-1.jpg/960px-2021-05-05_Phalacrocorax_carbo_carbo%2C_Killingworth_Lake%2C_Northumberland_1-1.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_cormorant",
+    "photographer": "MPF",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Regional Visitor",
+    "season": "Oct – Mar (Peak winter)",
+    "habitat": "Open deep water, wooden stakes & banks",
+    "diet": "Fish caught by deep underwater pursuit diving",
+    "iucn": "Least Concern (LC)",
+    "description": "A large, heavy black waterbird with a hooked bill and yellow throat pouch. Often seen standing on wooden posts or wetland banks with its wings spread wide to dry in the sun after diving for fish.",
+    "wikiExtract": "The great cormorant, also known as just cormorant in Britain, as black shag or kawau in New Zealand, formerly also known as the great black cormorant across the Northern Hemisphere, the black cormorant in Australia, and the large cormorant in India, is a widespread member of the cormorant family of seabirds. It breeds in much of the Old World, Australasia, and the Atlantic coast of North America.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Southern Siberia",
+      "fromCoords": [
+        70,
+        52
+      ],
+      "toLabel": "Returns North to Central Asia (Spring)",
+      "toCoords": [
+        78,
+        53
+      ],
+      "summary": "Arrives from Central Asian and Eurasian lakes via the Central Asian Flyway to winter across Kashmir wetlands and northern Indian rivers."
+    }
+  },
+  {
+    "no": 3,
+    "id": "indian-pond-heron",
+    "englishName": "Indian Pond Heron",
+    "scientificName": "Ardeola grayii",
+    "kashmiriName": "Broku",
+    "kashmiriScript": "برٛوکوٗ",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Indian_pond_heron_%28Ardeola_grayii%29_non_breeding.jpg/960px-Indian_pond_heron_%28Ardeola_grayii%29_non_breeding.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Indian_pond_heron",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Shallow marsh edges, ditches & muddy banks",
+    "diet": "Frogs, small fish, dragonflies & aquatic crustaceans",
+    "iucn": "Least Concern (LC)",
+    "description": "Master of camouflage. Looks drab, streaked earthy-brown when hunched quietly on the water edge, but flashes startling pure white wings the instant it takes off.",
+    "wikiExtract": "The Indian pond heron or paddybird is a small heron. It is of Old World origins, breeding in southern Iran and east to the Indian subcontinent, Burma, and Sri Lanka. They are widespread and common but can be easily missed when they stalk prey at the edge of small water-bodies or even when they roost close to human habitations.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley Wetlands",
+      "fromCoords": [
+        74.5,
+        34.3
+      ],
+      "toLabel": "Local Valley Waterways & Plains",
+      "toCoords": [
+        75.3,
+        32.9
+      ],
+      "summary": "Resident across Chatlam and Kashmir's wetlands year-round, dispersing short distances along ice-free streams and lower valleys in harsh winters."
+    }
+  },
+  {
+    "no": 4,
+    "id": "black-crowned-night-heron",
+    "englishName": "Black-crowned Night Heron",
+    "scientificName": "Nycticorax nycticorax",
+    "kashmiriName": "Bor",
+    "kashmiriScript": "بور",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Nycticorax_nycticorax_457953189.jpg/960px-Nycticorax_nycticorax_457953189.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-crowned_night_heron",
+    "photographer": "ramidos",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Summer Breeder",
+    "season": "Mar – Oct (Some winter locally)",
+    "habitat": "Dense willow groves & reedbed margins",
+    "diet": "Fish, frogs & aquatic insects hunted at dusk/night",
+    "iucn": "Least Concern (LC)",
+    "description": "A stocky, thick-necked heron with a black crown and back, grey wings, white underparts, and glowing ruby-red eyes. Roosts quietly in willow trees by day and hunts fish during dusk and night.",
+    "wikiExtract": "The black-crowned night heron or black-capped night heron, commonly shortened to just night heron in Eurasia, is a medium-sized heron found throughout a large part of the world, including parts of Africa, Asia, Europe, and North and South America. In Australasia it is replaced by the closely related Nankeen night heron, with which it has hybridised in the area of contact.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North Indian Plains & Valley",
+      "fromCoords": [
+        76.5,
+        29
+      ],
+      "toLabel": "Returns South to Plains (Oct–Nov)",
+      "toCoords": [
+        78,
+        26
+      ],
+      "summary": "Roosts in willow thickets around Chatlam by day; many individuals disperse southwards toward the plains when valley marshes freeze."
+    }
+  },
+  {
+    "no": 5,
+    "id": "grey-heron",
+    "englishName": "Grey Heron",
+    "scientificName": "Ardea cinerea",
+    "kashmiriName": "Brag",
+    "kashmiriScript": "براگ",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Il_pescatore_solitario.jpg/960px-Il_pescatore_solitario.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Grey_heron",
+    "photographer": "Giacomo Cimino",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Winter Visitor",
+    "season": "Year-round (Peak Oct–Mar)",
+    "habitat": "Shallow wetland margins & flooded paddy edges",
+    "diet": "Fish, frogs, small reptiles & aquatic invertebrates",
+    "iucn": "Least Concern (LC)",
+    "description": "A tall, majestic grey wading bird with long skinny legs, a slender S-curved neck, and a sharp dagger-like yellow bill. Stands motionless in shallow water waiting for fish, giving rise to the famous Kashmiri proverb 'Brag hyoosh behoon'.",
+    "wikiExtract": "The grey heron is a long-legged wading bird of the heron family, Ardeidae, native throughout Europe, Asia, and most of Africa. It is resident in much of its range, but some populations from the more northern parts migrate southwards in autumn. A bird of wetland areas, it can be seen around lakes, rivers, ponds, marshes and on the sea coast. It feeds mostly on aquatic creatures which it catches after standing stationary beside or in the water, or stalking its prey through the shallows.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Kashmir Lakes",
+      "fromCoords": [
+        69,
+        44
+      ],
+      "toLabel": "North Indian Wetlands (Winter)",
+      "toCoords": [
+        77,
+        27.5
+      ],
+      "summary": "Both breeds in Kashmir wetlands and receives winter migrants from Central Asia; some birds continue south to North Indian wetlands."
+    }
+  },
+  {
+    "no": 6,
+    "id": "little-bittern",
+    "englishName": "Little Bittern",
+    "scientificName": "Ixobrychus minutus",
+    "kashmiriName": "Goi",
+    "kashmiriScript": "گوی",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Zwergdommel.jpg/960px-Zwergdommel.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_bittern",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Sep",
+    "habitat": "Dense Phragmites & Typha reedbeds",
+    "diet": "Small fish, frogs & marsh insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A small, shy heron of dense reedbeds. The male has a black crown and back with creamy-buff wing patches. Freezes vertically with its neck stretched upward to blend into the surrounding reeds.",
+    "wikiExtract": "The little bittern is a wading bird in the heron family, Ardeidae. This species was formerly placed in the genus Ixobrychus.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Indian Subcontinent & East Africa",
+      "fromCoords": [
+        44,
+        10
+      ],
+      "toLabel": "Migrates South for Winter (Sep–Oct)",
+      "toCoords": [
+        76.5,
+        20
+      ],
+      "summary": "Arrives in spring to nest discreetly inside Chatlam's dense reeds; departs southwards after breeding toward southern India and Africa."
+    }
+  },
+  {
+    "no": 7,
+    "id": "greylag-goose",
+    "englishName": "Greylag Goose",
+    "scientificName": "Anser anser",
+    "kashmiriName": "Anz",
+    "kashmiriScript": "آنٛز",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg/960px-Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Greylag_goose",
+    "photographer": "Diliff",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Nov – Mar",
+    "habitat": "Open marsh, grassy shores & wet meadows",
+    "diet": "Grasses, sedge shoots, submerged weeds & grains",
+    "iucn": "Least Concern (LC)",
+    "description": "A massive wild goose with grey-brown plumage, a heavy pink-orange bill, and pink legs. Flocks arrive in winter across the Himalayas from Central Asia and are celebrated widely in Kashmiri folk poetry and idioms.",
+    "wikiExtract": "The greylag goose is a species of large goose in the waterfowl family Anatidae and the type species of the genus Anser. It has mottled and barred grey and white plumage and an orange beak and pink legs. A large bird, it measures between 74 and 91 centimetres in length, with an average weight of 3.3 kilograms. Its distribution is widespread, with birds from the north of its range in Europe and Asia often migrating southwards to spend the winter in warmer places, although many populations are resident, even in the north. It is the ancestor of most breeds of domestic goose, having been domesticated at least as early as 1360 BCE. The genus name and specific epithet are from anser, the Latin for \"goose\". In the USA, its name has been spelled \"graylag\".",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Central Asian Steppes",
+      "fromCoords": [
+        71,
+        53
+      ],
+      "toLabel": "Returns North to Siberia (Mar)",
+      "toCoords": [
+        79,
+        54
+      ],
+      "summary": "Migrates south from Central Asian and Siberian lakes across the Himalayas to winter at Chatlam before flying north in March."
+    }
+  },
+  {
+    "no": 8,
+    "id": "mallard",
+    "englishName": "Mallard",
+    "scientificName": "Anas platyrhynchos",
+    "kashmiriName": "Niluj / Thuj",
+    "kashmiriScript": "نِلِج / تھُج",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg/960px-Anas_platyrhynchos_male_female_quadrat.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mallard",
+    "photographer": "Richard Bartz",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Breeder",
+    "season": "Oct – Mar (Breeds locally in summer)",
+    "habitat": "Open water, shallow marshes & reed margins",
+    "diet": "Aquatic plants, seeds, snails & water insects",
+    "iucn": "Least Concern (LC)",
+    "description": "The most common and familiar wild duck at Chatlam. The male (Niluj) has a brilliant emerald-green head, white neck ring, and yellow bill; the female (Thuj) is mottled brown with an orange and black bill.",
+    "wikiExtract": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa. It has been introduced to New Zealand, Australia, Peru, Brazil, Uruguay, Argentina, Chile, Colombia, the Falkland Islands, and South Africa. Belonging to the subfamily Anatinae of the waterfowl family Anatidae, mallards live in wetlands, eat water plants and small animals, and are social animals preferring to congregate in groups or flocks of varying sizes.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Central Asia",
+      "fromCoords": [
+        76,
+        57
+      ],
+      "toLabel": "Returns North in Spring (Mar–Apr)",
+      "toCoords": [
+        83,
+        57
+      ],
+      "summary": "Chatlam's most iconic winter duck arriving in thousands from Siberia and Central Asia; a small local population also nests in the reeds."
+    }
+  },
+  {
+    "no": 9,
+    "id": "northern-pintail",
+    "englishName": "Northern Pintail",
+    "scientificName": "Anas acuta",
+    "kashmiriName": "Sukh Pachan",
+    "kashmiriScript": "سُکھ پاچَن",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Northern_Pintails_%28Male_%26_Female%29_I_IMG_0911.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_pintail",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Oct – Mar",
+    "habitat": "Open shallow water & flooded marshes",
+    "diet": "Seeds, aquatic vegetation & mudflat invertebrates",
+    "iucn": "Least Concern (LC)",
+    "description": "An exceptionally slender, elegant duck with a long neck and needle-pointed tail. The male has a chocolate-brown head, white breast, and a white stripe running up each side of the neck.",
+    "wikiExtract": "The pintail or northern pintail is a duck species with wide geographic distribution that breeds in the northern areas of Europe and across the Palearctic and North America. It is migratory and winters south of its breeding range as far as the equator. Unusually for a bird with such a large range, it has no geographical subspecies, although the possibly conspecific duck Eaton's pintail is considered to be a separate species.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Northern Eurasia & Siberia",
+      "fromCoords": [
+        82,
+        61
+      ],
+      "toLabel": "Peninsular & North Indian Wetlands",
+      "toCoords": [
+        78,
+        21
+      ],
+      "summary": "Long-distance migrant from northern Siberia that winters at Chatlam and across Indian wetlands before returning north in spring."
+    }
+  },
+  {
+    "no": 10,
+    "id": "common-teal",
+    "englishName": "Common Teal",
+    "scientificName": "Anas crecca",
+    "kashmiriName": "Kues",
+    "kashmiriScript": "کئوٗس",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Eurasian_teal_%28Anas_crecca_crecca%29_male_Qingshui.jpg/960px-Eurasian_teal_%28Anas_crecca_crecca%29_male_Qingshui.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_teal",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Oct – Mar",
+    "habitat": "Shallow marsh pools & reed-bordered lagoons",
+    "diet": "Seeds, duckweed, midge larvae & small crustaceans",
+    "iucn": "Least Concern (LC)",
+    "description": "The smallest dabbling duck in Kashmir. The male has a chestnut head with a broad dark-green eye patch, finely pencilled grey sides, and a bright green wing patch (speculum). Very fast in flight.",
+    "wikiExtract": "The Eurasian teal, common teal, or Eurasian green-winged teal is a common and widespread duck that breeds in temperate Eurosiberia and migrates south in winter. The Eurasian teal is often called simply the teal due to being the only one of these small dabbling ducks in much of its range. The bird gives its name to the blue-green colour teal.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Northern Asia",
+      "fromCoords": [
+        84,
+        58
+      ],
+      "toLabel": "South Asian & Indian Wetlands",
+      "toCoords": [
+        78.5,
+        22
+      ],
+      "summary": "Fast-flying dabbling duck arriving from Siberian wetlands in October; winters abundantly at Chatlam and across India."
+    }
+  },
+  {
+    "no": 11,
+    "id": "northern-shoveler",
+    "englishName": "Northern Shoveler",
+    "scientificName": "Spatula clypeata",
+    "kashmiriName": "Honk",
+    "kashmiriScript": "ہونٛک",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Northern_shoveler_%28Spatula_clypeata%29_male_Marken.jpg/960px-Northern_shoveler_%28Spatula_clypeata%29_male_Marken.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_shoveler",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Occasional Breeder",
+    "season": "Oct – Apr",
+    "habitat": "Shallow muddy lagoons & nutrient-rich water",
+    "diet": "Plankton, tiny crustaceans & aquatic seeds strained by bill",
+    "iucn": "Least Concern (LC)",
+    "description": "Easily identified by its oversized, spatulate spoon bill used for filter-feeding on the water surface. The male has an iridescent bottle-green head, white breast, and chestnut-red belly.",
+    "wikiExtract": "The northern shoveler, often known simply as the shoveler where other related species do not occur, is a common and widespread duck. It breeds in northern areas of Europe and throughout the Palearctic and across most of North America, and winters in southern Europe, the Indian subcontinent, Southeast Asia, Central America, the Caribbean, and northern South America. It is a rare vagrant to Australia. In North America, it breeds along the southern edge of Hudson Bay and west of this body of water, and as far south as the Great Lakes west to Colorado, Nevada, and Oregon.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Kazakhstan & Southern Siberia",
+      "fromCoords": [
+        73,
+        54
+      ],
+      "toLabel": "Indian Subcontinent Wetlands",
+      "toCoords": [
+        78,
+        20.5
+      ],
+      "summary": "Migrates via the Central Asian Flyway from Eurasian steppes; notable breeding records have also been documented at Chatlam."
+    }
+  },
+  {
+    "no": 12,
+    "id": "eurasian-wigeon",
+    "englishName": "Eurasian Wigeon",
+    "scientificName": "Mareca penelope",
+    "kashmiriName": "Shierene Budun",
+    "kashmiriScript": "شیٖریٖن بُدُن",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Eurasian_wigeon_in_Sakai%2C_Osaka%2C_February_2016.jpg/960px-Eurasian_wigeon_in_Sakai%2C_Osaka%2C_February_2016.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_wigeon",
+    "photographer": "Laitche",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Nov – Mar",
+    "habitat": "Open wetland water & grassy marsh shores",
+    "diet": "Grazes tender marsh grasses & submerged plants",
+    "iucn": "Least Concern (LC)",
+    "description": "A compact duck where the male has a warm chestnut-red head with a creamy-yellow forehead stripe, a pinkish-grey breast, and pale grey flanks. Well known for its clear whistling flight call.",
+    "wikiExtract": "The Eurasian wigeon or European wigeon, also known as the widgeon or wigeon, is one of three extant species of wigeon in the dabbling duck genus Mareca. It is common and widespread within its Palearctic range.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Northern Siberia & Taiga",
+      "fromCoords": [
+        86,
+        61.5
+      ],
+      "toLabel": "North Indian Reservoirs & Marshes",
+      "toCoords": [
+        77.5,
+        26.5
+      ],
+      "summary": "Travels thousands of kilometers from northern Siberian breeding wetlands to winter on Chatlam's open waters."
+    }
+  },
+  {
+    "no": 13,
+    "id": "gadwall",
+    "englishName": "Gadwall",
+    "scientificName": "Mareca strepera",
+    "kashmiriName": "Budun",
+    "kashmiriScript": "بُدُن",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Gadwall-Anas-strepera.jpg/960px-Gadwall-Anas-strepera.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Gadwall",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Breeder",
+    "season": "Oct – Apr (Breeds locally)",
+    "habitat": "Open marshes, reedbeds & flooded fields",
+    "diet": "Submerged aquatic macrophytes, seeds & small insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A medium-sized duck with intricate grey and brown vermiculated plumage, a contrasting jet-black rear end, and a prominent white wing speculum visible in flight.",
+    "wikiExtract": "The gadwall is a common and widespread dabbling duck in the family Anatidae.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Southern Siberia",
+      "fromCoords": [
+        69,
+        50
+      ],
+      "toLabel": "North Indian Plains & Wetlands",
+      "toCoords": [
+        77,
+        26
+      ],
+      "summary": "Migrates from Central Asian steppes to winter across Chatlam; also noted as one of the breeding waterfowl species of Pampore wetlands."
+    }
+  },
+  {
+    "no": 14,
+    "id": "garganey",
+    "englishName": "Garganey",
+    "scientificName": "Spatula querquedula",
+    "kashmiriName": "Noer",
+    "kashmiriScript": "نویر",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Garganey%2C_Israel.jpg/960px-Garganey%2C_Israel.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Garganey",
+    "photographer": "YedidyaPopper",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Passage & Spring/Autumn Migrant",
+    "season": "Aug – Oct & Mar – Apr",
+    "habitat": "Shallow vegetated marshes & flooded sedges",
+    "diet": "Water beetles, larvae, seeds & floating plants",
+    "iucn": "Least Concern (LC)",
+    "description": "A small migratory dabbling duck. The male has a distinctive broad white crescent curving from above the eye to the back of the neck, a brown breast, and pale blue-grey forewings.",
+    "wikiExtract": "The garganey is a small dabbling duck. It breeds in much of Europe and across the Palearctic, but is strictly migratory, with the entire population moving to Africa, India, Bangladesh and Australasia during the winter of the Northern hemisphere, where large flocks can occur. This species was first described by Carl Linnaeus in his landmark 1758 10th edition of Systema Naturae. Like other small ducks such as the Eurasian teal, this species rises easily from the water with a fast twisting wader-like flight.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Central Asian Steppes",
+      "fromCoords": [
+        78,
+        55
+      ],
+      "toLabel": "Winters in Peninsular India & Sri Lanka",
+      "toCoords": [
+        78.5,
+        14
+      ],
+      "summary": "Stops over at Chatlam mainly on autumn and spring passage between northern Asian breeding grounds and southern Indian wintering wetlands."
+    }
+  },
+  {
+    "no": 15,
+    "id": "tufted-duck",
+    "englishName": "Tufted Duck",
+    "scientificName": "Aythya fuligula",
+    "kashmiriName": "Thauther",
+    "kashmiriScript": "تھوتھر",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Tufted_Duck_09_05_2025_02.jpg/960px-Tufted_Duck_09_05_2025_02.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tufted_duck",
+    "photographer": "Alexis Lours",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Nov – Mar",
+    "habitat": "Deeper open wetland basins",
+    "diet": "Mollusks, aquatic insects & submerged weeds by diving",
+    "iucn": "Least Concern (LC)",
+    "description": "A medium-sized diving duck. The male is entirely black with contrasting clean white flanks, bright yellow eyes, and a drooping crest (tuft) at the back of its head.",
+    "wikiExtract": "The tufted duck is a small diving duck with a population of nearly one million birds, found in northern Eurasia. They are partially migratory. The scientific name is derived from Ancient Greek aithuia, an unidentified seabird mentioned by authors such as Hesychius and Aristotle, and Latin fuligo 'soot' and gula 'throat'. It is a game bird.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Boreal Siberia & Northern Eurasia",
+      "fromCoords": [
+        81,
+        60
+      ],
+      "toLabel": "North & Central Indian Lakes",
+      "toCoords": [
+        77.5,
+        25.5
+      ],
+      "summary": "Arrives from northern boreal lakes in late autumn to spend winter diving in Chatlam's deeper clear-water zones."
+    }
+  },
+  {
+    "no": 16,
+    "id": "common-pochard",
+    "englishName": "Common Pochard",
+    "scientificName": "Aythya ferina",
+    "kashmiriName": "Khrokh",
+    "kashmiriScript": "کھروٚکھ",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Common_Pochard_2025_11_15_04.jpg/960px-Common_Pochard_2025_11_15_04.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_pochard",
+    "photographer": "Alexis Lours",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant (Central Asian Flyway)",
+    "season": "Nov – Mar",
+    "habitat": "Deep open water & vegetated lake beds",
+    "diet": "Submerged pondweeds, roots, snails & insect larvae",
+    "iucn": "Vulnerable (VU)",
+    "description": "An expert diving duck. The male has a rich rusty reddish-chestnut head, piercing red eyes, black breast, and pale silvery-grey body. Dives to the lake bed to feed on aquatic plants.",
+    "wikiExtract": "The common pochard, known simply as pochard in the United Kingdom, is a medium-sized diving duck in the family Anatidae. It is widespread across the Palearctic. It breeds primarily in Scandinavia and the steppe regions of Siberia, and winters farther south and west.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Western Siberia",
+      "fromCoords": [
+        71,
+        53
+      ],
+      "toLabel": "Indian Subcontinent Lakes",
+      "toCoords": [
+        77.5,
+        24.5
+      ],
+      "summary": "Expert diving duck migrating across the Pamirs and Himalayas from Central Asian steppes to winter in Kashmir."
+    }
+  },
+  {
+    "no": 17,
+    "id": "red-crested-pochard",
+    "englishName": "Red-crested Pochard",
+    "scientificName": "Netta rufina",
+    "kashmiriName": "Tsarow",
+    "kashmiriScript": "ژارَو",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/960px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Red-crested_pochard",
+    "photographer": "Diliff",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Local Breeder",
+    "season": "Oct – Apr",
+    "habitat": "Deep open water with rich submerged flora",
+    "diet": "Submerged aquatic plants, Charophytes & pondweeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A stunning diving duck. The male has a rounded, fluffy golden-orange head, a bright coral-red bill, a black breast and belly, and pure white flanks.",
+    "wikiExtract": "The red-crested pochard is a large diving duck. The scientific name is derived from Greek Netta \"duck\", and Latin rufina, \"golden-red\". Its breeding habitat is lowland marshes and lakes in southern Europe and it extends from the steppe and semi-desert areas on the Black Sea to Central Asia and Mongolia, wintering in the Indian subcontinent and Africa. It is somewhat migratory, and northern birds winter further south into north Africa.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Caspian – Central Asian Steppes",
+      "fromCoords": [
+        63,
+        45.5
+      ],
+      "toLabel": "North Indian Reservoirs & Marshes",
+      "toCoords": [
+        77.5,
+        26
+      ],
+      "summary": "Migrates from Central Asian brackish and freshwater lakes to winter at Chatlam, with occasional pairs staying to breed."
+    }
+  },
+  {
+    "no": 18,
+    "id": "ferruginous-pochard",
+    "englishName": "Ferruginous Pochard",
+    "scientificName": "Aythya nyroca",
+    "kashmiriName": "Harwat",
+    "kashmiriScript": "ہَروَت",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Aythya_nyroca_at_Martin_Mere.jpg/960px-Aythya_nyroca_at_Martin_Mere.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferruginous_duck",
+    "photographer": "Francis C. Franklin",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident Breeder & Winter Migrant",
+    "season": "Year-round (Peak Oct–Mar)",
+    "habitat": "Dense reed-fringed shallow pools",
+    "diet": "Aquatic seeds, roots, snails & water insects",
+    "iucn": "Near Threatened (NT)",
+    "description": "A small, rich chestnut-brown diving duck with pure white undertail feathers, striking white eyes in males, and a bright white wing bar visible when flying.",
+    "wikiExtract": "The ferruginous duck, also known as the ferruginous pochard, common white-eye or white-eyed pochard, is a medium-sized diving duck native to the Palearctic. The scientific name is derived from the Ancient Greek word, αἴθυιᾰ, an unknown seabird mentioned by authors including Hesychius and Aristotle, and the Russian word, нырок, the Russian word for pochard, which occurs in the bird's Russian common name.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Kashmir Valley",
+      "fromCoords": [
+        62,
+        45
+      ],
+      "toLabel": "Winters across Northern & Central India",
+      "toCoords": [
+        78.5,
+        23
+      ],
+      "summary": "Classified Near Threatened; breeds in Kashmir's dense reedbeds and receives winter migrants before birds shift south into India."
+    }
+  },
+  {
+    "no": 19,
+    "id": "ruddy-shelduck",
+    "englishName": "Ruddy Shelduck",
+    "scientificName": "Tadorna ferruginea",
+    "kashmiriName": "Tsakaow",
+    "kashmiriScript": "ژَکاو",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/2021-01-30_Ruddy_Shelduck_pair_at_Keoladeo%2C_Rajasthan%2C_India.jpg/960px-2021-01-30_Ruddy_Shelduck_pair_at_Keoladeo%2C_Rajasthan%2C_India.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruddy_shelduck",
+    "photographer": "Rohit Sharma & MPF",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter & Trans-Himalayan Migrant",
+    "season": "Nov – Mar",
+    "habitat": "Open marsh edges, mudflats & nearby fields",
+    "diet": "Grasses, sprouting shoots, insects & aquatic mollusks",
+    "iucn": "Least Concern (LC)",
+    "description": "A distinct, large orange-brown (cinnamon) duck with a pale buff head, black tail, and white wing patches with glossy green feathers. Almost always seen in devoted pairs.",
+    "wikiExtract": "The ruddy shelduck is a bird species in the family Anatidae. It is a distinctive waterfowl, 58 to 70 cm in length with a wingspan of 110 to 135 cm. It has orange-brown body plumage with a paler head, while the tail and the flight feathers in the wings are black, contrasting with the white wing-coverts. It is a migratory bird, wintering in the Indian subcontinent and breeding in southeastern Europe and central Asia, though there are small resident populations in North Africa. It has a loud honking call.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Ladakh & Tibetan Plateau Lakes",
+      "fromCoords": [
+        81,
+        33.5
+      ],
+      "toLabel": "Indian Riverbanks (Winter)",
+      "toCoords": [
+        78,
+        26.5
+      ],
+      "summary": "Breeds on high-altitude lakes of Ladakh and Tibet in summer, crossing high passes into Chatlam and Indian rivers for winter."
+    }
+  },
+  {
+    "no": 20,
+    "id": "common-merganser",
+    "englishName": "Common Merganser",
+    "scientificName": "Mergus merganser",
+    "kashmiriName": "Gagur",
+    "kashmiriScript": "گَگُر",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mergus_merganser_merganser_2078_%285561922560%29.jpg/960px-Mergus_merganser_merganser_2078_%285561922560%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_merganser",
+    "photographer": "Bengt Nyman",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Visitor",
+    "season": "Nov – Mar",
+    "habitat": "Clear open water & larger river channels",
+    "diet": "Fish caught using serrated saw-like bill",
+    "iucn": "Least Concern (LC)",
+    "description": "A large, fish-eating duck with a slender, serrated red bill. The male has a bottle-green head, black back, and creamy-white body with a salmon-pink blush.",
+    "wikiExtract": "The common merganser or goosander is a large sea duck of rivers and lakes in forested areas of Europe, Asia, and North America. The common merganser eats mainly fish. It nests in holes in trees. The name \"common merganser\" is used in North America, while \"goosander\" is used in Eurasia.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Ladakh, Indus & Upper Himalayan Rivers",
+      "fromCoords": [
+        78,
+        34.2
+      ],
+      "toLabel": "Kashmir Wetlands & Foothill Rivers",
+      "toCoords": [
+        75.2,
+        33.1
+      ],
+      "summary": "Moves down from freezing high-altitude Himalayan rivers and northern lakes into Kashmir's open water bodies each winter."
+    }
+  },
+  {
+    "no": 21,
+    "id": "pallas-s-fish-eagle",
+    "englishName": "Pallas's Fish Eagle",
+    "scientificName": "Haliaeetus leucoryphus",
+    "kashmiriName": "Goda grad / Loz",
+    "kashmiriScript": "گۄڈٕ گراد / لوز",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Pallas%27s_Fish_Eagle_%28_Haliaeetus_leucoryphus%29_2.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pallas%27s_fish_eagle",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Rare Winter & Wetland Visitor",
+    "season": "Nov – Mar",
+    "habitat": "Open wetland shores & large trees near water",
+    "diet": "Large fish, waterbirds & carrion",
+    "iucn": "",
+    "description": "A large, powerful eagle with dark brown wings, a pale buff-white head and throat, and a wide black tail with a broad white central band. An apex predator that snatches fish and waterbirds from the wetland.",
+    "wikiExtract": "Pallas's fish eagle, also known as Pallas's sea eagle or band-tailed fish eagle, is a large, brownish sea eagle. It breeds in the east Palearctic in Kazakhstan, Russia, Tajikistan, Turkmenistan, Uzbekistan, Mongolia, China, India, Nepal, Bangladesh, Myanmar and Bhutan. It is listed as Endangered on the IUCN Red List. It is partially migratory, with Central Asian birds wintering among the southern Asian birds in northern India, and also further west to the Persian Gulf.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Himalayan Foothill Lakes",
+      "fromCoords": [
+        68,
+        44
+      ],
+      "toLabel": "North Indian River Basins",
+      "toCoords": [
+        78.5,
+        26
+      ],
+      "summary": "Endangered fish-eating eagle recorded historically around large Himalayan wetlands and river basins across northern India."
+    }
+  },
+  {
+    "no": 22,
+    "id": "black-kite",
+    "englishName": "Black Kite",
+    "scientificName": "Milvus migrans",
+    "kashmiriName": "Gaunt",
+    "kashmiriScript": "گونٛٹ",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Schwarzmilan.jpg/960px-Schwarzmilan.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_kite",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Wetland skies, trees & surrounding settlements",
+    "diet": "Fish, carrion, small rodents & scraps",
+    "iucn": "Least Concern (LC)",
+    "description": "A familiar, medium-sized raptor with dark brown plumage and a distinctive shallowly forked tail. Frequently seen soaring effortlessly on thermal updrafts over water and nearby fields.",
+    "wikiExtract": "The black kite or fire kite is a medium-sized bird of prey in the family Accipitridae, which also includes many other diurnal raptors. It is thought to be the world's most abundant species of Accipitridae, although some populations have experienced dramatic declines or fluctuations. Current global population estimates run up to 6.7 million individuals.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Foothills",
+      "fromCoords": [
+        74.8,
+        34.2
+      ],
+      "toLabel": "Lower Valleys / Plains in Severe Winter",
+      "toCoords": [
+        75,
+        32.8
+      ],
+      "summary": "Ubiquitous resident soaring over Chatlam throughout the year, with some valley birds shifting toward Jammu foothills in peak snow."
+    }
+  },
+  {
+    "no": 23,
+    "id": "himalayan-griffon",
+    "englishName": "Himalayan Griffon",
+    "scientificName": "Gyps himalayensis",
+    "kashmiriName": "Gred",
+    "kashmiriScript": "گرؠد",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Himalayan_Griffon_%28Gyps_himalayensis%29.jpg/960px-Himalayan_Griffon_%28Gyps_himalayensis%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Himalayan_vulture",
+    "photographer": "Sahana M",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Wanderer",
+    "season": "Year-round (Soars over hills)",
+    "habitat": "Mountain ridges & open skies near wetlands",
+    "diet": "Carrion (scavenger across Himalayan slopes)",
+    "iucn": "Near Threatened (NT)",
+    "description": "A massive mountain vulture with broad wings, a pale creamy-buff body, dark wing feathers, and a feathered white neck ruff. Often seen cruising high over the surrounding mountain ridges.",
+    "wikiExtract": "The Himalayan vulture or Himalayan griffon vulture is an Old World vulture native to the Himalayas and foothills in North and Northeastern India, as well as the adjacent Tibetan Plateau. After the cinereous vulture, it is the second-largest Old World vulture species, and among the world's largest true raptors. It is listed as Near Threatened on the IUCN Red List. It is not to be confused with the Eurasian griffon vulture, which is a visually similar, sympatric species.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Greater Himalayas & Zabarwan Cliffs",
+      "fromCoords": [
+        75.8,
+        34.4
+      ],
+      "toLabel": "Forages over Valley & Foothills",
+      "toCoords": [
+        75.3,
+        33.1
+      ],
+      "summary": "Nests on high Himalayan cliffs and glides effortlessly on thermal updrafts over Pampore ridges and valley pastures."
+    }
+  },
+  {
+    "no": 24,
+    "id": "common-crane",
+    "englishName": "Common Crane",
+    "scientificName": "Grus grus",
+    "kashmiriName": "Hillaw",
+    "kashmiriScript": "ہِلَو",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Common_crane_grus_grus.jpg/960px-Common_crane_grus_grus.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_crane",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Passage & Rare Winter Migrant",
+    "season": "Oct – Nov & Feb – Mar",
+    "habitat": "Open marsh fringes & harvested fields",
+    "diet": "Grains, tubers, roots, insects & frogs",
+    "iucn": "Least Concern (LC)",
+    "description": "A tall, stately slate-grey bird with long legs, a long neck, a black and white head with a red crown patch, and drooping tail plumes. Celebrated for its bugling calls on migration.",
+    "wikiExtract": "The common crane, also known as the Eurasian crane, is a bird of the family Gruidae, the cranes. A medium-sized species, it is the only crane commonly found in Europe besides the demoiselle crane and the Siberian crane that only are regular in the far eastern part of the continent. Along with the sandhill crane, demoiselle crane and the brolga, it is one of only four crane species not currently classified as threatened with extinction or conservation dependent on the species level. Despite the species' large numbers, local extinctions and extirpations have taken place in part of its range, and an ongoing reintroduction project is underway in the United Kingdom.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Northern Central Asia",
+      "fromCoords": [
+        77,
+        56
+      ],
+      "toLabel": "Winters in Western & Central India",
+      "toCoords": [
+        72,
+        23.5
+      ],
+      "summary": "Migrates in V-formations from Siberian wetlands across the Himalayas toward Gujarat and Rajasthan, pausing at Kashmir marshes."
+    }
+  },
+  {
+    "no": 25,
+    "id": "baillon-s-crake",
+    "englishName": "Baillon's Crake",
+    "scientificName": "Zapornia pusilla",
+    "kashmiriName": "Grettu / Grallu",
+    "kashmiriScript": "گرؠٹُو / گرَلُو",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Porzana_pusilla_-_Mount_Annan_Botanical_Garden.jpg/960px-Porzana_pusilla_-_Mount_Annan_Botanical_Garden.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Baillon%27s_crake",
+    "photographer": "JJ Harrison",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Apr – Oct",
+    "habitat": "Dense flooded sedges & thick marsh grass",
+    "diet": "Aquatic insects, tiny snails & marsh seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A tiny, secretive marsh bird with a brown back flecked with white, blue-grey face and breast, and bold black-and-white barred flanks. Creeps unobtrusively through dense marsh grass.",
+    "wikiExtract": "Baillon's crake, also known as the marsh crake, is a small waterbird of the family Rallidae.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Kashmir Marshes",
+      "fromCoords": [
+        69,
+        43
+      ],
+      "toLabel": "Winters in Peninsular India",
+      "toCoords": [
+        77.5,
+        19
+      ],
+      "summary": "Secretive crake breeding in thick Kashmir marshes in summer before migrating south across the Indian subcontinent for winter."
+    }
+  },
+  {
+    "no": 26,
+    "id": "ruddy-breasted-crake",
+    "englishName": "Ruddy-breasted Crake",
+    "scientificName": "Zapornia fusca",
+    "kashmiriName": "Gillu",
+    "kashmiriScript": "گِلُو",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ruddy-breasted_Crake_%28Porzana_fusca%29_in_Kolkata_I_IMG_2677.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ruddy-breasted_crake",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Summer Breeder",
+    "season": "Apr – Oct (Some winter locally)",
+    "habitat": "Thick reeds, paddy margins & swampy grass",
+    "diet": "Water beetles, mollusks, worms & shoots",
+    "iucn": "Least Concern (LC)",
+    "description": "A small rail with a dark olive-brown back, rich reddish-chestnut head and breast, and white barring on its rear flanks and undertail coverts.",
+    "wikiExtract": "The ruddy-breasted crake, or ruddy crake, is a waterbird in the rail and crake family Rallidae, formerly included in the genus Porzana.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North Indian Wetlands & Plains",
+      "fromCoords": [
+        77,
+        28.5
+      ],
+      "toLabel": "Returns to Plains in Winter",
+      "toCoords": [
+        78,
+        25.5
+      ],
+      "summary": "Frequents dense reedbeds of Chatlam during warmer months, retreating partly to lower wetland basins during winter freezes."
+    }
+  },
+  {
+    "no": 27,
+    "id": "common-moorhen",
+    "englishName": "Common Moorhen",
+    "scientificName": "Gallinula chloropus",
+    "kashmiriName": "Tech",
+    "kashmiriScript": "ٹیٖچ",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Common_moorhen_%28Gallinula_chloropus%29_France.jpg/960px-Common_moorhen_%28Gallinula_chloropus%29_France.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_moorhen",
+    "photographer": "Alexis Lours",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Reedbed edges, ditches & floating weeds",
+    "diet": "Water plants, seeds, snails & aquatic insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A dark charcoal marsh bird with white flank streaks, white under the tail, and a bright red frontal shield with a yellow bill tip. Bobs its head continuously while swimming near reed margins.",
+    "wikiExtract": "The common moorhen, also known as the waterhen, is a bird species in the rail family (Rallidae). It is distributed across many parts of the Old World, across Africa, Europe, and Asia. It lives around well-vegetated marshes, ponds, canals and other wetlands. The species is not found in the polar regions or many tropical rainforests; generally it is one of the most common Old World rail species, together with the Eurasian coot in some regions.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Chatlam & Kashmir Valley Marshes",
+      "fromCoords": [
+        74.7,
+        34.2
+      ],
+      "toLabel": "Remains Year-round / Ice-free Channels",
+      "toCoords": [
+        74.9,
+        33.9
+      ],
+      "summary": "Common resident breeder at Chatlam that stays along unfrozen reed channels and spring-fed marshes all year."
+    }
+  },
+  {
+    "no": 28,
+    "id": "common-coot",
+    "englishName": "Common Coot",
+    "scientificName": "Fulica atra",
+    "kashmiriName": "Kollur / Kavput",
+    "kashmiriScript": "کولُر / کاوپُت",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Eurasian_Coot_2023_11_25_03.jpg/960px-Eurasian_Coot_2023_11_25_03.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_coot",
+    "photographer": "Alexis Lours",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Abundant Winter Migrant",
+    "season": "Year-round (Huge flocks Oct–Mar)",
+    "habitat": "Open deep and shallow wetland basins",
+    "diet": "Submerged water weeds, algae & mollusks",
+    "iucn": "Least Concern (LC)",
+    "description": "A sooty-black waterbird with a prominent white beak and white forehead shield. Feeds on submerged lake weeds and gathers in large groups on open water.",
+    "wikiExtract": "The Eurasian coot, also known as the common coot or Australian coot, is a member of the rail and crake bird family, the Rallidae. It is found in Europe, Asia, Australia, New Zealand and parts of North Africa. It has a slaty-black body, a glossy black head and a white bill with a white frontal shield. The sexes are similar in appearance.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Siberia (Winter Influx)",
+      "fromCoords": [
+        70,
+        50
+      ],
+      "toLabel": "North Indian Wetlands & Local Breeding",
+      "toCoords": [
+        77.5,
+        27
+      ],
+      "summary": "A resident breeder at Chatlam whose numbers swell dramatically in winter with thousands of Central Asian migrants."
+    }
+  },
+  {
+    "no": 29,
+    "id": "pheasant-tailed-jacana",
+    "englishName": "Pheasant-tailed Jacana",
+    "scientificName": "Hydrophasianus chirurgus",
+    "kashmiriName": "Gund Kaw",
+    "kashmiriScript": "گونٛد کاو",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pheasant-tailed_jacanas_%28Hydrophasianus_chirurgus%29_pair_cr.jpg/960px-Pheasant-tailed_jacanas_%28Hydrophasianus_chirurgus%29_pair_cr.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pheasant-tailed_jacana",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Sep",
+    "habitat": "Floating lotus, water lily & Trapa pads",
+    "diet": "Aquatic insects, snails & floating plant seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A summer visitor with an elongated pheasant-like tail, silky golden-yellow nape, and pure white wings. Its extraordinarily elongated toes enable it to walk gracefully over floating lotus leaves.",
+    "wikiExtract": "The pheasant-tailed jacana is a jacana in the monotypic genus Hydrophasianus. Like all other jacanas, they have elongated toes and nails that enable them to walk on floating vegetation in shallow lakes, their preferred habitat. They may also swim or wade in water reaching their body while foraging mainly for invertebrate prey. They are found in tropical Asia from Yemen in the west to the Philippines in the east and move seasonally in parts of their range. They are the only jacanas that migrate long distances and have different non-breeding and breeding plumages. The pheasant-tailed jacana forages by swimming or by walking on aquatic vegetation. Females are larger than males and are polyandrous, laying several clutches that are raised by different males in their harem.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular & Central Indian Wetlands",
+      "fromCoords": [
+        78,
+        23
+      ],
+      "toLabel": "Returns South to Indian Plains (Sep–Oct)",
+      "toCoords": [
+        78,
+        21
+      ],
+      "summary": "Arrives in Kashmir in spring from warmer Indian wetlands to breed on Chatlam's floating lily pads, returning south in autumn."
+    }
+  },
+  {
+    "no": 30,
+    "id": "greater-painted-snipe",
+    "englishName": "Greater Painted-Snipe",
+    "scientificName": "Rostratula benghalensis",
+    "kashmiriName": "Gug / Gugu",
+    "kashmiriScript": "گوٗگ / گوٗگوٗ",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Greater_Painted-snipe_%28Rostratula_benghalensis%29_male%2C_Kruger_NP_%2853247730001%29.jpg/960px-Greater_Painted-snipe_%28Rostratula_benghalensis%29_male%2C_Kruger_NP_%2853247730001%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Greater_painted-snipe",
+    "photographer": "Bernard DUPONT",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round (More visible Apr–Oct)",
+    "habitat": "Muddy marsh fringes & flooded paddy reed edges",
+    "diet": "Earthworms, snails, insects & marsh seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A striking, plump wader with large eyes and a curved bill tip. The female is more brightly colored than the male, with rich chestnut throat, white 'spectacles' around the eye, and dark bronze-green wings.",
+    "wikiExtract": "The greater painted-snipe is a species of wader in the small painted-snipe family Rostratulidae. It widely distributed across Africa and southern Asia and is found in a variety of wetland habitats, including swamps and the edges of larger water bodies such as lakes and rivers. This species is sexually dimorphic with the female being larger and more brightly coloured than the male. The female is normally polyandrous with the males incubating the eggs and caring for the young.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Marshes & North Indian Plains",
+      "fromCoords": [
+        76,
+        30
+      ],
+      "toLabel": "Shifts to Lower Plains in Winter Freeze",
+      "toCoords": [
+        76.5,
+        28.5
+      ],
+      "summary": "Crepuscular wader inhabiting muddy marsh covers; local birds shift slightly south or to lower altitudes during winter frost."
+    }
+  },
+  {
+    "no": 31,
+    "id": "little-ringed-plover",
+    "englishName": "Little Ringed Plover",
+    "scientificName": "Charadrius dubius",
+    "kashmiriName": "Kola Katij",
+    "kashmiriScript": "کولہٕ کٔتِج",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Charadrius_dubius_-_Little_ringed_plover_05.jpg/960px-Charadrius_dubius_-_Little_ringed_plover_05.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_ringed_plover",
+    "photographer": "Zeynel Cebeci",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Migrant",
+    "season": "Mar – Oct",
+    "habitat": "Muddy shores, shingle bars & drying banks",
+    "diet": "Tiny beetles, flies & shoreline worms",
+    "iucn": "Least Concern (LC)",
+    "description": "A small, active shoreline plover with brown upperparts, clean white underparts, a complete black neck ring, and a bright yellow ring around each eye. Runs in quick spurts along muddy shores.",
+    "wikiExtract": "The little ringed plover is a small plover native to the Old World. It has mostly brown upperparts, a black neckband and a black mask around the eye with a noticeable yellow eyering. Its forehead, belly and the rest of the breast are white. A migratory species, it breeds in open gravel areas near freshwater, including gravel pits, islands and river edges. Its diet consists mainly of insects and worms, which it forages for in muddy areas.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Plains of India & Pakistan",
+      "fromCoords": [
+        76.5,
+        26
+      ],
+      "toLabel": "Returns South to Indian Plains (Oct)",
+      "toCoords": [
+        77.5,
+        22
+      ],
+      "summary": "Breeds on gravelly riverbeds and muddy wetland margins around Kashmir in spring and summer, wintering across the Indian plains."
+    }
+  },
+  {
+    "no": 32,
+    "id": "red-wattled-lapwing",
+    "englishName": "Red-wattled Lapwing",
+    "scientificName": "Vanellus indicus",
+    "kashmiriName": "Hatatut",
+    "kashmiriScript": "ہَتاتُت",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Red-wattled_lapwing_%28Vanellus_indicus%29_Photograph_by_Shantanu_Kuveskar.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Red-wattled_lapwing",
+    "photographer": "Shantanu Kuveskar",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Wetland bunds, dry banks & saffron field edges",
+    "diet": "Beetles, caterpillars, snails & field insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A conspicuous brown and white ground bird with a glossy black breast, white ear patches, long yellow legs, and fleshy red wattles in front of each eye. Known for its loud 'did-he-do-it' alarm call.",
+    "wikiExtract": "The red-wattled lapwing is an Asian lapwing or large plover, a wader in the family Charadriidae. Like other lapwings they are ground birds that are incapable of perching. Their characteristic loud alarm calls are indicators of human or animal movements and the sounds have been variously rendered as did he do it or pity to do it leading to the colloquial name of did-he-do-it bird. Usually seen in pairs or small groups not far from water, they sometimes form large aggregations in the non-breeding season (winter). They nest in a ground scrape laying three to four camouflaged eggs. Adults near the nest fly around, diving at potential predators while calling noisily. The cryptically patterned chicks hatch and immediately follow their parents to feed, hiding by lying low on the ground or in the grass when threatened.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Pampore Plains",
+      "fromCoords": [
+        74.7,
+        34.1
+      ],
+      "toLabel": "Local Valley Farmlands & Meadows",
+      "toCoords": [
+        75.1,
+        33.7
+      ],
+      "summary": "Noisy year-round sentinel of Chatlam's embankments and surrounding agricultural fields, moving only locally during snow."
+    }
+  },
+  {
+    "no": 33,
+    "id": "northern-lapwing",
+    "englishName": "Northern Lapwing",
+    "scientificName": "Vanellus vanellus",
+    "kashmiriName": "Greese Maharaz",
+    "kashmiriScript": "گریٖس مہاراز",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Northern-Lapwing-Vanellus-vanellus.jpg/960px-Northern-Lapwing-Vanellus-vanellus.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Northern_lapwing",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant",
+    "season": "Nov – Mar",
+    "habitat": "Damp pastures, muddy flats & open marshes",
+    "diet": "Earthworms, beetles & grassland invertebrates",
+    "iucn": "Near Threatened (NT)",
+    "description": "A spectacular wader with an unmistakable long, upcurved crest, iridescent green-purple upperparts, black chest, and white belly. Named 'Greese Maharaz' (Peasant King) in Kashmiri for its regal appearance.",
+    "wikiExtract": "The northern lapwing, also known as the peewit or pewit, tuit or tewit, green plover, or pyewipe or just lapwing, is a bird in the lapwing subfamily. It is common through temperate Eurosiberia.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Eurasian Steppes",
+      "fromCoords": [
+        67,
+        51
+      ],
+      "toLabel": "Returns North in Spring (Mar)",
+      "toCoords": [
+        77,
+        52
+      ],
+      "summary": "Regal crested lapwing arriving in late autumn from Central Asian grasslands to forage in wet Pampore fields before flying north."
+    }
+  },
+  {
+    "no": 34,
+    "id": "common-snipe",
+    "englishName": "Common Snipe",
+    "scientificName": "Gallinago gallinago",
+    "kashmiriName": "Chah",
+    "kashmiriScript": "چاہ",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Common_snipe_%28Gallinago_gallinago%29_2022.jpg/960px-Common_snipe_%28Gallinago_gallinago%29_2022.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_snipe",
+    "photographer": "TRinaud",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Passage Visitor",
+    "season": "Sep – Apr",
+    "habitat": "Boggy marsh edges & muddy reed margins",
+    "diet": "Earthworms, insect larvae & mud invertebrates",
+    "iucn": "Least Concern (LC)",
+    "description": "A cryptically patterned wading bird with an extraordinarily long, straight bill. Feeds by probing deeply into wet mud for earthworms and flies up in an explosive zigzag trajectory when flushed.",
+    "wikiExtract": "The common snipe is a small, stocky wader native to the Old World, where it breeds in marshes, bogs, tundra and wet meadows. It is usually shy and well-camouflaged, foraging in soft mud mainly for insects and earthworms but also some plant material. During courtship, males perform a \"winnowing\" display; flying high in circles and then taking shallow dives to produce a \"drumming\" sound by vibrating the tail feathers.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Northern Central Asia",
+      "fromCoords": [
+        82,
+        59
+      ],
+      "toLabel": "Indian Marshes & Flooded Plains",
+      "toCoords": [
+        78,
+        22.5
+      ],
+      "summary": "Migrates from northern Eurasian bogs to winter throughout muddy Kashmir marshes and wetlands across the Indian subcontinent."
+    }
+  },
+  {
+    "no": 35,
+    "id": "common-sandpiper",
+    "englishName": "Common Sandpiper",
+    "scientificName": "Actitis hypoleucos",
+    "kashmiriName": "Kola Kavin",
+    "kashmiriScript": "کولہٕ کاوِن",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Actitis_hypoleucos_-_Laem_Pak_Bia.jpg/960px-Actitis_hypoleucos_-_Laem_Pak_Bia.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_sandpiper",
+    "photographer": "JJ Harrison",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Apr – Oct",
+    "habitat": "Muddy banks, culverts & rocky stream edges",
+    "diet": "Insects, spiders & small crustaceans",
+    "iucn": "Least Concern (LC)",
+    "description": "A small, energetic wader with grey-brown upperparts, white underparts, and a distinctive white spur extending onto the shoulder. Constantly bobs its tail and flies with stiff, bowed wings low over water.",
+    "wikiExtract": "The common sandpiper is a small Palearctic wader. This bird and its American sister species, the spotted sandpiper, make up the genus Actitis. They are parapatric and replace each other geographically; stray birds of either species may settle down with breeders of the other and hybridize. Hybridization has also been reported between the common sandpiper and the green sandpiper, a member of the closely related genus Tringa.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India & Coastal Wetlands",
+      "fromCoords": [
+        77.5,
+        19
+      ],
+      "toLabel": "Winters across Southern India",
+      "toCoords": [
+        77.5,
+        14.5
+      ],
+      "summary": "Breeds along Kashmiri streams and wetland shores in summer (as well as northern ranges), migrating south across India for winter."
+    }
+  },
+  {
+    "no": 36,
+    "id": "eurasian-woodcock",
+    "englishName": "Eurasian Woodcock",
+    "scientificName": "Scolopax rusticola",
+    "kashmiriName": "Zar Batchi",
+    "kashmiriScript": "زَر بَچی",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Woodcock_earthworm.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_woodcock",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Altitudinal & Winter Migrant",
+    "season": "Oct – Mar (Breeds higher forests)",
+    "habitat": "Damp willow thickets, scrub & marsh woods",
+    "diet": "Earthworms, slugs & soil insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A stocky woodland and wet-scrub wading bird with beautifully mottled leaf-brown plumage, large dark eyes set high on its head for 360-degree vision, and a long straight bill.",
+    "wikiExtract": "The Eurasian woodcock is a medium-small wading bird found in temperate and subarctic Eurasia. It has cryptic camouflage to suit its woodland habitat, with reddish-brown upperparts and buff-coloured underparts. Its eyes are set far back on its head to give it 360-degree vision and it probes in the ground for food with its long, sensitive bill, making it vulnerable to cold weather when the ground remains frozen.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Upper Himalayan Forests & Central Asia",
+      "fromCoords": [
+        75.6,
+        34.4
+      ],
+      "toLabel": "Valley Willows & Foothill Scrub",
+      "toCoords": [
+        75.2,
+        32.9
+      ],
+      "summary": "Nests in damp upper Himalayan forests in summer and descends to valley willow thickets and lower foothills in autumn and winter."
+    }
+  },
+  {
+    "no": 37,
+    "id": "black-winged-stilt",
+    "englishName": "Black-winged Stilt",
+    "scientificName": "Himantopus himantopus",
+    "kashmiriName": "Longzeyat",
+    "kashmiriScript": "لونٛگزیات",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Black-winged_stilt_%28Himantopus_himantopus%29_Pearaing.jpg/960px-Black-winged_stilt_%28Himantopus_himantopus%29_Pearaing.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-winged_stilt",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Spring/Summer & Passage Visitor",
+    "season": "Mar – Oct",
+    "habitat": "Shallow muddy lagoons & flooded marshes",
+    "diet": "Aquatic insects, brine flies & tadpoles",
+    "iucn": "Least Concern (LC)",
+    "description": "A graceful black-and-white wading bird with extraordinarily long, pink legs, a thin straight black bill, and contrasting glossy black wings. Wades delicately through shallows.",
+    "wikiExtract": "The black-winged stilt is a widely distributed, very long-legged wader in the avocet and stilt family Recurvirostridae. Its scientific name is sometimes used to generalize a single, almost cosmopolitan species. Alternatively, it is restricted to the form that is widespread in Europe, Asia and Africa, which equals the nominate subspecies group of H. himantopus sensu lato. Meanwhile, the black-necked and white-backed stilts both inhabit the Americas; the pied stilt ranges from Australia and New Zealand. Today, most sources accept between one and four actual species.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North & Central Indian Plains",
+      "fromCoords": [
+        76.5,
+        25.5
+      ],
+      "toLabel": "Returns South to Indian Wetlands",
+      "toCoords": [
+        77,
+        21
+      ],
+      "summary": "Moves northward into Kashmir wetlands during warmer months from the Indian plains and returns south before winter freezes."
+    }
+  },
+  {
+    "no": 38,
+    "id": "whiskered-tern",
+    "englishName": "Whiskered Tern",
+    "scientificName": "Chlidonias hybrida",
+    "kashmiriName": "Krew / Kresh",
+    "kashmiriScript": "کرؠو / کرؠش",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Whiskered_tern_%28Chlidonias_hybrida_delalandii%29.jpg/960px-Whiskered_tern_%28Chlidonias_hybrida_delalandii%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Whiskered_tern",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Apr – Sep",
+    "habitat": "Open water surface & floating vegetation",
+    "diet": "Small surface fish, dragonflies & tadpoles",
+    "iucn": "Least Concern (LC)",
+    "description": "A marsh tern that swoops low over the water surface to pick insects and tiny fish. In summer plumage, it has a black cap, contrasting white cheeks, dark grey belly, and red bill.",
+    "wikiExtract": "The whiskered tern is a tern in the family Laridae. The genus name is from Ancient Greek khelidonios, \"swallow-like\", from khelidon, \"swallow\". The specific hybridus is Latin for hybrid; Peter Simon Pallas thought it might be a hybrid of white-winged black tern and common tern, writing \"Sterna fissipes [Chlidonias leucopterus] et Hirundine [Sterna hirundo] natam\".",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India & Coastal Marshes",
+      "fromCoords": [
+        78,
+        17.5
+      ],
+      "toLabel": "Winters along Indian Coasts & Lakes",
+      "toCoords": [
+        77.5,
+        13
+      ],
+      "summary": "Arrives at Kashmir lakes and Chatlam in summer to breed near floating vegetation, migrating south to Indian coasts for winter."
+    }
+  },
+  {
+    "no": 39,
+    "id": "blue-rock-pigeon",
+    "englishName": "Blue Rock Pigeon",
+    "scientificName": "Columba livia",
+    "kashmiriName": "Jungli Kotur",
+    "kashmiriScript": "جَنٛگلی کوتُر",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/960px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rock_dove",
+    "photographer": "william_stephens",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Cliffs, village buildings & open fields",
+    "diet": "Grains, weed seeds & pulses",
+    "iucn": "Least Concern (LC)",
+    "description": "A bluish-grey pigeon with iridescent feathers on its neck and two prominent black bars across each wing. Common around rocky hills and wetland perimeters.",
+    "wikiExtract": "The rock dove, also known as the common pigeon or rock pigeon, is a member of the bird family Columbidae. In common usage, it is often simply referred to as the \"pigeon\", although the rock dove is the wild form of the bird; the pigeons familiar to most people are the domesticated forms of the wild rock dove.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Zabarwan Ridges",
+      "fromCoords": [
+        74.9,
+        34.08
+      ],
+      "toLabel": "Local Valley Farmlands",
+      "toCoords": [
+        74.93,
+        33.95
+      ],
+      "summary": "Non-migratory resident throughout Pampore, rocky foothills, and nearby villages year-round."
+    }
+  },
+  {
+    "no": 40,
+    "id": "eurasian-collared-dove",
+    "englishName": "Eurasian Collared Dove",
+    "scientificName": "Streptopelia decaocto",
+    "kashmiriName": "Kukil",
+    "kashmiriScript": "کُکِل",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg/960px-2022-04-06_Streptopelia_decaocto%2C_Plovdiv%2C_Bulgaria_1.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_collared_dove",
+    "photographer": "stevem4560",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Willow groves, orchards & village gardens",
+    "diet": "Seeds, fallen grains & berries",
+    "iucn": "Least Concern (LC)",
+    "description": "A pale, sandy-grey dove with a narrow black half-collar edged in white around the back of its neck. Known for its gentle cooing call in gardens and willow groves.",
+    "wikiExtract": "The Eurasian collared dove, often called the collared dove, is a dove species from the genus Streptopelia. It is grey-buff to pinkish-grey, and has a black half-collar edged with white on its nape, alluding to the name. It is native to Europe, Asia, and North Africa. It has also been introduced to Japan, North and Central America, and select Caribbean islands.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley",
+      "fromCoords": [
+        74.8,
+        34.1
+      ],
+      "toLabel": "Local Foothills & Farmlands",
+      "toCoords": [
+        75,
+        33.8
+      ],
+      "summary": "Resident breeder across Pampore orchards and trees around Chatlam throughout all seasons."
+    }
+  },
+  {
+    "no": 41,
+    "id": "oriental-turtle-dove",
+    "englishName": "Oriental Turtle Dove",
+    "scientificName": "Streptopelia orientalis",
+    "kashmiriName": "Wan Kukil",
+    "kashmiriScript": "وَن کُکِل",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/2026-08-27_Streptopelia_orientalis_in_Chitose.jpg/960px-2026-08-27_Streptopelia_orientalis_in_Chitose.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriental_turtle_dove",
+    "photographer": "J. Patrick Fischer",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Altitudinal Migrant",
+    "season": "Mar – Oct (Some winter in foothills)",
+    "habitat": "Wooded groves, willow edges & open fields",
+    "diet": "Seeds, grains & weed shoots",
+    "iucn": "Least Concern (LC)",
+    "description": "A larger woodland dove with warm rufous-scalloped wing feathers and a distinct black-and-silver striped patch on each side of the neck.",
+    "wikiExtract": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae. The species has a wide native distribution range from Central Asia east across Asia to Japan. The populations show variations in the patterning of plumage and have been designated into at least six named subspecies. Populations in the higher latitudes tend to migrate south in winter, while those closer to the tropics are sedentary. Vagrants have been recorded in North America and Europe. The species is predominantly granivorous and forages on the ground.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Northern & Central Indian Plains",
+      "fromCoords": [
+        77,
+        25
+      ],
+      "toLabel": "Returns to Indian Foothills & Plains",
+      "toCoords": [
+        76.5,
+        27
+      ],
+      "summary": "Breeds across Kashmiri woodlands and valley margins in spring and summer before shifting down to Indian plains for winter."
+    }
+  },
+  {
+    "no": 42,
+    "id": "slaty-headed-parakeet",
+    "englishName": "Slaty-headed Parakeet",
+    "scientificName": "Psittacula himalayana",
+    "kashmiriName": "Shoga",
+    "kashmiriScript": "شوگہٕ",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Slaty-headed_Parakeet_%2846098374481%29.jpg/960px-Slaty-headed_Parakeet_%2846098374481%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Slaty-headed_parakeet",
+    "photographer": "Koshy Koshy",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Seasonal Valley Visitor",
+    "season": "Oct – Apr in Valley (Breeds hills)",
+    "habitat": "Orchards, tall willows & wooded slopes",
+    "diet": "Fruits, tree buds, nuts & seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A Himalayan parakeet with vivid green body plumage, a dark slate-grey head, an orange-yellow bill, and a long blue tail with a yellow tip.",
+    "wikiExtract": "The slaty-headed parakeet is the only psittacid species to exhibit altitudinal migration. The species' range extends from Pakistan, to Western Himalayas in India through Nepal and Bhutan and up to the Eastern Himalayas in the northeastern Indian state of Arunachal Pradesh. They descend to the valleys in winter, approximately during the last week of October.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Forested Zabarwan & Himalayan Slopes",
+      "fromCoords": [
+        75.4,
+        34.15
+      ],
+      "toLabel": "Descends to Valley Orchards & Towns",
+      "toCoords": [
+        74.9,
+        33.95
+      ],
+      "summary": "Nests in mid-elevation Himalayan forests in summer and descends in noisy flocks into valley groves during autumn and winter."
+    }
+  },
+  {
+    "no": 43,
+    "id": "rose-ringed-parakeet",
+    "englishName": "Rose-ringed Parakeet",
+    "scientificName": "Psittacula krameri",
+    "kashmiriName": "Tota",
+    "kashmiriScript": "توتہٕ",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg/960px-African_Rose-ringed_Parakeet%2C_Tendaba%2C_Gambia_1.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rose-ringed_parakeet",
+    "photographer": "danielskatz",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Orchards, poplar avenues & gardens",
+    "diet": "Fruits, blossoms, buds & cereal seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A bright green parakeet with a heavy red hooked beak and long tail. Adult males exhibit a distinct pink and black neck ring.",
+    "wikiExtract": "The rose-ringed parakeet, also known as the ring-necked parakeet, or colloquially as the Indian ringneck, is a medium-sized parrot in the genus Psittacula, of the family Psittaculidae. It has a disjunct native range in tropical northern Africa and the Indian subcontinent, and is now introduced into many other parts of the world where populations have established themselves having been bred for the exotic pet trade and then escaped.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley Towns & Orchards",
+      "fromCoords": [
+        74.82,
+        34.08
+      ],
+      "toLabel": "Local Valley & Lower Foothills",
+      "toCoords": [
+        75,
+        33.85
+      ],
+      "summary": "Adaptable resident cavity-nester inhabiting tall trees and orchards near Chatlam year-round."
+    }
+  },
+  {
+    "no": 44,
+    "id": "common-cuckoo",
+    "englishName": "Common Cuckoo",
+    "scientificName": "Cuculus canorus",
+    "kashmiriName": "Hor Kuk",
+    "kashmiriScript": "ہور کُک",
+    "category": "pigeons-doves-parakeets",
+    "categoryLabel": "Pigeons, Doves & Parakeets",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Cuckoo_%2851169010335%29.jpg/960px-Cuckoo_%2851169010335%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_cuckoo",
+    "photographer": "Andy Morffew",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Aug",
+    "habitat": "Willow thickets, orchards & reed margins",
+    "diet": "Hairy caterpillars, beetles & large insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A dove-like grey bird with barred underparts, famous for its iconic two-note 'cuck-oo' call echoing across the valley in spring.",
+    "wikiExtract": "The cuckoo, common cuckoo, European cuckoo or Eurasian cuckoo is a member of the cuckoo order of birds, Cuculiformes, which includes the roadrunners, the anis and the coucals.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Eastern & Southern Africa",
+      "fromCoords": [
+        35,
+        -5
+      ],
+      "toLabel": "Returns to East & Southern Africa (Sep)",
+      "toCoords": [
+        40,
+        -7
+      ],
+      "summary": "Remarkable long-distance migrant flying across Arabia and the Indian Ocean from Africa to breed in Kashmir each spring."
+    }
+  },
+  {
+    "no": 45,
+    "id": "small-blue-kingfisher",
+    "englishName": "Small Blue Kingfisher",
+    "scientificName": "Alcedo atthis",
+    "kashmiriName": "Kola Tonch",
+    "kashmiriScript": "کولہٕ ٹونٛچ",
+    "category": "kingfishers",
+    "categoryLabel": "Kingfishers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Alcedo_atthis_-England-8_%28cropped%29.jpg/960px-Alcedo_atthis_-England-8_%28cropped%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Small_blue_kingfisher",
+    "photographer": "Tony Wood",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Clear wetland channels, willow perches & streams",
+    "diet": "Tiny fish, tadpoles & aquatic insects",
+    "iucn": "",
+    "description": "A tiny, dazzling jewel-like bird with sparkling cobalt-blue upperparts and bright rufous-orange underparts. Darts like an arrow over water, plunge-diving to catch small fish.",
+    "wikiExtract": "Small blue kingfisher is a common name for several birds and may refer to:Alcedo atthis, widely distributed in Eurasia and North Africa\nAlcedo coerulescens, native to Indonesia",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Chatlam Channels & Kashmir Streams",
+      "fromCoords": [
+        74.8,
+        34.1
+      ],
+      "toLabel": "Ice-free Springs & Jhelum Tributaries",
+      "toCoords": [
+        74.95,
+        33.85
+      ],
+      "summary": "Resident along Chatlam's spring-fed outflow channels year-round, shifting locally to running streams if shallow water freezes."
+    }
+  },
+  {
+    "no": 46,
+    "id": "white-breasted-kingfisher",
+    "englishName": "White-breasted Kingfisher",
+    "scientificName": "Halcyon smyrnensis",
+    "kashmiriName": "Bud Kola Tonch",
+    "kashmiriScript": "بَڈ کولہٕ ٹونٛچ",
+    "category": "kingfishers",
+    "categoryLabel": "Kingfishers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg/960px-White-throated_kingfisher_%28Halcyon_smyrnensis%29_Galle.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/White-throated_kingfisher",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Wetland edges, fields, perches & gardens",
+    "diet": "Fish, frogs, lizards, grasshoppers & beetles",
+    "iucn": "Least Concern (LC)",
+    "description": "A large, magnificent kingfisher with electric-blue wings and back, dark chocolate head and belly, bright white throat and breast, and a large red dagger bill. Perches on willows overlooking water.",
+    "wikiExtract": "The white-throated kingfisher also known as the white-breasted kingfisher is a tree kingfisher, widely distributed in Asia from the Sinai east through the Indian subcontinent to China and Indonesia. This kingfisher is a resident over much of its range, although some populations may make short distance movements. It can often be found well away from water where it feeds on a wide range of prey that includes small reptiles, amphibians, crabs, small rodents and even birds. During the breeding season they call loudly in the mornings from prominent perches including the tops of buildings in urban areas or on wires.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Pampore",
+      "fromCoords": [
+        74.85,
+        34.05
+      ],
+      "toLabel": "Local Valley Fields & Streams",
+      "toCoords": [
+        75.05,
+        33.85
+      ],
+      "summary": "Bold year-round resident often perched conspicuously on willows and poles overlooking Chatlam and adjacent fields."
+    }
+  },
+  {
+    "no": 47,
+    "id": "little-cormorant",
+    "englishName": "Little Cormorant",
+    "scientificName": "Microcarbo niger",
+    "kashmiriName": "Lokut Mong",
+    "kashmiriScript": "لوکُٹ موٚنٛگ",
+    "category": "grebes-cormorants",
+    "categoryLabel": "Grebes & Cormorants",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Little_Cormorant%2C_Nalbari_District%2C_Assam_280714.jpg/330px-Little_Cormorant%2C_Nalbari_District%2C_Assam_280714.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_cormorant",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Regional Visitor",
+    "season": "Year-round",
+    "habitat": "Shallow wetland lagoons & submerged branches",
+    "diet": "Small fish & frogs caught underwater",
+    "iucn": "Least Concern (LC)",
+    "description": "A smaller, compact all-black cormorant with a shorter bill and longer tail than the Great Cormorant. Commonly seen perched on wetland stakes or diving for small fish in shallow marsh waters.",
+    "wikiExtract": "The little cormorant is a member of the cormorant family of seabirds. Slightly smaller than the Indian cormorant it lacks a peaked head and has a shorter beak. It is widely distributed across the Indian subcontinent and extends east to Java, where it is sometimes called the Javanese cormorant. It forages singly or sometimes in loose groups in lowland freshwater bodies, including small ponds, large lakes, streams and sometimes coastal estuaries. Like other cormorants, it is often found perched on a waterside rock with its wings spread out after coming out of the water. The entire body is black in the breeding season but the plumage is brownish, and the throat has a small whitish patch in the non-breeding season. These birds breed gregariously in trees, often joining other waterbirds at heronries.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North Indian Rivers & Kashmir Lakes",
+      "fromCoords": [
+        75.5,
+        31.5
+      ],
+      "toLabel": "Valley Wetlands & Jhelum Basin",
+      "toCoords": [
+        74.7,
+        34.2
+      ],
+      "summary": "Frequent across Kashmir's lower wetlands and rivers, shifting locally among ice-free water bodies during mid-winter."
+    }
+  },
+  {
+    "no": 48,
+    "id": "great-egret",
+    "englishName": "Great Egret",
+    "scientificName": "Ardea alba",
+    "kashmiriName": "Dodh Brag",
+    "kashmiriScript": "دۄدھ براگ",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Great_Egret_%28Ardea_alba%29_in_Breeding_Plumage%2C_Cape_May_County%2C_New_Jersey%2C_USA_%28cropped%29.png/330px-Great_Egret_%28Ardea_alba%29_in_Breeding_Plumage%2C_Cape_May_County%2C_New_Jersey%2C_USA_%28cropped%29.png",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_egret",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Winter Migrant",
+    "season": "Oct – Mar (Some year-round)",
+    "habitat": "Open marsh shallows & flooded edges",
+    "diet": "Fish, amphibians, large insects & small mammals",
+    "iucn": "Least Concern (LC)",
+    "description": "A tall, stately pure-white heron with a long S-curved neck, sharp yellow bill, and dark legs. Stalks patiently through shallow wetland water in search of fish and amphibians.",
+    "wikiExtract": "The great egret, also known as the common egret, large egret, great white egret, or great white heron, is a large, widely distributed egret. The four subspecies occur in Asia, Africa, the Americas, and southern Europe. Recently, it has also been spreading to more northern areas of Europe. Distributed across most of the tropical and warmer temperate regions of the world, it builds tree nests in colonies close to water.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & North Indian Plains",
+      "fromCoords": [
+        68,
+        44
+      ],
+      "toLabel": "North Indian Plains & Marshes",
+      "toCoords": [
+        77.5,
+        27
+      ],
+      "summary": "Widespread heron foraging solitarily in Chatlam's shallows; regional and Central Asian individuals augment valley numbers in winter."
+    }
+  },
+  {
+    "no": 49,
+    "id": "little-egret",
+    "englishName": "Little Egret",
+    "scientificName": "Egretta garzetta",
+    "kashmiriName": "Brate / Neel Braght",
+    "kashmiriScript": "بریٹ / نیٖل براغت",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Little_egret_%28Egretta_garzetta%29_Photograph_by_Shantanu_Kuveskar.jpg/330px-Little_egret_%28Egretta_garzetta%29_Photograph_by_Shantanu_Kuveskar.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_egret",
+    "photographer": "Shantanu Kuveskar",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round (Peak spring–autumn)",
+    "habitat": "Shallow mudflats, paddy edges & marshes",
+    "diet": "Small fish, tadpoles & aquatic insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A slender snow-white heron distinguished by its slender black bill, long black legs, and bright yellow feet used to stir up prey in muddy shallows.",
+    "wikiExtract": "The little egret is a species of small heron in the family Ardeidae. It is a white bird with a slender black beak, long black legs and, in the western race, yellow feet. As an aquatic bird, it feeds in shallow water and on land, consuming a variety of small creatures. It breeds colonially, often with other species of water birds, making a platform nest of sticks in a tree, bush or reed bed. A clutch of three to five bluish-green eggs is laid and incubated by both parents for about three weeks. The young fledge at about six weeks of age.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & North Indian Plains",
+      "fromCoords": [
+        75.8,
+        31
+      ],
+      "toLabel": "Returns to Lower Plains in Winter Frost",
+      "toCoords": [
+        76.2,
+        29.5
+      ],
+      "summary": "Forages actively in Chatlam shallows; parts of the valley population disperse southward when winter temperatures drop."
+    }
+  },
+  {
+    "no": 50,
+    "id": "cattle-egret",
+    "englishName": "Cattle Egret",
+    "scientificName": "Bubulcus ibis",
+    "kashmiriName": "Brate",
+    "kashmiriScript": "بریٹ",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Kuhreiher_am_Strand_in_%C3%84gypten_9528BE.jpg/330px-Kuhreiher_am_Strand_in_%C3%84gypten_9528BE.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_cattle_egret",
+    "photographer": "Kora27",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Summer Breeder",
+    "season": "Mar – Oct (Some winter in foothills)",
+    "habitat": "Grazing pastures, marsh banks & paddy fields",
+    "diet": "Grasshoppers, crickets, flies & frogs",
+    "iucn": "Least Concern (LC)",
+    "description": "A stocky white egret with a yellow bill that often forages in flocks near grazing livestock and damp pastures bordering wetlands and paddy fields.",
+    "wikiExtract": "The western cattle egret is a species of heron found in the tropics, subtropics and warm temperate zones. Formerly, most taxonomic authorities lumped this species and the eastern cattle egret together, but the two cattle egrets are now treated as separate species. Despite the similarities in plumage to the egrets of the genus Egretta, it is more closely related to the herons of Ardea. Originally native to parts of Africa, southwest Asia and southern Europe, it has undergone a rapid expansion in its distribution and successfully colonised much of the New World in the last century.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Plains of Punjab & North India",
+      "fromCoords": [
+        75.5,
+        30.5
+      ],
+      "toLabel": "Returns South in Autumn",
+      "toCoords": [
+        76.5,
+        28.5
+      ],
+      "summary": "Commonly follows grazing livestock around Chatlam's borders during warm months, shifting to lower plains in severe winter."
+    }
+  },
+  {
+    "no": 51,
+    "id": "purple-heron",
+    "englishName": "Purple Heron",
+    "scientificName": "Ardea purpurea",
+    "kashmiriName": "Braeg",
+    "kashmiriScript": "بریگ",
+    "category": "herons-bitterns",
+    "categoryLabel": "Herons & Bitterns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Ardpur2_%28cropped%29.jpg/330px-Ardpur2_%28cropped%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Purple_heron",
+    "photographer": "Pierre Dalous",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Local Migrant",
+    "season": "Apr – Oct",
+    "habitat": "Dense tall reedbeds & cattail stands",
+    "diet": "Fish, frogs, snakes & water insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A tall, slender heron with rich chestnut-purple plumage, dark slate wings, and a striped snake-like neck. Favors dense reedbeds where it hunts quietly among aquatic vegetation.",
+    "wikiExtract": "The purple heron is a wide-ranging heron species. It breeds in Africa, central and southern Europe, and southern and eastern Palearctic. The Western Palearctic populations migrate between breeding and wintering habitats whereas the African and tropical-Asian populations are primarily sedentary, except for occasional dispersive movements.\nIt is similar in appearance to the more common grey heron but is slightly smaller, more slender and has darker plumage. It is also a more evasive bird, favouring densely vegetated habitats near water, particularly reed beds. It hunts for a range of prey including fish, rodents, frogs and insects, either stalking them or standing waiting in ambush.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North & Central Indian Marshes",
+      "fromCoords": [
+        77.5,
+        26
+      ],
+      "toLabel": "Returns South to Indian Wetlands",
+      "toCoords": [
+        78,
+        23
+      ],
+      "summary": "Skulks among tall emergent reeds around Kashmir wetlands in spring and summer before migrating south to Indian marshes."
+    }
+  },
+  {
+    "no": 52,
+    "id": "bar-headed-goose",
+    "englishName": "Bar-headed Goose",
+    "scientificName": "Anser indicus",
+    "kashmiriName": "Anz",
+    "kashmiriScript": "آنٛز",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bar-headed_Goose_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg/330px-Bar-headed_Goose_in_Kaziranga_National_Park_March_2025_by_Tisha_Mukherjee_02.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bar-headed_goose",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Trans-Himalayan Winter Visitor",
+    "season": "Nov – Mar",
+    "habitat": "Open marshes, sandbars & winter crop fields",
+    "diet": "Marsh grasses, sedges & young cereal shoots",
+    "iucn": "Least Concern (LC)",
+    "description": "A pale grey migratory goose marked by two bold black bars across the back of its white head. Famous for migrating over the high Himalayan peaks to winter across Kashmir's wetlands.",
+    "wikiExtract": "The bar-headed goose is a goose that breeds in Central Asia in colonies of thousands near mountain lakes and winters in South Asia, as far south as peninsular India. It lays three to eight eggs at a time in a ground nest. It is known for the extreme altitudes it reaches when migrating across the Himalayas.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Ladakh & Tibetan Plateau Lakes",
+      "fromCoords": [
+        82,
+        33.5
+      ],
+      "toLabel": "North & Central Indian Wetlands",
+      "toCoords": [
+        78.5,
+        25.5
+      ],
+      "summary": "World's highest-flying goose; crosses the Himalayas from Ladakh and Tibet to visit Kashmir and winter across North India."
+    }
+  },
+  {
+    "no": 53,
+    "id": "common-shelduck",
+    "englishName": "Common Shelduck",
+    "scientificName": "Tadorna tadorna",
+    "kashmiriName": "Chaakav",
+    "kashmiriScript": "چاکاو",
+    "category": "ducks-geese",
+    "categoryLabel": "Ducks & Geese",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Common_Shelduck_%28Tadorna_tadorna%29_%2826499348215%29.jpg/330px-Common_Shelduck_%28Tadorna_tadorna%29_%2826499348215%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_shelduck",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Uncommon Winter Migrant",
+    "season": "Dec – Feb",
+    "habitat": "Open water & brackish/muddy shores",
+    "diet": "Aquatic invertebrates, mollusks & small crustaceans",
+    "iucn": "Least Concern (LC)",
+    "description": "A striking goose-like duck with contrasting white body plumage, a broad chestnut breast band, a glossy dark-green head, and a bright red bill. An uncommon but notable winter visitor at Chatlam.",
+    "wikiExtract": "The common shelduck is a waterfowl species of the shelduck genus Tadorna. It is widespread and common in the Palearctic, in Europe and northwest Africa mainly breeding on temperate coasts, saline pools and estuaries, and in Asia on inland salt lakes; increasingly it is also using open freshwater habitats inland. Wintering is in temperate to subtropical regions.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asian Saline Lakes & Steppes",
+      "fromCoords": [
+        65,
+        46.5
+      ],
+      "toLabel": "Returns to Central Asia in Spring",
+      "toCoords": [
+        73,
+        48
+      ],
+      "summary": "Rare but celebrated winter migrant recorded at Chatlam, traveling from Central Asian steppe lakes via the Central Asian Flyway."
+    }
+  },
+  {
+    "no": 54,
+    "id": "western-marsh-harrier",
+    "englishName": "Western Marsh Harrier",
+    "scientificName": "Circus aeruginosus",
+    "kashmiriName": "Alurh",
+    "kashmiriScript": "اَلُرھ",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/M%C3%A4nnliche_Rohrweihe_im_Flug_04.jpg/330px-M%C3%A4nnliche_Rohrweihe_im_Flug_04.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_marsh_harrier",
+    "photographer": "Stephan Sprinz",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant",
+    "season": "Oct – Apr",
+    "habitat": "Soars low over reedbeds & marshes",
+    "diet": "Frogs, small waterbirds, voles & marsh reptiles",
+    "iucn": "Least Concern (LC)",
+    "description": "A medium-sized wetland raptor that quarters low over reedbeds with its wings held in a shallow V-shape while scanning for frogs, rodents, and waterbirds.",
+    "wikiExtract": "The western marsh harrier is a large harrier, a bird of prey from temperate and subtropical western Eurasia and adjacent Africa. It is also known as the Eurasian marsh harrier. Formerly, a number of relatives were included in C. aeruginosus, which was then known as \"marsh harrier\". The related taxa are now generally considered to be separate species: the eastern marsh harrier, the Papuan harrier of eastern Asia and the Wallacea, the swamp harrier of Australasia and the Madagascar marsh harrier of the western Indian Ocean islands.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Southern Siberia",
+      "fromCoords": [
+        72,
+        51
+      ],
+      "toLabel": "Indian Wetlands & Grasslands",
+      "toCoords": [
+        78,
+        22
+      ],
+      "summary": "Iconic wetland raptor arriving in autumn from Central Asian reedbeds to patrol Chatlam's Typha marshes all winter."
+    }
+  },
+  {
+    "no": 55,
+    "id": "eurasian-sparrowhawk",
+    "englishName": "Eurasian Sparrowhawk",
+    "scientificName": "Accipiter nisus",
+    "kashmiriName": "Varyul / Tseri Suh",
+    "kashmiriScript": "ؤریُل / ژیری سُہ",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D0%AF%D1%81%D1%82%D1%80%D0%B5%D0%B1-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B5%D0%BB%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%28Accipiter_nisus%2C_m%29%2C_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg/330px-%D0%AF%D1%81%D1%82%D1%80%D0%B5%D0%B1-%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B5%D0%BB%D1%8F%D1%82%D0%BD%D0%B8%D0%BA_%28Accipiter_nisus%2C_m%29%2C_%D0%98%D0%B7%D0%BC%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_sparrowhawk",
+    "photographer": "Dion Art",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Winter Visitor",
+    "season": "Year-round",
+    "habitat": "Willow groves, gardens & woodland edges",
+    "diet": "Small songbirds & sparrows",
+    "iucn": "Least Concern (LC)",
+    "description": "An agile, short-winged hawk built for weaving rapidly through willow groves and orchards in pursuit of small songbirds.",
+    "wikiExtract": "The Eurasian sparrowhawk, also known as the northern sparrowhawk or simply the sparrowhawk, is a small bird of prey in the family Accipitridae. Adult male Eurasian sparrowhawks have bluish grey upperparts and orange-barred underparts; females and juveniles are brown above with brown barring below. The female is up to 25% larger than the male – one of the greatest size differences between the sexes in any bird species. Though it is a predator which specialises in catching woodland birds, the Eurasian sparrowhawk can be found in any habitat and often hunts garden birds in towns and cities. Males tend to take smaller birds, including tits, finches and sparrows; females catch primarily thrushes and starlings but are capable of killing birds weighing 500 g (18 oz) or more.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Himalayan Forests & Central Asia",
+      "fromCoords": [
+        74,
+        42
+      ],
+      "toLabel": "Kashmir Valley & Foothills (Winter)",
+      "toCoords": [
+        75.3,
+        32.8
+      ],
+      "summary": "Breeds in forested slopes and receives northern migrants in winter, hunting silently along Chatlam's willow borders."
+    }
+  },
+  {
+    "no": 56,
+    "id": "common-kestrel",
+    "englishName": "Common Kestrel",
+    "scientificName": "Falco tinnunculus",
+    "kashmiriName": "Boher",
+    "kashmiriScript": "بوہَر",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Common_kestrel_falco_tinnunculus.jpg/330px-Common_kestrel_falco_tinnunculus.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_kestrel",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Winter Visitor",
+    "season": "Year-round",
+    "habitat": "Open meadows, saffron fields & embankments",
+    "diet": "Grasshoppers, beetles, voles & lizards",
+    "iucn": "Least Concern (LC)",
+    "description": "A small rufous-backed falcon easily recognized by its habit of hovering stationary in mid-air over open meadows and saffron fields before dropping onto insects or voles.",
+    "wikiExtract": "The common kestrel, also known as the European kestrel, Eurasian kestrel, Old World kestrel, is a species of predatory bird belonging to the kestrel group of the falcon family Falconidae. In the United Kingdom, where no other kestrel species commonly occurs, it is generally just called the \"kestrel\".",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Kashmir Ridges",
+      "fromCoords": [
+        71,
+        44
+      ],
+      "toLabel": "Valley Farmlands & Indian Plains",
+      "toCoords": [
+        76.5,
+        28
+      ],
+      "summary": "Resident along hillsides and saffron fields around Pampore, with additional migrants arriving from Central Asia in autumn."
+    }
+  },
+  {
+    "no": 57,
+    "id": "peregrine-falcon",
+    "englishName": "Peregrine Falcon",
+    "scientificName": "Falco peregrinus",
+    "kashmiriName": "Baz",
+    "kashmiriScript": "باز",
+    "category": "birds-of-prey",
+    "categoryLabel": "Birds of Prey",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg/330px-Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+    "photographer": "Mykola Swarnyk",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Visitor & Resident",
+    "season": "Oct – Mar (Resident foothills)",
+    "habitat": "Open skies over wetlands & roost trees",
+    "diet": "Ducks, waders & pigeons hunted in mid-air",
+    "iucn": "Least Concern (LC)",
+    "description": "A powerful, slate-backed falcon with a bold black moustache stripe and barred underparts. Capable of breathtaking high-speed aerial stoops over open wetland expanses.",
+    "wikiExtract": "The peregrine falcon, sometimes referred to simply as the peregrine, is a bird of prey (raptor) in the family Falconidae known for its speed. A large, crow-sized falcon, it has a blue-grey back, barred white underparts and a black head. As is typical for bird-eating (avivore) raptors, peregrine falcons are sexually dimorphic, with females being considerably larger than males. Historically, the bird has also been known as the \"black-cheeked falcon\" in Australia and the \"duck hawk\" in North America.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Northern Central Asia",
+      "fromCoords": [
+        78,
+        58
+      ],
+      "toLabel": "Indian Plains & Wetland Valleys",
+      "toCoords": [
+        77,
+        24.5
+      ],
+      "summary": "Arctic and Siberian subspecies migrate across the Himalayas to hunt waterfowl over Kashmir wetlands during winter."
+    }
+  },
+  {
+    "no": 58,
+    "id": "chukar-partridge",
+    "englishName": "Chukar Partridge",
+    "scientificName": "Alectoris chukar",
+    "kashmiriName": "Chakor / Kak",
+    "kashmiriScript": "چکور / کاک",
+    "category": "game-birds",
+    "categoryLabel": "Game Birds",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg/330px-Chukarhuhn_Weltvogelpark_Walsrode_2010.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chukar_partridge",
+    "photographer": "Olaf Oliviero Riemer",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year (Zabarwan slopes)",
+    "habitat": "Dry stony hillsides & karewa slopes near Pampore",
+    "diet": "Seeds, shoots, bulbs & insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A plump, sandy-brown upland game bird with a striking black necklace framing its white throat, barred flanks, and coral-red bill and legs, common on the dry hillsides bordering Pampore.",
+    "wikiExtract": "The chukar partridge, or simply chukar, is a Palearctic upland gamebird in the pheasant family Phasianidae. It has been considered to form a superspecies complex along with the rock partridge, Philby's partridge and Przevalski's partridge and treated in the past as conspecific particularly with the first. This partridge has well-marked black and white bars on the flanks and a black band running from the forehead across the eye down the head to form a necklace that encloses a white throat. Native to Asia, the species has been introduced into many other places and feral populations have established themselves in parts of North America, Malta and New Zealand. This bird can be found in parts of Middle East and temperate Asia.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Zabarwan Foothills & Pampore Karewas",
+      "fromCoords": [
+        75.05,
+        34.05
+      ],
+      "toLabel": "Lower Slopes in Heavy Snow",
+      "toCoords": [
+        74.95,
+        33.98
+      ],
+      "summary": "Resident covey bird of the dry rocky foothills bordering Pampore; moves slightly downslope only during deep winter snow."
+    }
+  },
+  {
+    "no": 59,
+    "id": "grey-headed-swamphen",
+    "englishName": "Grey-headed Swamphen",
+    "scientificName": "Porphyrio poliocephalus",
+    "kashmiriName": "Van Tech / Kolaur",
+    "kashmiriScript": "وَن ٹیٖچ / کولور",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Grey-headed_swamphen_%28Porphyrio_poliocephalus%29_male.jpg/330px-Grey-headed_swamphen_%28Porphyrio_poliocephalus%29_male.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Grey-headed_swamphen",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Dense Typha & Phragmites marsh edges",
+    "diet": "Tender reed shoots, roots & aquatic buds",
+    "iucn": "",
+    "description": "A large, unmistakable marsh rail with brilliant purplish-blue plumage, a pale grey head, bright red frontal shield and bill, and long red legs used to climb reed stems.",
+    "wikiExtract": "The grey-headed swamphen is a species of swamphen occurring from the Middle East and the Indian subcontinent to southern China and northern Thailand. It used to be considered a subspecies of the purple swamphen, but was elevated to full species status in 2015; today the purple swamphen is considered a superspecies and each of its six subspecies groups are designated full species.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Chatlam & Kashmir Wetlands",
+      "fromCoords": [
+        74.75,
+        34.15
+      ],
+      "toLabel": "Local Marshes & Reedbeds",
+      "toCoords": [
+        74.93,
+        34.02
+      ],
+      "summary": "Colorful resident breeder thriving among Chatlam's thick cattails and reedbeds throughout the year."
+    }
+  },
+  {
+    "no": 60,
+    "id": "white-breasted-waterhen",
+    "englishName": "White-breasted Waterhen",
+    "scientificName": "Amaurornis phoenicurus",
+    "kashmiriName": "Wontech",
+    "kashmiriScript": "وَن ٹیٖچ",
+    "category": "waders-crakes-rails",
+    "categoryLabel": "Waders, Crakes & Rails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Amaurornis_phoenicurus_-_Singapore_Botanic_Gardens.jpg/330px-Amaurornis_phoenicurus_-_Singapore_Botanic_Gardens.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/White-breasted_waterhen",
+    "photographer": "JJ Harrison",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round (Peak Mar–Oct)",
+    "habitat": "Reed fringes, wet hedges & village ditches",
+    "diet": "Marsh insects, snails, worms & seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A dark slate-grey marsh bird with a crisp white face, throat, and breast, and rusty-red undertail feathers. Frequently flicks its upright tail along reed edges.",
+    "wikiExtract": "The white-breasted waterhen is a waterbird of the rail and crake family, Rallidae, that is widely distributed across South and Southeast Asia. They are dark slaty birds with a clean white face, breast and belly. They are somewhat bolder than most other rails and are often seen stepping slowly with their tail cocked upright in open marshes or even drains near busy roads. They are largely crepuscular in activity and during the breeding season, just after the first rains, make loud and repetitive croaking calls.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North Indian Plains & Valley",
+      "fromCoords": [
+        75.8,
+        31.2
+      ],
+      "toLabel": "Foothills & Valley Marshes",
+      "toCoords": [
+        74.9,
+        33.9
+      ],
+      "summary": "Frequents dense reed-lined ditches bordering Chatlam; seasonal shifts occur toward warmer foothills during severe frost."
+    }
+  },
+  {
+    "no": 61,
+    "id": "green-sandpiper",
+    "englishName": "Green Sandpiper",
+    "scientificName": "Tringa ochropus",
+    "kashmiriName": "Tont Kon",
+    "kashmiriScript": "ٹونٛٹ کوٚن",
+    "category": "shorebirds-snipes",
+    "categoryLabel": "Shorebirds & Snipes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Green_Sandpiper_%28Tringa_ochropus%29_%2854004981892%29_%28cropped%29.jpg/330px-Green_Sandpiper_%28Tringa_ochropus%29_%2854004981892%29_%28cropped%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Green_sandpiper",
+    "photographer": "Birds of Gilgit-Baltistan from Aliabad, Hunza, Pakistan",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter & Passage Migrant",
+    "season": "Aug – Apr",
+    "habitat": "Muddy ditches, marsh pools & stream edges",
+    "diet": "Aquatic worms, water beetles & larvae",
+    "iucn": "Least Concern (LC)",
+    "description": "A dark-backed migratory shorebird with greenish-grey legs and a contrasting pure white rump and barred tail visible when flushed from muddy ditches and marsh pools.",
+    "wikiExtract": "The green sandpiper is a small wader (shorebird) of the Old World.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberian Taiga Wetlands",
+      "fromCoords": [
+        80,
+        60
+      ],
+      "toLabel": "Indian Streams & Marshes",
+      "toCoords": [
+        78,
+        21
+      ],
+      "summary": "Solitary shorebird breeding in northern Eurasian forests that migrates south in late summer to winter along Kashmir ditches."
+    }
+  },
+  {
+    "no": 62,
+    "id": "brown-headed-gull",
+    "englishName": "Brown-headed Gull",
+    "scientificName": "Chroicocephalus brunnicephalus",
+    "kashmiriName": "Kreend",
+    "kashmiriScript": "کریٖنٛد",
+    "category": "gulls-terns",
+    "categoryLabel": "Gulls & Terns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Brown-headed_Gull._in_breeding_plumage.jpg/330px-Brown-headed_Gull._in_breeding_plumage.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Brown-headed_gull",
+    "photographer": "Mvshreeram",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Passage & Winter Visitor",
+    "season": "Oct – Nov & Mar – Apr",
+    "habitat": "Open lake basins & flooded wetlands",
+    "diet": "Small fish, insects & wetland scraps",
+    "iucn": "Least Concern (LC)",
+    "description": "A medium-sized high-altitude gull with pale grey wings tipped with black and white mirrors, red bill and legs, and a chocolate-brown hood in breeding plumage.",
+    "wikiExtract": "The brown-headed gull is a small gull which breeds in the high plateaus of central Asia from Tajikistan to Ordos in Inner Mongolia. It is migratory, wintering on the coasts and large inland lakes of the Indian subcontinent. As is the case with many gulls, was traditionally placed in the genus Larus.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Tibetan Plateau & Ladakh Lakes",
+      "fromCoords": [
+        83,
+        33
+      ],
+      "toLabel": "Winters along Indian Coasts & Rivers",
+      "toCoords": [
+        74.5,
+        19
+      ],
+      "summary": "Breeds on high Tibetan and Ladakh lakes in summer and migrates across the valley toward Indian coasts and large rivers."
+    }
+  },
+  {
+    "no": 63,
+    "id": "black-headed-gull",
+    "englishName": "Black-headed Gull",
+    "scientificName": "Chroicocephalus ridibundus",
+    "kashmiriName": "Krind",
+    "kashmiriScript": "کرِنٛد",
+    "category": "gulls-terns",
+    "categoryLabel": "Gulls & Terns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Chroicocephalus_ridibundus_%28summer%29.jpg/330px-Chroicocephalus_ridibundus_%28summer%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-headed_gull",
+    "photographer": "Hans Hillewaert",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant & Passage Visitor",
+    "season": "Oct – Mar",
+    "habitat": "Open wetland water & flooded basins",
+    "diet": "Small fish, worms & flying insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A graceful winter gull showing a bright white leading wedge along its wingtips, dark red bill and legs, and a dark ear spot behind the eye in winter plumage.",
+    "wikiExtract": "The black-headed gull is a small gull that breeds in much of the Palearctic in Europe and Asia, and also locally in smaller numbers in coastal eastern Canada. Most of the population is migratory and winters further south, but many also remain in the milder areas of northwestern Europe. It was formerly sometimes cited as \"common black-headed gull\" to distinguish it from \"great black-headed gull\".",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Southern Siberia",
+      "fromCoords": [
+        74,
+        53
+      ],
+      "toLabel": "Indian Lakes & Coastal Estuaries",
+      "toCoords": [
+        76.5,
+        22
+      ],
+      "summary": "Migrates south from Eurasian wetlands across the Himalayas to winter on Kashmir lakes and larger Indian reservoirs."
+    }
+  },
+  {
+    "no": 64,
+    "id": "common-tern",
+    "englishName": "Common Tern",
+    "scientificName": "Sterna hirundo",
+    "kashmiriName": "Kreu",
+    "kashmiriScript": "کرؠو",
+    "category": "gulls-terns",
+    "categoryLabel": "Gulls & Terns",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_04.jpg/330px-2014-05-18_Sterna_hirundo%2C_Killingworth_Lake%2C_Northumberland_04.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_tern",
+    "photographer": "MPF",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Apr – Sep",
+    "habitat": "Open water & gravel river islands",
+    "diet": "Small surface fish & aquatic insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A slim, buoyant waterbird with long pointed wings, deeply forked tail, black cap, and orange-red bill, diving cleanly from flight to catch surface fish.",
+    "wikiExtract": "The common tern is a seabird in the family Laridae. This bird has a circumpolar distribution, its four subspecies breeding in temperate and subarctic regions of Europe, Asia and North America. It is strongly migratory, wintering in coastal tropical and subtropical regions. Breeding adults have light grey upperparts, white to very light grey underparts, a black cap, orange-red legs, and a narrow pointed bill. Depending on the subspecies, the bill may be mostly red with a black tip or all black. There are several similar species, including the partly sympatric Arctic tern, which can be separated on plumage details, leg and bill colour, or vocalisations.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Indian Ocean Coasts & Arabia",
+      "fromCoords": [
+        66,
+        20
+      ],
+      "toLabel": "Returns to Coasts in Autumn (Sep–Oct)",
+      "toCoords": [
+        72,
+        17
+      ],
+      "summary": "Summer visitor to Kashmir and Ladakh river basins before undertaking long southward migrations to coastal waters for winter."
+    }
+  },
+  {
+    "no": 65,
+    "id": "pied-kingfisher",
+    "englishName": "Pied Kingfisher",
+    "scientificName": "Ceryle rudis",
+    "kashmiriName": "Hora Kola Tonch / Safed Toonch",
+    "kashmiriScript": "ہورٕ کولہٕ ٹونٛچ / سفید ٹونٛچ",
+    "category": "kingfishers",
+    "categoryLabel": "Kingfishers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Pied_kingfisher_%28Ceryle_rudis_leucomelanurus%29_male.jpg/330px-Pied_kingfisher_%28Ceryle_rudis_leucomelanurus%29_male.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pied_kingfisher",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Open wetland basins & slow streams",
+    "diet": "Fish caught by hovering plunge-dives",
+    "iucn": "Least Concern (LC)",
+    "description": "An unmistakable black-and-white kingfisher with a shaggy crest and dagger bill. Frequently hovers above open wetland pools before plunging vertically for fish.",
+    "wikiExtract": "The pied kingfisher is a species of water kingfisher widely distributed across Africa and Asia. Originally described by Carl Linnaeus in 1758, it has five recognised subspecies, and is the only member of the genus Ceryle. Its black-and white-plumage and crest, as well as its habit of hovering over clear lakes and rivers before diving for fish, make it distinctive. Males have a double band across the breast, while females have a single broken breast band. They are usually found in pairs or small family groups. When perched, they often bob their heads and flick up their tails.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Jhelum Basin",
+      "fromCoords": [
+        74.7,
+        34.18
+      ],
+      "toLabel": "Ice-free Lakes & Rivers",
+      "toCoords": [
+        75.05,
+        33.85
+      ],
+      "summary": "Distinctive black-and-white resident hovering tirelessly over Chatlam's open water pools and nearby Jhelum waterways."
+    }
+  },
+  {
+    "no": 66,
+    "id": "asian-koel",
+    "englishName": "Asian Koel",
+    "scientificName": "Eudynamys scolopaceus",
+    "kashmiriName": "Koyal",
+    "kashmiriScript": "کوئل",
+    "category": "cuckoos-owls",
+    "categoryLabel": "Cuckoos & Owls",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Asian_koel.jpg/330px-Asian_koel.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Asian_koel",
+    "photographer": "Challiyan",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Aug",
+    "habitat": "Willow groves, orchards & village trees",
+    "diet": "Fruits, figs, berries & caterpillars",
+    "iucn": "Least Concern (LC)",
+    "description": "A slender, long-tailed cuckoo where the male is glossy bluish-black with ruby-red eyes and pale green bill, famed across Kashmir gardens for its ascending 'ku-oo' spring calls.",
+    "wikiExtract": "The Asian koel is a member of the cuckoo family of birds, the Cuculidae. It is found in the Indian subcontinent, China, and Southeast Asia. It forms a superspecies with the closely related black-billed koels, and Pacific koels which are sometimes treated as subspecies. The Asian koel, like many of its related cuckoo kin, is a brood parasite that lays its eggs in the nests of crows and other hosts, who raise its young. They are unusual among the cuckoos in being largely frugivorous as adults. The name koel is echoic in origin with several language variants. The bird is a widely used symbol in Indian, Pakistani and Nepali poetry.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Northern & Central Indian Plains",
+      "fromCoords": [
+        77.5,
+        25
+      ],
+      "toLabel": "Returns South to Indian Plains (Sep)",
+      "toCoords": [
+        77.5,
+        22.5
+      ],
+      "summary": "Arrives in Kashmir Valley orchards and willow groves each spring with its rising song, returning to the plains before winter."
+    }
+  },
+  {
+    "no": 67,
+    "id": "barn-owl",
+    "englishName": "Barn Owl",
+    "scientificName": "Tyto alba",
+    "kashmiriName": "Raat Mogul",
+    "kashmiriScript": "رات موگُل",
+    "category": "cuckoos-owls",
+    "categoryLabel": "Cuckoos & Owls",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg/330px-American_Barn_Owl_%28Tyto_furcata_guatemalae%29%2C_Orange_Walk.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Barn_owl",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year (Nocturnal)",
+    "habitat": "Old buildings, willow hollows & saffron fields",
+    "diet": "Field mice, voles & shrews hunted at night",
+    "iucn": "",
+    "description": "A pale nocturnal owl with a characteristic heart-shaped white facial disc, golden-buff wings, and silent, buoyant flight while hunting rodents over fields at dusk.",
+    "wikiExtract": "The barn owls are owls in the genus Tyto, the most widely distributed genus of owls in the world. They are medium-sized owls with large heads and characteristic heart-shaped faces. They have long, strong legs with powerful talons. The term may be used to describe the whole family Tytonidae, which also includes the bay owls in the genus Phodilus.\nTyto is the largest genus of the Tytonidae and includes these species:Three species that are sometimes considered to be a single species known as barn owl or common barn owl:\nWestern barn owl T. alba in Europe, Africa, and West Asia\nAmerican barn owl T. furcata in the Americas\nEastern barn owl T. javanica in Southeast Asia and Australasia\nAndaman masked owl T. deroepstorffi endemic to the southern Andaman Islands\nNew Caledonian barn owl T. letocarti on the islands of New Caledonia in Melanesia, extinct\nRivero's barn owl T. riveroi in Cuba, extinct",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Pampore & Kashmir Valley",
+      "fromCoords": [
+        74.88,
+        34.04
+      ],
+      "toLabel": "Local Farmlands & Marsh Edges",
+      "toCoords": [
+        74.95,
+        34
+      ],
+      "summary": "Silent nocturnal resident patrolling Pampore agricultural fields and wetland embankments year-round for rodents."
+    }
+  },
+  {
+    "no": 68,
+    "id": "long-eared-owl",
+    "englishName": "Long-eared Owl",
+    "scientificName": "Asio otus",
+    "kashmiriName": "Raat Mogul",
+    "kashmiriScript": "رات موگُل",
+    "category": "cuckoos-owls",
+    "categoryLabel": "Cuckoos & Owls",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg/330px-Long-eared_Owl_-_Kisjuszallas_-_Hungary_S4E0920_%2815671750198%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Long-eared_owl",
+    "photographer": "Francesco Veronesi from Italy",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Visitor & Resident",
+    "season": "Nov – Mar (Winter roosts)",
+    "habitat": "Dense willow groves & conifers near fields",
+    "diet": "Voles, mice & small roosting birds",
+    "iucn": "Least Concern (LC)",
+    "description": "A slender woodland and marsh-edge owl with streaked buff-brown plumage, bright orange eyes, and prominent upright ear tufts, roosting quietly in willow thickets by day.",
+    "wikiExtract": "The long-eared owl, also known as the northern long-eared owl or informally as the lesser horned owl or cat owl, is a medium-sized typical owl with an extensive range. The genus name, Asio, is Latin for \"horned owl\", and the specific epithet, otus, is derived from Greek and refers to a small eared owl. It breeds in Europe and the Palearctic, as well as in North America.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Northern Eurasia",
+      "fromCoords": [
+        71,
+        49
+      ],
+      "toLabel": "Returns North to Central Asia (Spring)",
+      "toCoords": [
+        78,
+        50
+      ],
+      "summary": "Forms quiet daytime winter roosts in willow thickets around Kashmir wetlands, bolstered by arrivals from Central Asia."
+    }
+  },
+  {
+    "no": 69,
+    "id": "european-bee-eater",
+    "englishName": "European Bee-eater",
+    "scientificName": "Merops apiaster",
+    "kashmiriName": "Tuleri Kaw",
+    "kashmiriScript": "تُلؠری کاو",
+    "category": "rollers-bee-eaters-hoopoes",
+    "categoryLabel": "Rollers, Bee-eaters & Hoopoes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bee-eater_%2819270331108%29.jpg/330px-Bee-eater_%2819270331108%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/European_bee-eater",
+    "photographer": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "May – Aug",
+    "habitat": "Sandy karewa banks, open marsh edges & wires",
+    "diet": "Bees, wasps, dragonflies & flying beetles",
+    "iucn": "Least Concern (LC)",
+    "description": "A brilliantly colored summer visitor featuring a turquoise belly, golden-chestnut back, bright yellow throat, and black eye-stripe, hawking bees and dragonflies in graceful swoops.",
+    "wikiExtract": "The European bee-eater is a bird species in the bee-eater family, Meropidae. It has the largest range of any bee-eater species, breeding in southern and central Europe, northern and southern Africa, and western Asia. Except for the resident southern African population, the species is strongly migratory, wintering in tropical Africa. This species occurs as a spring overshoot north of its usual range, with occasional breeding in northern Europe.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "East & Southern Africa",
+      "fromCoords": [
+        34,
+        -7
+      ],
+      "toLabel": "Returns to East & Southern Africa (Sep)",
+      "toCoords": [
+        39,
+        -8.5
+      ],
+      "summary": "Colorful summer visitor flying across Iran and Arabia from Africa to nest in sandy karewa clay banks around Pampore."
+    }
+  },
+  {
+    "no": 70,
+    "id": "european-roller",
+    "englishName": "European Roller",
+    "scientificName": "Coracias garrulus",
+    "kashmiriName": "Nila Krash",
+    "kashmiriScript": "نیٖلہٕ کرؠش",
+    "category": "rollers-bee-eaters-hoopoes",
+    "categoryLabel": "Rollers, Bee-eaters & Hoopoes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/European_Roller_%28Coracias_garrulus%29_%2816475688389%29.jpg/330px-European_Roller_%28Coracias_garrulus%29_%2816475688389%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/European_roller",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Aug",
+    "habitat": "Open willow avenues, orchards & wires",
+    "diet": "Large beetles, grasshoppers, crickets & lizards",
+    "iucn": "Least Concern (LC)",
+    "description": "A vivid sky-blue bird with a warm chestnut mantle and deep ultramarine wing patches, often seen perched conspicuously on utility wires and dead willow branches.",
+    "wikiExtract": "The European roller is the only member of the roller family Coraciidae breeding in Europe. Its range extends into the Maghreb, West Asia and Central Asia. It winters in southern Africa, primarily in dry wooded savanna and bushy plains. It occurs in a wide variety of habitats, but avoids treeless plains. It usually nests in tree holes.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Eastern & Southern Africa",
+      "fromCoords": [
+        37,
+        -3
+      ],
+      "toLabel": "Returns to East Africa (Aug–Sep)",
+      "toCoords": [
+        42,
+        -3.5
+      ],
+      "summary": "Migrates thousands of kilometers from East African savannas to breed in tree cavities across Kashmir Valley each summer."
+    }
+  },
+  {
+    "no": 71,
+    "id": "eurasian-hoopoe",
+    "englishName": "Eurasian Hoopoe",
+    "scientificName": "Upupa epops",
+    "kashmiriName": "Satut / Hud Hud",
+    "kashmiriScript": "سَتُت / ہُد ہُد",
+    "category": "rollers-bee-eaters-hoopoes",
+    "categoryLabel": "Rollers, Bee-eaters & Hoopoes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Israel._Eurasian_Hoopoe_%286497645007%29.jpg/330px-Israel._Eurasian_Hoopoe_%286497645007%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_hoopoe",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Local Migrant",
+    "season": "Mar – Oct (Few winter in foothills)",
+    "habitat": "Saffron fields, lawns, willow trunks & bunds",
+    "diet": "Grubs, mole crickets & soil insect larvae",
+    "iucn": "Least Concern (LC)",
+    "description": "An iconic cinnamon-pink bird with bold black-and-white barred wings, a long decurved probing bill, and an expressive fan-like crest celebrated in Kashmiri folklore.",
+    "wikiExtract": "The common hoopoe or Eurasian hoopoe is the most widespread species of hoopoe. It is a distinctive cinnamon coloured bird with black and white wings, a tall erectile crest, a broad white band across a black tail, and a long narrow downcurved bill. Its call is a soft \"oop-oop-oop\".",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular & Central India",
+      "fromCoords": [
+        77,
+        22
+      ],
+      "toLabel": "Returns South to Indian Plains (Oct)",
+      "toCoords": [
+        77.5,
+        21
+      ],
+      "summary": "Widespread summer breeder probing Pampore saffron fields and wetland bunds; most retreat south to the Indian plains in autumn."
+    }
+  },
+  {
+    "no": 72,
+    "id": "scaly-bellied-woodpecker",
+    "englishName": "Scaly-bellied Woodpecker",
+    "scientificName": "Picus squamatus",
+    "kashmiriName": "Koel Makots",
+    "kashmiriScript": "کوئل مَکوژ",
+    "category": "woodpeckers",
+    "categoryLabel": "Woodpeckers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Scaly-bellied_Woodpecker.jpg/330px-Scaly-bellied_Woodpecker.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Scaly-bellied_woodpecker",
+    "photographer": "Mvshreeram",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Migrant",
+    "season": "Year-round (Valley in winter)",
+    "habitat": "Mature willows, poplars & walnut groves",
+    "diet": "Ants, wood-boring grubs & tree insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A large green woodpecker with pale scaly-patterned underparts, a bright crimson crown in males, and a yellow rump, foraging on mature willows and poplars.",
+    "wikiExtract": "The scaly-bellied woodpecker is a species of bird in the family Picidae. It is found in the Indian subcontinent and adjoining regions, ranging across Afghanistan, Iran, India, Nepal, Pakistan, and Turkmenistan.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Himalayan Mid-Hills & Valley Woods",
+      "fromCoords": [
+        75.4,
+        34.15
+      ],
+      "toLabel": "Valley Groves & Foothills (Winter)",
+      "toCoords": [
+        74.9,
+        33.9
+      ],
+      "summary": "Resident Himalayan woodpecker that frequently moves down into valley poplar and willow groves during winter months."
+    }
+  },
+  {
+    "no": 73,
+    "id": "oriental-skylark",
+    "englishName": "Oriental Skylark",
+    "scientificName": "Alauda gulgula",
+    "kashmiriName": "Dider",
+    "kashmiriScript": "دِدَر",
+    "category": "larks-swallows-wagtails",
+    "categoryLabel": "Larks, Swallows & Wagtails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Oriental_Lark_%2849172375968%29.jpg/330px-Oriental_Lark_%2849172375968%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriental_skylark",
+    "photographer": "Hari K Patibanda",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round",
+    "habitat": "Open grasslands, wet meadows & saffron fields",
+    "diet": "Seeds, tender shoots & grassland insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A streaked sandy-brown grassland bird that rises vertically high above saffron fields and damp pastures while delivering a continuous, trilling aerial song.",
+    "wikiExtract": "The Oriental skylark is a species of skylark found in the Sino-Indian region and parts of central Asia. Like other skylarks, it is found in open grassland where it feeds on seeds and insects.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley Meadows",
+      "fromCoords": [
+        74.8,
+        34.05
+      ],
+      "toLabel": "Lower Valley & Foothill Fields",
+      "toCoords": [
+        75.2,
+        33.2
+      ],
+      "summary": "Common lark singing vertically above Pampore meadows and marshes; winter flocks move slightly south in heavy snow."
+    }
+  },
+  {
+    "no": 74,
+    "id": "barn-swallow",
+    "englishName": "Barn Swallow",
+    "scientificName": "Hirundo rustica",
+    "kashmiriName": "Katij",
+    "kashmiriScript": "کٔتِج",
+    "category": "larks-swallows-wagtails",
+    "categoryLabel": "Larks, Swallows & Wagtails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Rauchschwalbe_Hirundo_rustica.jpg/330px-Rauchschwalbe_Hirundo_rustica.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Barn_swallow",
+    "photographer": "Andreas Trepte",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Mar – Oct",
+    "habitat": "Skims low over Chatlam water & village eaves",
+    "diet": "Midges, mosquitoes & flying insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A sleek aerial insectivore with glossy steel-blue upperparts, rufous forehead and throat, and long forked tail streamers, skimming low over Chatlam water for insects.",
+    "wikiExtract": "The barn swallow is the most widespread species of swallow in the world, occurring on all continents, with vagrants reported even in Antarctica. It is a distinctive passerine bird with blue upperparts and a long, deeply forked tail. In Anglophone Europe, it is just called the swallow; in northern Europe, it is the only member of family Hirundinidae called a \"swallow\" rather than a \"martin\".",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India & Southern Asia",
+      "fromCoords": [
+        78,
+        14.5
+      ],
+      "toLabel": "Returns South to India & SE Asia (Oct)",
+      "toCoords": [
+        78.5,
+        13
+      ],
+      "summary": "Arrives in Kashmir every March to nest under village eaves and forage over Chatlam's insect-rich waters before flying south."
+    }
+  },
+  {
+    "no": 75,
+    "id": "white-wagtail",
+    "englishName": "White Wagtail",
+    "scientificName": "Motacilla alba",
+    "kashmiriName": "Dobbai",
+    "kashmiriScript": "دوبَے",
+    "category": "larks-swallows-wagtails",
+    "categoryLabel": "Larks, Swallows & Wagtails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg/330px-20180415_015_Winterswijk_Witte_kwikstaart_%2840785272624%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/White_wagtail",
+    "photographer": "Jac. Janssen from BAARLO LB, NL",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident, Summer & Winter Migrant",
+    "season": "Year-round (High numbers Mar–Oct)",
+    "habitat": "Muddy banks, water edges & wet lawns",
+    "diet": "Small flies, aquatic midges & beetles",
+    "iucn": "Least Concern (LC)",
+    "description": "A crisp black, white, and grey water-edge bird that trips briskly along mudflats and wetland banks while constantly bobbing its long tail up and down.",
+    "wikiExtract": "The white wagtail is a small passerine bird in the family Motacillidae, which also includes pipits and longclaws. The species breeds in the Palearctic zone in most of Europe and Asia and parts of North Africa; it also has a toehold in western Alaska as a scarce breeder. It is resident in the mildest parts of its range, but otherwise migrates to Africa. In total, there are between 9 and 11 subspecies of M. alba; in Ireland and Great Britain, the black-backed subspecies known as the pied wagtail predominates.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Kashmir & Central Asian Highlands",
+      "fromCoords": [
+        73,
+        42
+      ],
+      "toLabel": "Indian Plains (Winter)",
+      "toCoords": [
+        77,
+        26.5
+      ],
+      "summary": "Commonly seen tripping along Chatlam's muddy banks; northern populations migrate through Kashmir toward Indian plains for winter."
+    }
+  },
+  {
+    "no": 76,
+    "id": "grey-wagtail",
+    "englishName": "Grey Wagtail",
+    "scientificName": "Motacilla cinerea",
+    "kashmiriName": "Khak Dubbai",
+    "kashmiriScript": "خاک دوبَے",
+    "category": "larks-swallows-wagtails",
+    "categoryLabel": "Larks, Swallows & Wagtails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gebirgsstelze_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg/330px-Gebirgsstelze_im_Geo-Naturpark_Bergstra%C3%9Fe-Odenwald.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Grey_wagtail",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Altitudinal Migrant",
+    "season": "Mar – Oct (Some winter along springs)",
+    "habitat": "Spring outlets, streams & rocky marsh channels",
+    "diet": "Aquatic insects & stream larvae",
+    "iucn": "Least Concern (LC)",
+    "description": "A slender, very long-tailed wagtail with slate-grey upperparts, bright lemon-yellow undertail, and undulating flight along clear streams and wetland outflow channels.",
+    "wikiExtract": "The grey wagtail is a member of the wagtail family, Motacillidae, measuring around 18–19 cm overall length. The species looks somewhat similar to the yellow wagtail but has the yellow on its underside restricted to the throat and vent. Breeding males have a black throat. The species is widely distributed, with several populations breeding in Eurosiberia and migrating to tropical regions in Asia and Africa. The species is always associated with running water when breeding, although they may use man-made structures near streams for the nest. Outside the breeding season, they may also be seen around lakes, coasts and other watery habitats. Like other wagtails, they frequently wag their tail and fly low with undulations and they have a sharp call that is often given in flight.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India & Foothills",
+      "fromCoords": [
+        77,
+        21.5
+      ],
+      "toLabel": "Winters across Peninsular India",
+      "toCoords": [
+        77.5,
+        19
+      ],
+      "summary": "Breeds along clear Kashmir hillside streams in summer and passes through Chatlam marshes on its way to Indian plains."
+    }
+  },
+  {
+    "no": 77,
+    "id": "citrine-wagtail",
+    "englishName": "Citrine Wagtail",
+    "scientificName": "Motacilla citreola",
+    "kashmiriName": "Ledor Dub-bai",
+    "kashmiriScript": "لؠدَر دوبَے",
+    "category": "larks-swallows-wagtails",
+    "categoryLabel": "Larks, Swallows & Wagtails",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Citrine_Wagtail_%28Motacilla_citreola%29_%2814343964296%29.jpg/330px-Citrine_Wagtail_%28Motacilla_citreola%29_%2814343964296%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Citrine_wagtail",
+    "photographer": "Ron Knight from Seaford, East Sussex, United Kingdom",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Apr – Sep",
+    "habitat": "Flooded sedges, wet pastures & marsh edges",
+    "diet": "Marsh insects, midges & small larvae",
+    "iucn": "Least Concern (LC)",
+    "description": "A striking marsh wagtail where breeding males display a vivid lemon-yellow head and underparts contrasted with a grey back and double white wingbars.",
+    "wikiExtract": "The citrine wagtail is a small songbird in the family Motacillidae.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Northern & Peninsular India",
+      "fromCoords": [
+        78,
+        22
+      ],
+      "toLabel": "Returns South to Indian Wetlands (Sep–Oct)",
+      "toCoords": [
+        78.5,
+        20
+      ],
+      "summary": "Arrives from Indian wetlands in spring to nest among damp marsh grasses across Kashmir and Ladakh, departing south in autumn."
+    }
+  },
+  {
+    "no": 78,
+    "id": "white-cheeked-bulbul",
+    "englishName": "White-cheeked Bulbul",
+    "scientificName": "Pycnonotus leucogenys",
+    "kashmiriName": "Bilbichur",
+    "kashmiriScript": "بِلبِچُر",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Himalayan_bulbul_%28Pycnonotus_leucogenys%29_Cropped.jpg/330px-Himalayan_bulbul_%28Pycnonotus_leucogenys%29_Cropped.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Himalayan_bulbul",
+    "photographer": "Creepanta",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Garden hedges, willow borders & orchards",
+    "diet": "Berries, fruit blossoms, nectar & insects",
+    "iucn": "Least Concern (LC)",
+    "description": "Kashmir's beloved familiar garden and wetland-edge songbird, easily recognized by its jaunty forward-curving brown crest, crisp white cheeks, and bright yellow vent.",
+    "wikiExtract": "The Himalayan bulbul, or white-cheeked bulbul, is a species of songbird in the bulbul family found in Central and South Asia.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Pampore",
+      "fromCoords": [
+        74.85,
+        34.05
+      ],
+      "toLabel": "Local Gardens & Wetland Hedges",
+      "toCoords": [
+        74.95,
+        34
+      ],
+      "summary": "Iconic cheerful year-round Kashmiri resident thriving in hedges, orchards, and shrub borders around Chatlam."
+    }
+  },
+  {
+    "no": 79,
+    "id": "red-vented-bulbul",
+    "englishName": "Red-vented Bulbul",
+    "scientificName": "Pycnonotus cafer",
+    "kashmiriName": "Bulbul",
+    "kashmiriScript": "بُلبُل",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Red-vented_bulbul_-_Jamnagar_2023-11-13.jpg/330px-Red-vented_bulbul_-_Jamnagar_2023-11-13.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Red-vented_bulbul",
+    "photographer": "Mahmadanesh",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Foothill Visitor",
+    "season": "Year-round",
+    "habitat": "Scrub, village orchards & hedgerows",
+    "diet": "Berries, figs, flower buds & insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A lively brown-and-black crested bulbul with a scaly back pattern, white rump, and bright crimson patch under the tail, active in hedgerows and shrubs.",
+    "wikiExtract": "The red-vented bulbul is a member of the bulbul family of passerines. It is a resident breeder across South Asia extending east to Burma. It has been introduced in many other parts of the world and has established itself in Argentina, Tonga and Fiji, as well as parts of Samoa, USA and Cook Islands. It is included in the list of the world's 100 worst invasive alien species. In New Zealand they were the target of a successful extermination campaign in 1955, however they are still sporadically reported.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Lower Kashmir Valley & Foothills",
+      "fromCoords": [
+        75.1,
+        33.6
+      ],
+      "toLabel": "Valley Scrub & Gardens",
+      "toCoords": [
+        74.93,
+        34.02
+      ],
+      "summary": "Resident bulbul common across lower foothills and extending into valley hedgerows and farmland borders."
+    }
+  },
+  {
+    "no": 80,
+    "id": "long-tailed-shrike",
+    "englishName": "Long-tailed Shrike",
+    "scientificName": "Lanius schach",
+    "kashmiriName": "Haarwatij",
+    "kashmiriScript": "ہارؤتِج",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Long-tailed_Shrilke_0A2A3080.jpg/330px-Long-tailed_Shrilke_0A2A3080.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Long-tailed_shrike",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Resident",
+    "season": "Mar – Oct (Some winter in valley)",
+    "habitat": "Open bushes, reed perches & fence posts",
+    "diet": "Large beetles, grasshoppers & small lizards",
+    "iucn": "Least Concern (LC)",
+    "description": "A bold songbird predator with a black bandit mask, rufous back, and long graduated black tail, perching on reed tops and fence posts to ambush large insects.",
+    "wikiExtract": "The long-tailed shrike or rufous-backed shrike is a member of the bird family Laniidae, the shrikes. They are found widely distributed across Asia and there are variations in plumage across the range. The species ranges across much of Asia, both on the mainland and the eastern archipelagos. The eastern or Himalayan subspecies, L. s. tricolor, is sometimes called the black-headed shrike. Although there are considerable differences in plumage among the subspecies, they all have a long and narrow black tail, have a black mask and forehead, rufous rump and flanks and a small white patch on the shoulder. It is considered to form a superspecies with the grey-backed shrike which breeds on the Tibetan Plateau.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "North Indian Plains & Foothills",
+      "fromCoords": [
+        76.5,
+        29.5
+      ],
+      "toLabel": "Foothills & Plains in Severe Winter",
+      "toCoords": [
+        76,
+        31
+      ],
+      "summary": "Alert predator perching visibly on shrubs and reeds around Chatlam; some individuals shift to warmer plains in winter."
+    }
+  },
+  {
+    "no": 81,
+    "id": "eurasian-golden-oriole",
+    "englishName": "Eurasian Golden Oriole",
+    "scientificName": "Oriolus oriolus",
+    "kashmiriName": "Posh Nool",
+    "kashmiriScript": "پوش نوٗل",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Rigogolo-%28Oriolus_oriolus%29_Lazio%2C_isola_di_Ventotene_%28LT%29_19.4.2024_%28cropped%29.png/330px-Rigogolo-%28Oriolus_oriolus%29_Lazio%2C_isola_di_Ventotene_%28LT%29_19.4.2024_%28cropped%29.png",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Eurasian_golden_oriole",
+    "photographer": "Apatura1955",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "May – Aug",
+    "habitat": "Tall willows, walnut & poplar canopies",
+    "diet": "Ripening mulberries, figs & caterpillars",
+    "iucn": "Least Concern (LC)",
+    "description": "A luminous golden-yellow summer bird with jet-black wings and a pink bill, famous for its rich fluting whistle echoing from tall poplar and willow canopies.",
+    "wikiExtract": "The Eurasian golden oriole, also known as the common golden oriole, is a species of passerine bird, measuring approximately 24cm in length with a wingspan of 44-45cm, and the only Old World oriole breeding in Northern Hemisphere temperate regions. It is a summer migrant in Europe and the Palearctic and spends the winter season in central and southern Africa.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India",
+      "fromCoords": [
+        77.5,
+        18
+      ],
+      "toLabel": "Returns South to Peninsular India (Sep)",
+      "toCoords": [
+        77.5,
+        16.5
+      ],
+      "summary": "Bright golden summer visitor flying north from Peninsular India to breed in leafy Kashmir tree canopies."
+    }
+  },
+  {
+    "no": 82,
+    "id": "ashy-drongo",
+    "englishName": "Ashy Drongo",
+    "scientificName": "Dicrurus leucophaeus",
+    "kashmiriName": "Gankots / Telakots",
+    "kashmiriScript": "گَنکوژ / تیٖلٕکوژ",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Ashy_drongo_in_Latpanchar_April_2024_by_Tisha_Mukherjee_01.jpg/330px-Ashy_drongo_in_Latpanchar_April_2024_by_Tisha_Mukherjee_01.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ashy_drongo",
+    "photographer": "Tisha Mukherjee",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Sep",
+    "habitat": "Wooded valley groves & poplar lines",
+    "diet": "Flying insects, bees & dragonflies",
+    "iucn": "Least Concern (LC)",
+    "description": "A sleek slate-grey woodland and marsh-edge bird with ruby-red eyes and a deeply forked tail, sallying gracefully from high perches to catch flying insects.",
+    "wikiExtract": "The ashy drongo is a species of bird in the drongo family Dicruridae. It is found widely distributed across eastern and Southeast Asia, with several populations that vary in the shade of grey, migration patterns and in the size or presence of white patches around the eye.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Indian Plains & Himalayan Foothills",
+      "fromCoords": [
+        78,
+        23
+      ],
+      "toLabel": "Returns South to Indian Plains (Oct)",
+      "toCoords": [
+        78,
+        21
+      ],
+      "summary": "Arrives in Kashmir every April from Indian plains woodlands, perching gracefully on tall valley trees before autumn departure."
+    }
+  },
+  {
+    "no": 83,
+    "id": "black-drongo",
+    "englishName": "Black Drongo",
+    "scientificName": "Dicrurus macrocercus",
+    "kashmiriName": "Telakots",
+    "kashmiriScript": "تیٖلٕکوژ",
+    "category": "bulbuls-shrikes-drongos",
+    "categoryLabel": "Bulbuls, Shrikes & Drongos",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Bdrongo-Sandeep1.jpg/330px-Bdrongo-Sandeep1.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_drongo",
+    "photographer": "Swardeepak",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Summer Visitor",
+    "season": "Apr – Oct (More scarce mid-winter)",
+    "habitat": "Open marsh perimeters, wires & field trees",
+    "diet": "Locusts, grasshoppers, beetles & wasps",
+    "iucn": "Least Concern (LC)",
+    "description": "A fearless glossy-black bird with a long, deeply forked tail, often seen perched on reeds or wires and chasing away much larger crows and raptors.",
+    "wikiExtract": "The  black drongo is a small Asian passerine bird of the drongo family Dicruridae. It is a common resident breeder in much of tropical southern Asia from southwest Iran through Pakistan, India, Bangladesh and Sri Lanka east to southern China and Indonesia and accidental visitor of Japan. It is an all black bird with a distinctive forked tail and measures 28 cm (11 in) in length. It feeds on insects, and is common in open agricultural areas and light forest throughout its range, perching conspicuously on a bare perch or along power or telephone lines.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Plains of Punjab & North India",
+      "fromCoords": [
+        75.8,
+        30.8
+      ],
+      "toLabel": "Returns to Plains in Winter Frost",
+      "toCoords": [
+        76.2,
+        29
+      ],
+      "summary": "Fearless sentinel of open field borders around Chatlam; moves to warmer plains when valley insect life drops in winter."
+    }
+  },
+  {
+    "no": 84,
+    "id": "common-starling",
+    "englishName": "Common Starling",
+    "scientificName": "Sturnus vulgaris",
+    "kashmiriName": "Tsini Hangur",
+    "kashmiriScript": "ژِنہِ ہانگُر",
+    "category": "starlings-mynas-crows",
+    "categoryLabel": "Starlings, Mynas & Crows",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Common_starling_%28Sturnus_vulgaris%29_breeding_male_Marken.jpg/330px-Common_starling_%28Sturnus_vulgaris%29_breeding_male_Marken.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_starling",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter & Passage Migrant",
+    "season": "Oct – Mar (Also breeds regionally)",
+    "habitat": "Damp pastures, orchards & marsh margins",
+    "diet": "Soil grubs, insects, berries & fruit",
+    "iucn": "Least Concern (LC)",
+    "description": "An iridescent dark bird spangled with crisp white and buff spots in winter, gathering in lively whistling flocks across damp meadows and orchards.",
+    "wikiExtract": "The common starling, also known simply as the starling in Great Britain and Ireland, and as the European starling in North America, is a medium-sized passerine bird in the starling family, Sturnidae. It is about 20 cm (8 in) long and has glossy black plumage with a metallic sheen, which is speckled with white at some times of the year. The legs are pink and the bill is black in winter and yellow in summer; young birds have browner plumage than the adults. Its gift for mimicry has been noted in literature including the Mabinogion and the works of Pliny the Elder and William Shakespeare.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Southern Russia",
+      "fromCoords": [
+        69,
+        48
+      ],
+      "toLabel": "North Indian Pastures & Plains",
+      "toCoords": [
+        76.5,
+        28.5
+      ],
+      "summary": "Gathers in large swirling winter flocks across Pampore fields and roosts in Chatlam reeds before flying back north."
+    }
+  },
+  {
+    "no": 85,
+    "id": "common-myna",
+    "englishName": "Common Myna",
+    "scientificName": "Acridotheres tristis",
+    "kashmiriName": "Her",
+    "kashmiriScript": "ہؠر",
+    "category": "starlings-mynas-crows",
+    "categoryLabel": "Starlings, Mynas & Crows",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Acridotheres_tristis00.jpg/330px-Acridotheres_tristis00.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_myna",
+    "photographer": "Gerrie van Vuuren",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Fields, orchards, villages & wetland paths",
+    "diet": "Insects, grains, fruits & earthworms",
+    "iucn": "Least Concern (LC)",
+    "description": "A vocal, familiar brown bird with a dark hooded head, bright yellow eye-patch and bill, and broad white wing patches flashing cleanly in flight.",
+    "wikiExtract": "The common myna or Indian myna, sometimes spelled mynah, is a bird in the family Sturnidae, native to Asia. An omnivorous open woodland bird with a strong territorial instinct, the common myna has adapted extremely well to urban environments.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Pampore",
+      "fromCoords": [
+        74.85,
+        34.05
+      ],
+      "toLabel": "Local Farmlands & Settlements",
+      "toCoords": [
+        74.95,
+        33.98
+      ],
+      "summary": "Adaptable, noisy resident thriving across all villages, orchards, and meadow borders surrounding Chatlam."
+    }
+  },
+  {
+    "no": 86,
+    "id": "house-crow",
+    "englishName": "House Crow",
+    "scientificName": "Corvus splendens",
+    "kashmiriName": "Kaw",
+    "kashmiriScript": "کاو",
+    "category": "starlings-mynas-crows",
+    "categoryLabel": "Starlings, Mynas & Crows",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Corvus_splendens.jpg/330px-Corvus_splendens.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/House_crow",
+    "photographer": "Pkspks",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Villages, willow trees & wetland edges",
+    "diet": "Omnivorous: grains, insects, scraps & eggs",
+    "iucn": "Least Concern (LC)",
+    "description": "A clever, adaptable grey-necked black crow common throughout Kashmiri towns, willow groves, and wetland borders.",
+    "wikiExtract": "The house crow, also known as the Indian, greynecked, Ceylon or Colombo crow, is a common bird of the crow family that is of Asian origin but now found in many parts of the world, where they arrived assisted by shipping. It is between the jackdaw and the carrion crow in size but is slimmer than either. The forehead, crown, throat and upper breast are a richly glossed black, whilst the neck and breast are a lighter grey-brown in colour. The wings, tail and legs are black. There are regional variations in the thickness of the bill and the depth of colour in areas of the plumage.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley",
+      "fromCoords": [
+        74.8,
+        34.08
+      ],
+      "toLabel": "Local Settlements & Fields",
+      "toCoords": [
+        74.96,
+        33.98
+      ],
+      "summary": "Abundant year-round resident closely associated with human settlements, willow roosts, and agricultural edges."
+    }
+  },
+  {
+    "no": 87,
+    "id": "western-jackdaw",
+    "englishName": "Western Jackdaw",
+    "scientificName": "Coloeus monedula",
+    "kashmiriName": "Kavin",
+    "kashmiriScript": "کاوِن",
+    "category": "starlings-mynas-crows",
+    "categoryLabel": "Starlings, Mynas & Crows",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Nordic_jackdaw_%2852563242448%29.jpg/330px-Nordic_jackdaw_%2852563242448%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Western_jackdaw",
+    "photographer": "hedera.baltica from Wrocław, Poland",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Open pastures, karewas & hollow old trees",
+    "diet": "Insects, snails, weed seeds & waste grain",
+    "iucn": "",
+    "description": "A smaller, compact crow with a silvery-grey nape, pale piercing eyes, and crisp 'kyaw' calls, frequently wheeling in social flocks over valley fields.",
+    "wikiExtract": "The western jackdaw, also known as the Eurasian jackdaw, the European jackdaw, or simply the jackdaw, is a passerine bird in the crow family. It is found across Europe, western Asia and western North Africa; it is mostly resident, although northern and eastern populations migrate south in the winter. Four subspecies are recognised, which differ mainly in the darker or paler greyscale of the plumage on the head and nape. Linnaeus first described it formally, giving it the name Corvus monedula. The common name derives from the word jack, denoting \"small\", and daw, a less common synonym for \"jackdaw\", and the native English name for the bird.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley & Karewas",
+      "fromCoords": [
+        74.75,
+        34.12
+      ],
+      "toLabel": "Local Agricultural Plains",
+      "toCoords": [
+        75.1,
+        33.85
+      ],
+      "summary": "Social Kashmiri corvid nesting in old tree hollows and cliffs, foraging in noisy flocks across Pampore fields."
+    }
+  },
+  {
+    "no": 88,
+    "id": "cinereous-tit",
+    "englishName": "Cinereous Tit",
+    "scientificName": "Parus cinereus",
+    "kashmiriName": "Ranga Tsar",
+    "kashmiriScript": "رَنٛگہٕ ژَر",
+    "category": "tits-warblers-flycatchers",
+    "categoryLabel": "Tits, Warblers & Flycatchers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Cinereous_tit_%28Parus_cinereus%29_Photograph_by_Shantanu_Kuveskar.jpg/330px-Cinereous_tit_%28Parus_cinereus%29_Photograph_by_Shantanu_Kuveskar.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Cinereous_tit",
+    "photographer": "Shantanu Kuveskar",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Willow groves, orchards & garden trees",
+    "diet": "Caterpillars, aphids, spiders & tree buds",
+    "iucn": "",
+    "description": "An energetic little songbird with a glossy black cap, white cheeks, grey back, and a bold black stripe running down the center of its pale belly.",
+    "wikiExtract": "The cinereous tit or Asian tit is a species of bird in the tit family Paridae. This species is made up of several populations that were earlier treated as subspecies of the great tit. These birds are grey backed with white undersides. The great tit in the new sense is distinguishable by the greenish-back and yellowish underside. The distribution of this species extends from parts of West Asia across South Asia and into Southeast Asia. The Japanese tit was formerly treated as a separate species but is now grouped together with the cinereous tit.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Valley Groves",
+      "fromCoords": [
+        74.85,
+        34.06
+      ],
+      "toLabel": "Local Orchards & Hedgerows",
+      "toCoords": [
+        74.96,
+        33.96
+      ],
+      "summary": "Active little canopy feeder staying year-round in willows, fruit orchards, and gardens bordering Chatlam."
+    }
+  },
+  {
+    "no": 89,
+    "id": "streaked-laughingthrush",
+    "englishName": "Streaked Laughingthrush",
+    "scientificName": "Trochalopteron lineatum",
+    "kashmiriName": "Sheena-pi-pin",
+    "kashmiriScript": "شیٖنہٕ پِپِن",
+    "category": "tits-warblers-flycatchers",
+    "categoryLabel": "Tits, Warblers & Flycatchers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Dancing_Streaked_Laughingthrush.jpg/330px-Dancing_Streaked_Laughingthrush.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Streaked_laughingthrush",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Mover",
+    "season": "Year-round (Common in valley winter)",
+    "habitat": "Dense shrubby thickets, willow hedges & brambles",
+    "diet": "Insects, berries & seeds from leaf litter",
+    "iucn": "Least Concern (LC)",
+    "description": "A lively rufous-brown shrubland bird with fine pale streaking and rusty ear patches, hopping energetically through thickets while calling in cheerful whistles.",
+    "wikiExtract": "The streaked laughingthrush is a species of bird in the family Leiothrichidae.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Zabarwan Foothills & Scrub",
+      "fromCoords": [
+        75.2,
+        34.1
+      ],
+      "toLabel": "Valley Hedges & Village Scrub",
+      "toCoords": [
+        74.92,
+        34
+      ],
+      "summary": "Commonly descends from snow-covered hill scrub into sheltered willow thickets and village hedges during winter."
+    }
+  },
+  {
+    "no": 90,
+    "id": "clamorous-reed-warbler",
+    "englishName": "Clamorous Reed Warbler",
+    "scientificName": "Acrocephalus stentoreus",
+    "kashmiriName": "Kurkoch",
+    "kashmiriScript": "کُرکوچ",
+    "category": "tits-warblers-flycatchers",
+    "categoryLabel": "Tits, Warblers & Flycatchers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Clamorous_Reed_Warbler_in_Baruipur_December_2023_by_Tisha_Mukherjee_01.jpg/330px-Clamorous_Reed_Warbler_in_Baruipur_December_2023_by_Tisha_Mukherjee_01.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Clamorous_reed_warbler",
+    "photographer": "Tisha Mukherjee",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder (Reedbeds)",
+    "season": "Apr – Sep",
+    "habitat": "Tall Phragmites & Typha reedbeds",
+    "diet": "Marsh insects, spiders & reed larvae",
+    "iucn": "Least Concern (LC)",
+    "description": "A plain olive-brown warbler with a pale throat and strong pointed bill that weaves expertly through dense Chatlam reedbeds, singing loud rhythmic phrases.",
+    "wikiExtract": "The clamorous reed warbler is an Old World warbler in the genus Acrocephalus. It breeds from Egypt eastwards through Pakistan, Afghanistan and northernmost India to south China and southeast Asia. A. s. meridionalis is an endemic race in Sri Lanka.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular & Central Indian Marshes",
+      "fromCoords": [
+        78,
+        20.5
+      ],
+      "toLabel": "Returns South to Indian Wetlands (Sep)",
+      "toCoords": [
+        78,
+        18.5
+      ],
+      "summary": "Classic reedbed specialist arriving in spring to nest among Chatlam's tallest reeds and migrating south for winter."
+    }
+  },
+  {
+    "no": 91,
+    "id": "common-chiffchaff",
+    "englishName": "Common Chiffchaff",
+    "scientificName": "Phylloscopus collybita",
+    "kashmiriName": "Viri Tiriv",
+    "kashmiriScript": "ویٖرِ تِرِو",
+    "category": "tits-warblers-flycatchers",
+    "categoryLabel": "Tits, Warblers & Flycatchers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Common_Chiffchaff_2025_04_04_01.jpg/330px-Common_Chiffchaff_2025_04_04_01.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Common_chiffchaff",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter & Passage Migrant",
+    "season": "Oct – Apr",
+    "habitat": "Willow shrubs, reed margins & hedges",
+    "diet": "Aphids, midges & tiny leaf insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A tiny olive-brown leaf warbler with dark legs and a faint pale eyebrow that flicks its wings while gleaning insects among wetland willows and reed edges.",
+    "wikiExtract": "The common chiffchaff, or simply the chiffchaff, is a common and widespread leaf warbler which breeds in open woodlands throughout northern and temperate Europe and the Palearctic.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia & Central Asian Forests",
+      "fromCoords": [
+        79,
+        57
+      ],
+      "toLabel": "North Indian Scrub & Plains",
+      "toCoords": [
+        77,
+        26
+      ],
+      "summary": "Tiny hardy leaf warbler migrating from Eurasian taiga forests to forage along sunlit winter willow edges."
+    }
+  },
+  {
+    "no": 92,
+    "id": "indian-paradise-flycatcher",
+    "englishName": "Indian Paradise Flycatcher",
+    "scientificName": "Terpsiphone paradisi",
+    "kashmiriName": "Phambasir / Rang Bulbul",
+    "kashmiriScript": "فَمبہٕ سِر / رَنٛگ بُلبُل",
+    "category": "tits-warblers-flycatchers",
+    "categoryLabel": "Tits, Warblers & Flycatchers",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Indian_paradise_flycatcher_%282018%29.jpg/330px-Indian_paradise_flycatcher_%282018%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Indian_paradise_flycatcher",
+    "photographer": "Drashokk",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Sep",
+    "habitat": "Shady willow groves, fruit orchards & woods",
+    "diet": "Flying moths, flies & woodland insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A graceful crested flycatcher where adult males sport either bright rufous or silky snow-white plumage with extraordinarily long trailing tail ribbons.",
+    "wikiExtract": "The Indian paradise flycatcher is a medium-sized passerine bird in the monarch flycatcher family, Monarchidae. As the global population is considered stable, it has been listed as Least Concern on the IUCN Red List since 2004. It is native to the Indian subcontinent, with resident and breeding populations in most of Bangladesh, India and Sri Lanka, as well as parts of Afghanistan, Bhutan, China, Myanmar, Nepal, Pakistan, Tajikistan and Turkmenistan.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular & Southern India",
+      "fromCoords": [
+        77.5,
+        15.5
+      ],
+      "toLabel": "Returns South to Indian Forests (Sep)",
+      "toCoords": [
+        77.5,
+        14
+      ],
+      "summary": "Graceful ribbon-tailed summer guest arriving from southern India to breed in shady Kashmir groves."
+    }
+  },
+  {
+    "no": 93,
+    "id": "oriental-magpie-robin",
+    "englishName": "Oriental Magpie-Robin",
+    "scientificName": "Copsychus saularis",
+    "kashmiriName": "Dhyal",
+    "kashmiriScript": "دھیال",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Oriental_magpie-robin_%28Copsychus_saularis_ceylonensis%29_male.jpg/330px-Oriental_magpie-robin_%28Copsychus_saularis_ceylonensis%29_male.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Oriental_magpie-robin",
+    "photographer": "Charles J. Sharp",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Local Migrant",
+    "season": "Year-round",
+    "habitat": "Gardens, willow edges & damp undergrowth",
+    "diet": "Insects, ants, earthworms & berries",
+    "iucn": "Least Concern (LC)",
+    "description": "A smart black-and-white songbird that carries its tail cocked upright over its back while delivering clear, varied whistles from shady garden shrubs.",
+    "wikiExtract": "The Oriental magpie-robin is a small passerine bird that was formerly classed as a member of the thrush family Turdidae, but now considered an Old World flycatcher. The males are distinctive black and white birds with a long tail that is held upright as they forage on the ground or perch conspicuously. Occurring across most of the Indian subcontinent and parts of Southeast Asia, they are common birds in urban gardens as well as forests. They are particularly well known for their songs and are popular as cagebirds.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Foothills & Valley Gardens",
+      "fromCoords": [
+        75,
+        33.8
+      ],
+      "toLabel": "Lower Valleys in Severe Winter",
+      "toCoords": [
+        75.1,
+        33.1
+      ],
+      "summary": "Sweet-voiced garden and marsh-edge bird resident in the lower valley and foothills around Pampore."
+    }
+  },
+  {
+    "no": 94,
+    "id": "siberian-stonechat",
+    "englishName": "Siberian Stonechat",
+    "scientificName": "Saxicola maurus",
+    "kashmiriName": "Dofa Tiriv",
+    "kashmiriScript": "دوفہٕ تِرِو",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Siberian_stonechat_at_Mukkumath%2C_Uttarakhand%2C_India.jpg/330px-Siberian_stonechat_at_Mukkumath%2C_Uttarakhand%2C_India.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Siberian_stonechat",
+    "photographer": "Koushik Ranjan Das",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeder & Passage Migrant",
+    "season": "Mar – Oct",
+    "habitat": "Open reed tops, mustard & saffron fields",
+    "diet": "Beetles, caterpillars & flying insects",
+    "iucn": "",
+    "description": "A small perch-and-pounce chat of open marsh grass and mustard fields. Breeding males have a black head, crisp white collar, and warm orange breast.",
+    "wikiExtract": "The Siberian stonechat or Asian stonechat is a recently validated species of the Old World flycatcher family (Muscicapidae). Like the other thrush-like flycatchers, it was often placed in the Turdidae in the past. It breeds in the East Palearctic including in easternmost Europe and winters in the Old World tropics.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Central Asia & Kashmir Uplands",
+      "fromCoords": [
+        72,
+        44
+      ],
+      "toLabel": "Winters across Indian Plains",
+      "toCoords": [
+        78,
+        22
+      ],
+      "summary": "Passes through Chatlam fields in large numbers during spring and autumn between upland breeding grounds and Indian plains."
+    }
+  },
+  {
+    "no": 95,
+    "id": "white-capped-redstart",
+    "englishName": "White-capped Redstart",
+    "scientificName": "Phoenicurus leucocephalus",
+    "kashmiriName": "Chets Tal",
+    "kashmiriScript": "چیژ تال",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Chaimarrornis_leucocephalus_-_Doi_Inthanon.jpg/330px-Chaimarrornis_leucocephalus_-_Doi_Inthanon.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/White-capped_redstart",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Migrant",
+    "season": "Oct – Mar in Valley (Breeds mountain streams)",
+    "habitat": "Mountain streams, culverts & marsh outlets",
+    "diet": "Aquatic insects & flying river flies",
+    "iucn": "Least Concern (LC)",
+    "description": "A striking black and chestnut stream bird crowned with a gleaming snow-white cap, bobbing and flashing its rufous tail on wet boulders and culverts.",
+    "wikiExtract": "The white-capped redstart or white-capped water redstart is a species of passerine bird in the Old World flycatcher family Muscicapidae. An altitudinal migrant, they spend their summers breeding in the Himalayas, China and adjoining regions, and winter at lower altitudes in mostly the same range. They are coloured black, with red underparts and white crowns atop their heads.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "High Himalayan & Lidder Streams",
+      "fromCoords": [
+        75.5,
+        34.25
+      ],
+      "toLabel": "Valley Channels & Foothill Rivers",
+      "toCoords": [
+        75,
+        33.2
+      ],
+      "summary": "Summer breeder along cold alpine torrents that moves down to valley streams and foothill channels in winter."
+    }
+  },
+  {
+    "no": 96,
+    "id": "plumbeous-water-redstart",
+    "englishName": "Plumbeous Water Redstart",
+    "scientificName": "Phoenicurus fuliginosus",
+    "kashmiriName": "Kola Tiriv",
+    "kashmiriScript": "کولہٕ تِرِو",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Rhyacornis_fuliginosus_-_Doi_Inthanon.jpg/330px-Rhyacornis_fuliginosus_-_Doi_Inthanon.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Plumbeous_water_redstart",
+    "photographer": "JJ Harrison",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Migrant",
+    "season": "Oct – Mar in Valley (Breeds upland streams)",
+    "habitat": "Flowing channels, weirs & stream boulders",
+    "diet": "Caddisflies, midges & aquatic insects",
+    "iucn": "Least Concern (LC)",
+    "description": "A slate-blue streamside chat where the male has a glowing rust-red tail constantly fanned and quivered while darting over flowing channels.",
+    "wikiExtract": "The plumbeous water redstart is a passerine bird in the Old World flycatcher family Muscicapidae. It is found in South Asia, Southeast Asia and China. Males are slate blue in colour, while females are grey. The bird's common name refers to its colour which resembles lead. They tend to live near fast-moving streams and rivers.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Upland Himalayan Streams",
+      "fromCoords": [
+        75.45,
+        34.22
+      ],
+      "toLabel": "Valley Streams & Foothills",
+      "toCoords": [
+        75.05,
+        33.25
+      ],
+      "summary": "Descends from mountain tributaries during winter freeze to forage beside valley springs and flowing channels."
+    }
+  },
+  {
+    "no": 97,
+    "id": "bluethroat",
+    "englishName": "Bluethroat",
+    "scientificName": "Luscinia svecica",
+    "kashmiriName": "Nyul Hot",
+    "kashmiriScript": "نیُٛل ہوٚت",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bluethroat_%28Luscinia_svecica_svecica%29_male_Oppdal.jpg/330px-Bluethroat_%28Luscinia_svecica_svecica%29_male_Oppdal.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bluethroat",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Passage & Winter Migrant",
+    "season": "Sep – Nov & Mar – Apr",
+    "habitat": "Dense reed bases & marshy scrub",
+    "diet": "Insects, larvae & small marsh seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "A secretive reed-margin chat with a bold pale eyebrow and rusty tail bases; breeding males display a vivid cobalt-blue throat bib bordered in black and chestnut.",
+    "wikiExtract": "The bluethroat is a small passerine bird in the Old World flycatcher family. It is a migratory insectivorous species breeding in wet birch wood or bushy swamp in Europe and across the Palearctic with a foothold in western Alaska. It nests in tussocks or low in dense bushes. It winters in the Iberian Peninsula, the northern half of Africa, and in southern Asia. The bluethroat, and similar small European flycatchers, are often called chats.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberia, Central Asia & Ladakh",
+      "fromCoords": [
+        79,
+        56
+      ],
+      "toLabel": "Winters across Plains of India",
+      "toCoords": [
+        77.5,
+        23
+      ],
+      "summary": "Skulks quietly at the base of Chatlam's reeds during migration between Ladakh/Siberian breeding habitats and the Indian plains."
+    }
+  },
+  {
+    "no": 98,
+    "id": "blue-whistling-thrush",
+    "englishName": "Blue Whistling Thrush",
+    "scientificName": "Myophonus caeruleus",
+    "kashmiriName": "Hazar Dastan / Kava Kunur",
+    "kashmiriScript": "ہزار داستان / کاوٕ کُنُر",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Blue_Whistling_Thrush_Thailand.jpg/330px-Blue_Whistling_Thrush_Thailand.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chinese_whistling_thrush",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Migrant",
+    "season": "Year-round (Valleys in winter)",
+    "habitat": "Shaded springs, wetland culverts & groves",
+    "diet": "Snails, crabs, insects, earthworms & berries",
+    "iucn": "Least Concern (LC)",
+    "description": "A large deep-violet thrush speckled with spangled blue spots and a yellow bill, renowned across Kashmir for its rich, human-like whistling song at dawn.",
+    "wikiExtract": "The Chinese whistling thrush is a bird in the Old World flycatchers family Muscicapidae that breeds in central and eastern China. It was formerly treated as being conspecific with the yellow-billed whistling thrush and together they were known as the blue whistling thrush. It is known for its loud human-like whistling song at dawn and dusk. Like others in the genus, they feed on the ground, often along streams and in damp places, foraging for snails, crabs, insects, and fruit.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Himalayan Mountain Gorges",
+      "fromCoords": [
+        75.5,
+        34.2
+      ],
+      "toLabel": "Valley Gardens, Springs & Foothills",
+      "toCoords": [
+        74.93,
+        33.9
+      ],
+      "summary": "Beloved Kashmiri songbird that nests in shaded mountain gorges and descends into valley gardens and springs in winter."
+    }
+  },
+  {
+    "no": 99,
+    "id": "tickell-s-thrush",
+    "englishName": "Tickell's Thrush",
+    "scientificName": "Turdus unicolor",
+    "kashmiriName": "Kostur",
+    "kashmiriScript": "کۄستُر",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Tickell%27s_Thrush_male.jpg/330px-Tickell%27s_Thrush_male.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tickell's_thrush",
+    "photographer": "Abledoc",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Summer Breeding Visitor",
+    "season": "Apr – Sep",
+    "habitat": "Leafy orchards, willow groves & moist floors",
+    "diet": "Earthworms, snails, insects & mulberries",
+    "iucn": "Least Concern (LC)",
+    "description": "A medium-sized slate-grey thrush with a warm orange wash on the flanks and a bright yellow bill, famed as one of the sweetest summer songsters in Kashmiri orchards.",
+    "wikiExtract": "Tickell's thrush is a passerine bird in the thrush family Turdidae. It is common in open forest in the Himalayas, and migrates seasonally into peninsular India, Nepal and rarely to Bangladesh.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Peninsular India & Eastern Foothills",
+      "fromCoords": [
+        80,
+        22
+      ],
+      "toLabel": "Returns to Indian Foothills & Plains (Oct)",
+      "toCoords": [
+        79,
+        24.5
+      ],
+      "summary": "Arrives in April from the plains and eastern foothills to fill Kashmir groves with liquid fluting songs all summer."
+    }
+  },
+  {
+    "no": 100,
+    "id": "black-throated-thrush",
+    "englishName": "Black-throated Thrush",
+    "scientificName": "Turdus atrogularis",
+    "kashmiriName": "Wanda Kostur",
+    "kashmiriScript": "وَنٛدٕ کۄستُر",
+    "category": "chats-redstarts-thrushes",
+    "categoryLabel": "Chats, Redstarts & Thrushes",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Svarthalsad_trast%2C_V%C3%A4xj%C3%B6%2C_Februari_2017_%2833349504344%29.jpg/330px-Svarthalsad_trast%2C_V%C3%A4xj%C3%B6%2C_Februari_2017_%2833349504344%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Black-throated_thrush",
+    "photographer": "Hans Norelius from Älvsjö, Sweden",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Winter Migrant",
+    "season": "Nov – Mar",
+    "habitat": "Damp orchards, willow groves & pastures",
+    "diet": "Berries, fallen fruit & soil invertebrates",
+    "iucn": "Least Concern (LC)",
+    "description": "A hardy winter migrant thrush with plain grey-brown upperparts and a bold black bib on males, foraging on fallen fruit and damp pasture edges in winter.",
+    "wikiExtract": "The black-throated thrush is a passerine bird in the thrush family. It is sometimes regarded as one subspecies of a polytypic species, \"dark-throated thrush\", red-throated thrush then being the other subspecies. More recent treatments regard the two as separate species.",
+    "migration": {
+      "mapScope": "flyway",
+      "fromLabel": "Siberian Taiga & Altai Mountains",
+      "fromCoords": [
+        85,
+        56.5
+      ],
+      "toLabel": "Returns to Siberia in Spring",
+      "toCoords": [
+        89,
+        55
+      ],
+      "summary": "Hardy northern migrant arriving from Siberian forests when winter snows blanket the northern plains."
+    }
+  },
+  {
+    "no": 101,
+    "id": "house-sparrow",
+    "englishName": "House Sparrow",
+    "scientificName": "Passer domesticus",
+    "kashmiriName": "Tser / Kantur",
+    "kashmiriScript": "ژَر / کانٛٹُر",
+    "category": "sparrows-finches-buntings",
+    "categoryLabel": "Sparrows, Finches & Buntings",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/House_sparrow_male_in_Prospect_Park_%2853532%29.jpg/330px-House_sparrow_male_in_Prospect_Park_%2853532%29.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/House_sparrow",
+    "photographer": "Wikimedia Commons",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Year-round Resident",
+    "season": "All year",
+    "habitat": "Villages, farmsteads & reed-edge granaries",
+    "diet": "Grains, weed seeds & insects fed to chicks",
+    "iucn": "Least Concern (LC)",
+    "description": "The ubiquitous familiar small bird of Kashmir villages and farmsteads, where males wear a grey crown, chestnut nape, and black throat bib.",
+    "wikiExtract": "The house sparrow is a bird of the sparrow family Passeridae, found in most parts of the world. It is a small bird that has a typical length of 16 cm (6.3 in) and a mass of 24–39.5 g (0.85–1.39 oz). Females and young birds are coloured pale brown and grey, and males have brighter black, white, and brown markings. One of 28 species in the genus Passer, the house sparrow is native to most of Europe, the Mediterranean Basin, and a large part of Asia. Its intentional or accidental introductions to many regions, including parts of Australasia, Africa, and the Americas, make it the most widely distributed wild bird.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Pampore & Kashmir Villages",
+      "fromCoords": [
+        74.9,
+        34.03
+      ],
+      "toLabel": "Local Farmlands & Homesteads",
+      "toCoords": [
+        74.94,
+        34
+      ],
+      "summary": "Familiar year-round resident nesting in village eaves and foraging along harvested fields surrounding Chatlam."
+    }
+  },
+  {
+    "no": 102,
+    "id": "european-goldfinch",
+    "englishName": "European Goldfinch",
+    "scientificName": "Carduelis carduelis",
+    "kashmiriName": "Sera / Sehara",
+    "kashmiriScript": "سیرا / سؠہارٕ",
+    "category": "sparrows-finches-buntings",
+    "categoryLabel": "Sparrows, Finches & Buntings",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg/330px-072_Wild_European_goldfinch_at_the_Parc_Jura_vaudois_Photo_by_Giles_Laurent.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/European_goldfinch",
+    "photographer": "Giles Laurent",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Winter Flock Visitor",
+    "season": "Year-round (Winter flocks in valley)",
+    "habitat": "Weedy field borders, thistles & orchards",
+    "diet": "Thistle, dandelion & weed seeds",
+    "iucn": "Least Concern (LC)",
+    "description": "An ornate little finch with a bright crimson face mask, grey-brown back, and brilliant golden-yellow wing bands flashing in undulating flight.",
+    "wikiExtract": "The European goldfinch, or simply goldfinch, is a small passerine bird in the finch family that is native to the Palearctic zone in Europe, northern Africa, and western Asia. It has been introduced to other areas, including Australia, New Zealand, Uruguay and the United States.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Kashmir Uplands & Foothills",
+      "fromCoords": [
+        75.3,
+        34.15
+      ],
+      "toLabel": "Valley Meadows & Saffron Margins",
+      "toCoords": [
+        74.93,
+        34.02
+      ],
+      "summary": "Forms lively twittering flocks across weedy margins and fallow fields around Pampore during winter months."
+    }
+  },
+  {
+    "no": 103,
+    "id": "yellow-breasted-greenfinch",
+    "englishName": "Yellow-breasted Greenfinch",
+    "scientificName": "Chloris spinoides",
+    "kashmiriName": "Sabz Tser",
+    "kashmiriScript": "سَبز ژَر",
+    "category": "sparrows-finches-buntings",
+    "categoryLabel": "Sparrows, Finches & Buntings",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chloris_spinoides.jpg/330px-Chloris_spinoides.jpg",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow-breasted_greenfinch",
+    "photographer": "Pkspks",
+    "licence": "CC / Wikimedia Commons",
+    "status": "Resident & Altitudinal Migrant",
+    "season": "Oct – Apr in Valley (Breeds hills)",
+    "habitat": "Scrub borders, willow edges & weed patches",
+    "diet": "Weed seeds, mustard seeds & shoots",
+    "iucn": "Least Concern (LC)",
+    "description": "A cheerful Himalayan finch patterned in olive-green, charcoal, and bright saffron-yellow across its breast and wingbars, often feeding on thistle and weed seeds.",
+    "wikiExtract": "The yellow-breasted greenfinch is a small passerine bird in the family Fringillidae that is native to the northern regions of the Indian subcontinent.",
+    "migration": {
+      "mapScope": "regional",
+      "fromLabel": "Himalayan Mid-Hills",
+      "fromCoords": [
+        75.4,
+        34.12
+      ],
+      "toLabel": "Valley Fields & Lower Foothills",
+      "toCoords": [
+        75.1,
+        33.3
+      ],
+      "summary": "Breeds in Himalayan hill forests in summer and descends to valley farmland and marsh edges in winter."
+    }
+  }
+];
